@@ -2,7 +2,7 @@
 const article=document.getElementById('reading');if(!article)return;
 const documentId=document.body.dataset.documentId||'ticio';
 const positionKey='lector-audio-position:'+documentId;
-const audioBase='../audio/'+documentId+'/';
+const audioBase=(document.body.dataset.audioPrefix||'../audio/')+documentId+'/';
 const blocks=[...article.querySelectorAll('h2,h3,p')];
 // Use the same text nodes for the audio's text fingerprint and the on-screen position:
 // note markers stay visible, but superscripts are never spoken or counted by the reading dot.

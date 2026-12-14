@@ -76,9 +76,95 @@
       "id": "vega-fraseologia-volumen-1",
       "title": "Fraseología · Tomo segundo, volumen primero",
       "author": "Carlos Vega",
-      "file": "textos/Carlos Vega - Fraseologia volumen 1.html",
+      "file": "textos/vega-fraseologia/situacion.html",
       "description": "Edición en curso: capítulos preliminares y Nociones previas completos (páginas 11–32 y 37–76), con ejemplos musicales.",
-      "section": "folklore"
+      "section": "folklore",
+      "chapters": [
+        {
+          "id": "vega-fraseologia-volumen-1-situacion",
+          "title": "Situación del propósito",
+          "file": "textos/vega-fraseologia/situacion.html",
+          "pages": [
+            11,
+            17
+          ]
+        },
+        {
+          "id": "vega-fraseologia-volumen-1-musica-y-notacion",
+          "title": "Música y notación",
+          "file": "textos/vega-fraseologia/musica-y-notacion.html",
+          "pages": [
+            18,
+            32
+          ]
+        },
+        {
+          "id": "vega-fraseologia-volumen-1-elementos-ritmicos",
+          "title": "Elementos rítmicos",
+          "file": "textos/vega-fraseologia/elementos-ritmicos.html",
+          "pages": [
+            37,
+            41
+          ]
+        },
+        {
+          "id": "vega-fraseologia-volumen-1-frase-musical",
+          "title": "La frase musical",
+          "file": "textos/vega-fraseologia/frase-musical.html",
+          "pages": [
+            42,
+            46
+          ]
+        },
+        {
+          "id": "vega-fraseologia-volumen-1-frase-y-compas",
+          "title": "La frase y su compás",
+          "file": "textos/vega-fraseologia/frase-y-compas.html",
+          "pages": [
+            47,
+            52
+          ]
+        },
+        {
+          "id": "vega-fraseologia-volumen-1-contraccion-subdivision",
+          "title": "Contracción y subdivisión",
+          "file": "textos/vega-fraseologia/contraccion-subdivision.html",
+          "pages": [
+            53,
+            61
+          ]
+        },
+        {
+          "id": "vega-fraseologia-volumen-1-formulas-de-la-frase",
+          "title": "Fórmulas de la frase",
+          "file": "textos/vega-fraseologia/formulas-de-la-frase.html",
+          "pages": [
+            62,
+            69
+          ]
+        },
+        {
+          "id": "vega-fraseologia-volumen-1-grafica-del-periodo",
+          "title": "Gráfica del período",
+          "file": "textos/vega-fraseologia/grafica-del-periodo.html",
+          "pages": [
+            70,
+            74
+          ]
+        },
+        {
+          "id": "vega-fraseologia-volumen-1-advertencia",
+          "title": "Advertencia",
+          "file": "textos/vega-fraseologia/advertencia.html",
+          "pages": [
+            75,
+            76
+          ]
+        }
+      ],
+      "aliases": [
+        "textos/Carlos Vega - Fraseologia volumen 1.html"
+      ]
     }
   ],
   "pending": [],
