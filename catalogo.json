@@ -1,0 +1,96 @@
+{
+  "texts": [
+    {
+      "id": "ticio",
+      "title": "El mito del arte y el mito del pueblo",
+      "author": "Ticio Escobar",
+      "file": "textos/Ticio Escobar - El mito del arte y el mito del pueblo.html",
+      "description": "Edición de lectura con índice, voz y consulta de los escaneos originales.",
+      "section": "folklore"
+    },
+    {
+      "id": "diaz-emergencia-campo-folklore",
+      "title": "Emergencia del campo del folklore y formación de su paradigma clásico",
+      "author": "Claudio F. Díaz",
+      "file": "textos/Claudio Diaz - Emergencia del campo del folklore.html",
+      "description": "Capítulo II de Variaciones sobre el “ser nacional”. Selección incompleta: OCR en español revisado, índice, voz y 29 escaneos con avisos de faltantes.",
+      "section": "folklore"
+    },
+    {
+      "id": "chamosa-capitulo-1",
+      "title": "Breve historia del folclore argentino · Capítulo 1. El folclore argentino, del positivismo al nacionalismo",
+      "author": "Oscar Chamosa",
+      "file": "textos/Oscar Chamosa - Capitulo 1.html",
+      "description": "Edición de lectura con índice, voz, notas y escaneos originales. Portada y páginas 21–62.",
+      "section": "folklore"
+    },
+    {
+      "id": "chamosa-capitulo-3",
+      "title": "Breve historia del folclore argentino · Capítulo 3. El folclore criollo en la escena nacional",
+      "author": "Oscar Chamosa",
+      "file": "textos/Oscar Chamosa - Capitulo 3.html",
+      "description": "Edición de lectura con índice, voz, notas y 21 escaneos originales. Páginas 101–140. La página 133 tiene el borde derecho recortado en el PDF; los fragmentos afectados están señalados entre corchetes. Este PDF termina en la página 140 y no incluye el apartado de notas: se conservan las llamadas 1–21, sin inventar su contenido.",
+      "section": "folklore"
+    },
+    {
+      "id": "chamosa-capitulo-4",
+      "title": "Breve historia del folclore argentino · Capítulo 4. El boom del folklore y Conclusiones",
+      "author": "Oscar Chamosa",
+      "file": "textos/Oscar Chamosa - Capitulo 4 y Conclusiones.html",
+      "description": "Edición de lectura con índice, voz, notas y escaneos originales. Páginas 143–183 y 185–189; falta la página 184 del original. Incluye las Conclusiones.",
+      "section": "folklore"
+    },
+    {
+      "id": "lombardi-satriani-antropologia-cultural",
+      "title": "Antropología Cultural. Análisis de la cultura subalterna",
+      "author": "L. M. Lombardi Satriani",
+      "file": "textos/Lombardi Satriani - Antropologia Cultural.html",
+      "description": "Edición de 1975: introducción y seis capítulos, folios 9–197, preliminares y colofón. Índice, voz y 100 escaneos; consultar los avisos de revisión del OCR.",
+      "section": "folklore"
+    },
+    {
+      "id": "yamay-folklore-turismo",
+      "title": "Entre la cultura y el mercado: Folklore y Turismo, caso de estudio Yamay ecoturismo",
+      "author": "Elsa Gabriela Tripodi",
+      "file": "textos/Folklore y Turismo - Yamay ecoturismo.html",
+      "description": "Tesis de Licenciatura en Folklore (UNA). Casos Yamay Ecoturismo y El Turbio. Edición de lectura con índice, voz y 69 hojas escaneadas; texto extraído del PDF digital. El Anexo anunciado no está en el PDF.",
+      "section": "folklore"
+    },
+    {
+      "id": "vega-historia-movimiento-tradicionalista",
+      "title": "Historia del movimiento tradicionalista argentino (La ciencia del folklore, caps. 22 a 46)",
+      "author": "Carlos Vega",
+      "file": "textos/Carlos Vega - Historia del movimiento tradicionalista.html",
+      "description": "Apuntes de Carlos Vega para la revista Folklore Argentino. 77 hojas transcritas desde un escaneo de baja resolución, cada una con su imagen; donde la letra no se distingue puede haber errores.",
+      "section": "folklore"
+    },
+    {
+      "id": "guenon-simbolos-ciencia-sagrada",
+      "section": "tradicion",
+      "title": "Símbolos fundamentales de la Ciencia Sagrada",
+      "author": "René Guénon",
+      "file": "textos/René Guénon - Símbolos fundamentales de la Ciencia Sagrada.html",
+      "description": "Selección de 14 de los 75 capítulos (fiestas carnavalescas, piedras del rayo, solsticios y los dos San Juan, cuernos, nudos y otros símbolos cercanos al folklore). El índice lista el libro completo. Edición de Paidós Orientalia (1995, compilación de Michel Válsan) a partir de un OCR automático de archive.org, sin cotejar: puede tener errores."
+    },
+    {
+      "id": "vega-fraseologia-volumen-1",
+      "title": "Fraseología · Tomo segundo, volumen primero",
+      "author": "Carlos Vega",
+      "file": "textos/Carlos Vega - Fraseologia volumen 1.html",
+      "description": "Edición en curso: cinco capítulos, páginas 11–32 y 37–52, con ejemplos musicales del original y acceso al PDF.",
+      "section": "folklore"
+    }
+  ],
+  "pending": [],
+  "sections": [
+    {
+      "id": "folklore",
+      "title": "Folklore"
+    },
+    {
+      "id": "tradicion",
+      "title": "Tradición y simbolismo · René Guénon",
+      "description": "Textos de René Guénon sobre el simbolismo tradicional y la ciencia sagrada, aparte de la bibliografía de folklore."
+    }
+  ]
+}

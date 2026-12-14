@@ -1,0 +1,49 @@
+.tts-toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);max-width:min(620px,92vw);z-index:8;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:10px 14px;box-shadow:0 8px 35px #0002;font:12px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:var(--ink);display:none}.tts-toast.show{display:block}.tts-row{position:relative}.tts-at{position:absolute;left:-30px;top:7px;padding:5px 6px!important;font-size:12px!important;border:0!important;color:var(--accent);opacity:.25}.tts-row:hover .tts-at,.tts-at:focus-visible,.tts-at[aria-pressed]{opacity:1}.tts-at[hidden]{display:none}.tts-current{background:var(--soft);box-shadow:-5px 0 0 var(--accent);border-radius:3px}.tts-current p,.tts-current h2,.tts-current h3{padding-left:12px}.tts-row p{transition:background .15s}@media(max-width:780px){.tts-at{left:-23px;font-size:10px!important;padding:3px!important;top:12px;opacity:.6}}@media print{.tts-toast,.tts-at{display:none!important}.tts-current{box-shadow:none;background:none}}
+
+
+
+/* A quiet ink bead; transforms follow the audio clock without changing the text layout. */
+.tts-syllable-dot{position:absolute;left:0;top:0;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--accent);pointer-events:none;opacity:0;z-index:2;transition:opacity .25s;will-change:transform}
+.tts-syllable-dot.is-visible{opacity:.58}
+.tts-syllable-dot::after{content:"";position:absolute;inset:-2px;border-radius:48% 52% 56% 44%;background:var(--accent);opacity:.16;filter:blur(1.2px);animation:tts-lava 3.8s ease-in-out infinite alternate}
+.tts-syllable-dot.is-paused::after{animation-play-state:paused}
+@keyframes tts-lava{from{transform:scale(.8,1.08) rotate(-15deg)}to{transform:scale(1.22,.88) rotate(25deg)}}
+@media(prefers-reduced-motion:reduce){.tts-syllable-dot{transition:none}.tts-syllable-dot::after{animation:none}}
+@media print{.tts-syllable-dot{display:none!important}}
+
+
+/* Reserve the marker in the margin so index labels keep their alignment. */
+aside nav a{position:relative}
+aside nav a::before{content:"";position:absolute;left:-12px;top:16px;width:5px;height:5px;border-radius:50%;background:var(--accent);opacity:0}
+aside nav a.minor::before{left:-1px}
+aside nav a[aria-current="location"]{color:var(--accent)}
+aside nav a[aria-current="location"]::before{opacity:1}
+
+.brand{text-decoration:none}
+.searchpanel{justify-content:flex-end}
+.searchpanel input{flex:0 1 320px;width:320px;min-width:0}
+@media(max-width:780px){.searchpanel{gap:6px;flex-wrap:wrap}.searchpanel input{flex:1 1 140px;width:140px}.searchpanel output{min-width:0}.searchpanel button{padding:8px}}
+
+@media(max-width:780px){.brand .seal{display:inline-grid}}
+
+/* Reading controls remain below the header, aligned with the text column. */
+.tts-player{position:sticky;z-index:4;background:var(--paper);border-bottom:1px solid var(--line)}
+.tts-player[hidden]{display:none}
+.tts-player-inner{max-width:850px;margin:auto;padding:3px 60px;display:flex;align-items:center;justify-content:space-between}
+.tts-player-group{display:flex;align-items:center;gap:2px;margin-left:-8px}
+.tts-player button{display:flex;align-items:center;justify-content:center;width:36px;height:44px;padding:0;border:0;background:transparent;color:var(--muted)}
+.tts-player button:hover{background:transparent;color:var(--accent)}
+.tts-player button svg{width:28px;height:28px;fill:currentColor;flex:none}
+.tts-player .tts-player-close svg{width:18px;height:18px;fill:none}
+.tts-player .tts-player-follow{width:auto;gap:2px}
+.tts-player-follow span{display:none;font:500 11px/1.1 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;text-align:left}
+.tts-player-follow svg{opacity:.4}
+.tts-player-follow[aria-pressed="true"]{color:var(--accent)}
+.tts-player-follow[aria-pressed="true"] svg{opacity:1;filter:drop-shadow(0 0 4px var(--accent))}
+.tts-player-follow[aria-pressed="true"] span{display:block}
+.tts-player-pause .tts-play-icon,.tts-player-pause.is-paused .tts-pause-icon{display:none}
+.tts-player-pause.is-paused .tts-play-icon{display:block}
+@media(min-width:1500px){.tts-player-inner{max-width:900px}}
+@media(max-width:1050px){.tts-player-inner{padding-left:38px;padding-right:38px}}
+@media(max-width:780px){.tts-player-inner{padding-left:24px;padding-right:24px}}
+@media print{.tts-player{display:none!important}}
