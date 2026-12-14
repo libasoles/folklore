@@ -1,3 +1,4 @@
+(()=>{const base=new URL('.',document.currentScript.src);if('serviceWorker' in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register(new URL('sw.js',base)).catch(()=>{}));})();
 // Shared reader header. Book files supply their text and navigation only.
 (()=>{'use strict';
 if(!document.getElementById('reading'))return;
