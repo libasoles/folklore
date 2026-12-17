@@ -165,6 +165,14 @@
       "aliases": [
         "textos/Carlos Vega - Fraseologia volumen 1.html"
       ]
+    },
+    {
+      "id": "perez-bugallo-tradicionalismo",
+      "title": "Tradicionalismo, nativismo y proyección folklórica en la música argentina: labor y huella de los Gómez Carrillo",
+      "author": "Rubén Pérez Bugallo",
+      "file": "textos/perez-bugallo/lectura.html",
+      "description": "Edición de lectura y audio a partir del texto digital del PDF de 16 páginas. La extracción automática puede contener errores.",
+      "section": "folklore"
     }
   ],
   "pending": [],
