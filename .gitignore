@@ -1,3 +1,10 @@
 *.pdf
 *.PDF
 .DS_Store
+
+# Archivos de trabajo, no se versionan
+__pycache__/
+*.pyc
+.revision/
+libros originales/
+*.log

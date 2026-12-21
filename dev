@@ -1,0 +1,8 @@
+#!/bin/zsh
+# Uso: ./dev          -> (re)levanta el servidor, matando el anterior, y abre el navegador
+#      ./dev stop     -> detiene el servidor
+cd -- "$(dirname -- "$0")" || exit 1
+case "$1" in
+  stop) python3 server.py --stop ;;
+  *)    python3 server.py --restart --background --open ;;
+esac
