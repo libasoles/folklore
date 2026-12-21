@@ -1,0 +1,176 @@
+LECTOR · BIBLIOTECA PERSONAL
+
+Abrí «Iniciar lector.command». La portada muestra el índice de los textos
+preparados disponibles. Elegí «Abrir lectura» para leer y escuchar.
+Desde cada texto podés volver al catálogo con «Biblioteca».
+Para cerrar el servidor, abrí «Detener lector.command».
+
+El servidor (server.py) usa sólo la biblioteca estándar de Python 3: no hay
+entorno virtual ni dependencias que instalar para leer y escuchar.
+
+Los textos se preparan fuera del lector mediante OCR y revisión por agentes.
+El catálogo se mantiene en catalogo.json. Para agregar un texto preparado:
+1. Guardar su HTML de lectura en textos/ y, opcionalmente, su PDF original en libros originales/.
+2. Agregar una entrada a texts en catalogo.json con id estable, title, author,
+   file (ruta relativa, p. ej. textos/Libro.html), description y pdf opcional.
+3. Usar data-document-id en body con el mismo id, y claves de avance visual
+   propias de ese texto. Incluir lector.js y lector.css, un article#reading
+   con bloques h2/h3/p dentro de .page[data-page] y etiquetas .page-label.
+   Incluir un enlace a / para volver a Biblioteca.
+4. Generar sus audios (ver VOZ DE LECTURA).
+El servidor publica los HTML y PDF registrados en ese catálogo y la carpeta audio/.
+
+ESCUCHAR
+Tocá ▶ junto a un párrafo para comenzar; la lectura continúa hacia adelante.
+La barra espaciadora reproduce o pausa (salvo al escribir o usar selectores).
+Podés pausar, detener, cambiar la velocidad (se recuerda) y saltar entre
+párrafos. «Retomar audio» vuelve al último párrafo escuchado. Un punto
+acompaña la sílaba que se está diciendo; «Seguir texto» desplaza la página.
+
+VOZ DE LECTURA · JORGE (MÉXICO)
+Todos los textos tienen audio PREGENERADO con una sola voz: Jorge (México),
+es-MX-JorgeNeural, la voz neural de Microsoft Edge, sintetizada con el paquete
+Python edge-tts (sin API key). No hay selector de voces. El identificador vive
+en una sola constante, vozDeLectura, en scripts/generar-audios.py; el
+manifiesto de cada texto la guarda y lector.js la lee de ahí.
+
+Generar (o completar) los audios, sin instalar nada de forma permanente:
+  uv run --no-project --with edge-tts scripts/generar-audios.py
+  uv run --no-project --with edge-tts scripts/generar-audios.py "Libro.html"
+Sólo comprobar que cada unidad tiene su MP3 y su entrada en el manifiesto:
+  uv run --no-project --with edge-tts scripts/generar-audios.py --verificar
+Ver la locución de cada unidad (y la huella del texto visible) sin sintetizar:
+  python3 scripts/generar-audios.py --mostrar
+Prueba a mano:
+  uv run --no-project --with edge-tts edge-tts --voice es-MX-JorgeNeural \
+      --text "Hola" --write-media prueba.mp3
+Necesita Internet sólo al generar. Escuchar es local, sin conexión.
+
+Qué se genera: un MP3 por unidad de texto, en audio/<id>/<huella>.mp3, más
+audio/<id>/manifest.json. Una unidad es un párrafo (con su continuación en la
+página siguiente), un título o una lista numerada completa (1) 2) 3) o a) b) c),
+con un solo botón ▶ y un solo audio). <huella> son los 20 primeros caracteres
+del SHA-256 del texto que se locuta, con espacios simples: si no cambia, el audio
+se reutiliza; si cambia, se regenera sólo ese. Los audios que ya no se usan se
+borran al terminar la generación de ese texto.
+
+Texto visible y texto de locución están separados: lo que se ve en pantalla no
+se toca; lo que se le manda a la voz sale de locucion() en el script.
+Reglas automáticas: números, años, rangos, decimales, porcentajes y ordinales
+en palabras (1921 → mil novecientos veintiuno; 3ª → tercera); números romanos
+(siglo XIX → siglo diecinueve); iniciales (J. L. → jota ele); abreviaturas
+(p., pp., op. cit., vol., Ed., Bs. As., etc.); siglas deletreadas o dichas como
+palabra; direcciones web y de correo (sólo el sitio); incisos entre paréntesis
+o rayas con comas (pausas); se omiten viñetas, «a)», «1.», números de nota y las
+marcas de revisión entre corchetes ([lectura incierta: …]).
+Casos puntuales: scripts/sustituciones.json, indexado por la huella del texto
+visible, se aplica antes de la expansión automática. Si algo suena mal, se
+corrige la locución (ahí o en las reglas), nunca el texto visible.
+
+lector.js sólo reproduce una unidad si la huella de su texto visible coincide con
+la del manifiesto; si se editó un HTML, avisa cuántos pasajes cambiaron y hay
+que volver a ejecutar el generador. Para un hosting estático, subir también la
+carpeta audio completa junto con los HTML, CSS y JavaScript.
+
+Los superíndices (sup), incluidas las llamadas a notas al pie, se omiten de la
+voz y del seguimiento silábico. Permanecen visibles y sus enlaces siguen disponibles.
+
+El texto viene de reconocimiento de un PDF escaneado: puede contener errores.
+Al generar, el texto se envía al servicio de síntesis de Microsoft Edge.
+
+Archivos:
+- HTML de lectura (textos/) y PDF originales (libros originales/).
+- server.py, lector.js, lector.css, biblioteca.js, biblioteca.css, index.html.
+- scripts/generar-audios.py, scripts/extraer.py, scripts/sustituciones.json.
+- audio/<id>/: MP3 y manifest.json de cada texto.
+
+
+EDICIÓN DE CLAUDIO F. DÍAZ
+
+OCR local en español, cotejado con las 29 hojas del PDF. Se han unido palabras y líneas artificialmente cortadas, conservando la división de páginas. Los avisos entre corchetes y los recuadros editoriales señalan faltantes del original. Las hojas sin folio visible se identifican por su número en el PDF, sin atribuirles un folio supuesto.
+Revisá «Estado del original y faltantes» al inicio de su edición HTML.
+Los escaneos están incorporados al HTML; el PDF original no se modifica.
+La transcripción y el registro de revisión quedan en .revision/diaz/.
+
+
+EDICIONES DE OSCAR CHAMOSA
+
+Se integraron los dos PDF disponibles: capítulo 1 y capítulo 4 con Conclusiones, con OCR en español y auditoría de palabras por subagente. Los PDF originales se conservan. Cada edición tiene índice, notas, acceso a todas las hojas escaneadas y progreso visual y de audio propio.
+El PDF del capítulo 4 carece de la página 184 y de las notas 11–18; el HTML lo advierte. Hay lecturas dudosas señaladas en las páginas 41 del capítulo 1 y 179 y 189 del capítulo 4.
+Informe y evidencias: .revision/chamosa/INFORME-REVISION.txt.
+De los cuatro PDF mencionados en la solicitud, solo se encontraron dos de Chamosa en la carpeta; quedan los otros dos por identificar.
+
+
+EDICIÓN DE L. M. LOMBARDI SATRIANI
+
+Antropología Cultural. Análisis de la cultura subalterna (Galerna, 1975).
+Incluye cubierta, preliminares, folios 9–197 y colofón, con las 100 hojas
+escaneadas disponibles y el PDF original sin modificar. Los folios 14, 112
+y 128 están en blanco. Tiene índice de capítulos y apartados, controles
+del lector y progreso visual y de audio independiente.
+
+Se realizó OCR local en español y cotejo de citas italianas, con revisión
+de pasajes contra las imágenes. Persisten fragmentos incompletos o de
+lectura incierta junto al lomo y en algunas notas: están señalados entre
+corchetes y listados al comienzo del HTML. La revisión palabra por palabra
+no está terminada; consultar los escaneos antes de citar la transcripción.
+Informe: .revision/lombardi/INFORME-REVISION.txt.
+
+Cabecera compartida: los libros usan <header data-reader-header></header>.
+El componente en biblioteca.js crea el menú común antes del script de lectura.
+Al regenerar textos, conservar el shell actual (head, header y scripts); no
+restaurarlo desde copias de OCR anteriores. El tema se guarda en lector-theme.
+
+
+CAPÍTULO 3 DE OSCAR CHAMOSA · AGREGADO EL 23/11/2026
+
+Se incorporó «El folclore criollo en la escena nacional», páginas 101–140,
+a partir de Chamoza Cap 3.pdf (21 hojas). Ahora están disponibles los
+capítulos 1, 3 y 4 de Chamosa, este último con Conclusiones.
+Incluye OCR en español auditado por subagente, índice, escaneos completos,
+lectura en voz alta y progreso visual/audio propio. Conserva la cabecera
+compartida y el PDF original.
+Advertencias: borde derecho recortado en página 133; el PDF no incluye
+el apartado de notas. Las llamadas 1–21 se conservan y llevan al aviso.
+Informe: .revision/chamosa/cap3/INFORME-REVISION.txt.
+
+
+SECCIÓN «TRADICIÓN Y SIMBOLISMO · RENÉ GUÉNON» · AGREGADA EL 9/12/2026
+
+catalogo.json tiene ahora "sections" (folklore, tradicion) y cada texto lleva
+"section"; la portada agrupa los textos por sección. Un texto sin "section" va a la primera.
+«Símbolos fundamentales de la Ciencia Sagrada» (Paidós Orientalia, 1995, compilación de
+Michel Válsan) se obtuvo de una copia pública de archive.org (OCR automático, sin cotejar;
+la traducción y el estudio preliminar pueden tener derechos propios). Texto fuente guardado
+en .revision/guenon/fuente-archive-org.txt.
+Se incluye una SELECCIÓN de 14 de los 75 capítulos (II, V, VII, IX, XVIII, XXI, XXV, XXVIII,
+XXXV, XXXVII, XXXVIII, LI, LXVII, LXVIII); el índice lateral lista todos, y los no incluidos
+aparecen atenuados y sin enlace. Las notas al pie van plegadas al final de cada capítulo y no se leen.
+Para sumar capítulos: agregar su número a SELECCION (y su página inicial a PAGINAS) en
+scripts/crear-guenon.py, ejecutar  python3 scripts/crear-guenon.py  y regenerar los audios:
+  uv run --no-project --with edge-tts scripts/generar-audios.py guenon-simbolos-ciencia-sagrada
+
+
+CARLOS VEGA · REVISIÓN DEL TEXTO (DICIEMBRE 2026)
+Las 77 hojas se transcribieron de nuevo leyendo los escaneos. Transcripciones por hoja
+en .revision/vega/fix/ y copia del OCR anterior en .revision/vega/original.html.
+Para corregir algo: editar el bloque en fix/, ejecutar  python3 .revision/vega/aplicar.py
+(reconstruye el HTML desde original.html) y regenerar los audios.
+
+
+FRASEOLOGÍA · EDICIÓN DIVIDIDA
+
+El libro se guarda en textos/vega-fraseologia/: un HTML por capítulo y sus
+imágenes en imagenes/. La entrada de catalogo.json conserva el libro como una
+sola tarjeta y enumera sus capítulos en chapters. Al agregar un capítulo,
+actualizar esa lista y los enlaces de la barra lateral en todos sus HTML.
+Cada capítulo tiene id y carpeta de audio propios; las preferencias se comparten
+y el último punto de lectura se recuerda entre capítulos. El HTML anterior
+redirige a la página correspondiente para conservar enlaces existentes.
+Generar o verificar sus audios con el identificador del libro:
+  uv run --no-project --with edge-tts scripts/generar-audios.py vega-fraseologia-volumen-1
+  uv run --no-project --with edge-tts scripts/generar-audios.py --verificar vega-fraseologia-volumen-1
+
+Para libros nuevos, crear una subcarpeta por libro, dividir sus capítulos en
+HTML y mantener los recursos gráficos separados; no crear un índice adicional
+cuando la navegación lateral ya cumpla esa función.

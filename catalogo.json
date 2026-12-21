@@ -66,6 +66,7 @@
     },
     {
       "id": "guenon-simbolos-ciencia-sagrada",
+      "hidden": true,
       "section": "tradicion",
       "title": "Símbolos fundamentales de la Ciencia Sagrada",
       "author": "René Guénon",
