@@ -3,6 +3,7 @@
     {
       "id": "ticio",
       "title": "El mito del arte y el mito del pueblo",
+      "favorite": true,
       "author": "Ticio Escobar",
       "file": "textos/Ticio Escobar - El mito del arte y el mito del pueblo.html",
       "description": "Edición de lectura con índice, voz y consulta de los escaneos originales.",
@@ -27,6 +28,7 @@
     {
       "id": "chamosa-capitulo-3",
       "title": "Breve historia del folclore argentino · Capítulo 3. El folclore criollo en la escena nacional",
+      "favorite": true,
       "author": "Oscar Chamosa",
       "file": "textos/Oscar Chamosa - Capitulo 3.html",
       "description": "Edición de lectura con índice, voz, notas y 21 escaneos originales. Páginas 101–140. La página 133 tiene el borde derecho recortado en el PDF; los fragmentos afectados están señalados entre corchetes. Este PDF termina en la página 140 y no incluye el apartado de notas: se conservan las llamadas 1–21, sin inventar su contenido.",
@@ -170,6 +172,7 @@
     {
       "id": "perez-bugallo-tradicionalismo",
       "title": "Tradicionalismo, nativismo y proyección folklórica en la música argentina: labor y huella de los Gómez Carrillo",
+      "favorite": true,
       "author": "Rubén Pérez Bugallo",
       "file": "textos/perez-bugallo/lectura.html",
       "description": "Edición de lectura y audio a partir del texto digital del PDF de 16 páginas. La extracción automática puede contener errores.",
