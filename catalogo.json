@@ -177,6 +177,161 @@
       "file": "textos/perez-bugallo/lectura.html",
       "description": "Edición de lectura y audio a partir del texto digital del PDF de 16 páginas. La extracción automática puede contener errores.",
       "section": "folklore"
+    },
+    {
+      "id": "america-profunda",
+      "title": "América Profunda · Coloquio, Simposio y Foro (México, 2003)",
+      "author": "PRATEC · CEDI · Gustavo Esteva, Grimaldo Rengifo y participantes",
+      "file": "textos/america-profunda/presentacion-introduccion.html",
+      "pdf": "libros originales/America_profunda-Rodolfo_Kusch.pdf",
+      "description": "Actas de 342 páginas del encuentro de pueblos y pensadores de América (Lima, 2007): inauguración, cuatro sesiones del Coloquio, Simposio, Foro y Acuerdos. Edición dividida en 16 partes, con voz. Texto digital del PDF; no es el libro de Kusch.",
+      "section": "folklore",
+      "chapters": [
+        {
+          "id": "america-profunda-presentacion-introduccion",
+          "title": "Presentación e Introducción",
+          "file": "textos/america-profunda/presentacion-introduccion.html",
+          "pages": [
+            5,
+            18
+          ]
+        },
+        {
+          "id": "america-profunda-coloquio-inauguracion",
+          "title": "Coloquio · Inauguración",
+          "file": "textos/america-profunda/coloquio-inauguracion.html",
+          "pages": [
+            19,
+            22
+          ]
+        },
+        {
+          "id": "america-profunda-coloquio-primera-sesion",
+          "title": "Coloquio · Primera sesión: Quiénes somos",
+          "file": "textos/america-profunda/coloquio-primera-sesion.html",
+          "pages": [
+            23,
+            59
+          ]
+        },
+        {
+          "id": "america-profunda-coloquio-segunda-sesion",
+          "title": "Coloquio · Segunda sesión: Qué tenemos en común",
+          "file": "textos/america-profunda/coloquio-segunda-sesion.html",
+          "pages": [
+            60,
+            89
+          ]
+        },
+        {
+          "id": "america-profunda-coloquio-tercera-sesion",
+          "title": "Coloquio · Tercera sesión: Nuestros sueños",
+          "file": "textos/america-profunda/coloquio-tercera-sesion.html",
+          "pages": [
+            90,
+            132
+          ]
+        },
+        {
+          "id": "america-profunda-coloquio-cuarta-sesion",
+          "title": "Coloquio · Cuarta sesión: El sentido de nuestras luchas",
+          "file": "textos/america-profunda/coloquio-cuarta-sesion.html",
+          "pages": [
+            133,
+            148
+          ]
+        },
+        {
+          "id": "america-profunda-simposio-inauguracion",
+          "title": "Simposio · Inauguración",
+          "file": "textos/america-profunda/simposio-inauguracion.html",
+          "pages": [
+            149,
+            152
+          ]
+        },
+        {
+          "id": "america-profunda-simposio-primera-sesion",
+          "title": "Simposio · Primera sesión: La buena vida, pluralismo radical",
+          "file": "textos/america-profunda/simposio-primera-sesion.html",
+          "pages": [
+            153,
+            185
+          ]
+        },
+        {
+          "id": "america-profunda-simposio-segunda-sesion",
+          "title": "Simposio · Segunda sesión: La convivencia, sistemas normativos",
+          "file": "textos/america-profunda/simposio-segunda-sesion.html",
+          "pages": [
+            186,
+            219
+          ]
+        },
+        {
+          "id": "america-profunda-simposio-tercera-sesion",
+          "title": "Simposio · Tercera sesión: El diálogo entre los diferentes, los acuerdos",
+          "file": "textos/america-profunda/simposio-tercera-sesion.html",
+          "pages": [
+            220,
+            255
+          ]
+        },
+        {
+          "id": "america-profunda-simposio-cuarta-sesion",
+          "title": "Simposio · Cuarta sesión: La transición, ¿democracia?",
+          "file": "textos/america-profunda/simposio-cuarta-sesion.html",
+          "pages": [
+            256,
+            281
+          ]
+        },
+        {
+          "id": "america-profunda-simposio-sur-profundo",
+          "title": "Simposio · Sesión especial: El Sur profundo",
+          "file": "textos/america-profunda/simposio-sur-profundo.html",
+          "pages": [
+            282,
+            295
+          ]
+        },
+        {
+          "id": "america-profunda-simposio-sesion-plenaria",
+          "title": "Simposio · Sesión plenaria: Conferencia, evaluación",
+          "file": "textos/america-profunda/simposio-sesion-plenaria.html",
+          "pages": [
+            296,
+            310
+          ]
+        },
+        {
+          "id": "america-profunda-foro",
+          "title": "Intervenciones, Manifiesto y Palabras finales",
+          "file": "textos/america-profunda/foro.html",
+          "pages": [
+            311,
+            325
+          ]
+        },
+        {
+          "id": "america-profunda-acuerdos",
+          "title": "Los acuerdos",
+          "file": "textos/america-profunda/acuerdos.html",
+          "pages": [
+            326,
+            332
+          ]
+        },
+        {
+          "id": "america-profunda-apendice-marco-conceptual",
+          "title": "Apéndice: El marco conceptual",
+          "file": "textos/america-profunda/apendice-marco-conceptual.html",
+          "pages": [
+            333,
+            336
+          ]
+        }
+      ]
     }
   ],
   "pending": [],

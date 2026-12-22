@@ -424,7 +424,8 @@ async def sintetizar(locuta: str, voz: str, destino: Path, reintentos: int = 5) 
     for intento in range(1, reintentos + 1):
         temporal = destino.with_suffix('.tmp')
         try:
-            await edge_tts.Communicate(locuta, voz).save(str(temporal))
+            # Sin tope, una conexión colgada detiene toda la generación.
+            await asyncio.wait_for(edge_tts.Communicate(locuta, voz).save(str(temporal)), timeout=180)
             if not mp3_valido(temporal):
                 raise RuntimeError('el MP3 salió vacío o inválido')
             temporal.replace(destino)
