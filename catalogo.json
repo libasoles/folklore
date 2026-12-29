@@ -453,6 +453,15 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ricoeur-simbolo-da-que-pensar",
+      "title": "El símbolo da que pensar",
+      "author": "Paul Ricoeur",
+      "file": "textos/ricoeur-simbolo-da-que-pensar.html",
+      "pdf": "libros originales/ricoeur-p-2004-finitud-y-culpabilidad.pdf",
+      "description": "Conclusión de «La simbólica del mal» (1960): el símbolo da, pero da que pensar. De la segunda ingenuidad al círculo hermenéutico («hay que comprender para creer y creer para comprender») y a la apuesta por una filosofía a partir de los símbolos. Versión ampliada del ensayo de 1959. Traducción de Cristina de Peretti, Julio Díaz Galán y Carolina Meloni (Trotta, 2004). Texto del PDF con OCR revisado, con voz y la nota plegada.",
+      "section": "simbolos"
     }
   ],
   "pending": [],
