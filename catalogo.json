@@ -1084,6 +1084,80 @@
       "pdf": "libros originales/freud-por-que-la-guerra.pdf",
       "description": "Carta abierta de Freud a Einstein (1932, publicada en 1933): el derecho y la violencia, la pulsión de destrucción y el proceso cultural como camino contra la guerra. Incluye la carta de Einstein y la nota introductoria de James Strachey. Traducción de Amorrortu. Con voz. Texto OCR del PDF.",
       "section": "psicologia"
+    },
+    {
+      "id": "freud-el-chiste",
+      "title": "El chiste y su relación con lo inconsciente",
+      "author": "Sigmund Freud",
+      "file": "textos/freud-el-chiste/capitulo-1.html",
+      "pdf": "libros originales/freud-el-chiste-y-su-relacion-con-lo-inconsciente.pdf",
+      "description": "Estudio de 1905 sobre la técnica, las tendencias y el mecanismo del placer del chiste, y su relación con el sueño, lo inconsciente y lo cómico. Traducción de Luis López-Ballesteros (Biblioteca Nueva). Edición en siete capítulos (partes analítica, sintética y teórica), con voz. Texto digital del PDF.",
+      "section": "psicologia",
+      "chapters": [
+        {
+          "id": "freud-el-chiste-capitulo-1",
+          "title": "1. Introducción",
+          "file": "textos/freud-el-chiste/capitulo-1.html",
+          "pages": [
+            1,
+            5
+          ]
+        },
+        {
+          "id": "freud-el-chiste-capitulo-2",
+          "title": "2. La técnica del chiste",
+          "file": "textos/freud-el-chiste/capitulo-2.html",
+          "pages": [
+            6,
+            50
+          ]
+        },
+        {
+          "id": "freud-el-chiste-capitulo-3",
+          "title": "3. Las intenciones del chiste",
+          "file": "textos/freud-el-chiste/capitulo-3.html",
+          "pages": [
+            51,
+            68
+          ]
+        },
+        {
+          "id": "freud-el-chiste-capitulo-4",
+          "title": "4. El mecanismo del placer y la psicogénesis del chiste",
+          "file": "textos/freud-el-chiste/capitulo-4.html",
+          "pages": [
+            69,
+            81
+          ]
+        },
+        {
+          "id": "freud-el-chiste-capitulo-5",
+          "title": "5. Los motivos del chiste. El chiste como fenómeno social",
+          "file": "textos/freud-el-chiste/capitulo-5.html",
+          "pages": [
+            82,
+            92
+          ]
+        },
+        {
+          "id": "freud-el-chiste-capitulo-6",
+          "title": "6. Relación del chiste con los sueños y lo inconsciente",
+          "file": "textos/freud-el-chiste/capitulo-6.html",
+          "pages": [
+            93,
+            105
+          ]
+        },
+        {
+          "id": "freud-el-chiste-capitulo-7",
+          "title": "7. El chiste y las especies de lo cómico",
+          "file": "textos/freud-el-chiste/capitulo-7.html",
+          "pages": [
+            106,
+            140
+          ]
+        }
+      ]
     }
   ],
   "pending": [],
