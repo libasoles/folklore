@@ -174,3 +174,20 @@ Generar o verificar sus audios con el identificador del libro:
 Para libros nuevos, crear una subcarpeta por libro, dividir sus capítulos en
 HTML y mantener los recursos gráficos separados; no crear un índice adicional
 cuando la navegación lateral ya cumpla esa función.
+
+
+SECCIÓN «SÍMBOLOS» · MIRCEA ELIADE, LO SAGRADO Y LO PROFANO · AGREGADO EL 29/12/2026
+
+catalogo.json tiene una sección nueva, "simbolos" (Símbolos), aparte de Folklore.
+«Lo sagrado y lo profano» (trad. Luis Gil, Guadarrama / Punto Omega, 1981) sale del
+texto digital de eliade-m-1957-lo-sagrado-y-lo-profano.pdf (sin OCR; conserva sus erratas).
+Edición dividida en textos/eliade-sagrado-profano/: Prólogo, Introducción y capítulos I–IV.
+Los números de página son los del PDF (coinciden con su índice). Las 110 notas al pie van
+plegadas al final de cada capítulo; las llamadas son <sup> y no se leen.
+Regenerar:  python3 scripts/crear-eliade.py   y luego los audios:
+  uv run --no-project --with edge-tts scripts/generar-audios.py $(python3 scripts/crear-eliade.py --ids)
+
+
+CABECERA DE LECTURA · DICIEMBRE 2026
+Buscar (lupa) y Ajustes (engranaje) son íconos de Lucide. El botón de tema está dentro
+de Ajustes, cuyas opciones se apilan verticalmente. Estilos en lector.css (al final).
