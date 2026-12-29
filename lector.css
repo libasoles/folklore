@@ -33,8 +33,8 @@ aside nav a[aria-current="location"]::before{opacity:1}
 .tts-player-group{display:flex;align-items:center;gap:2px;margin-left:-8px}
 .tts-player button{display:flex;align-items:center;justify-content:center;width:36px;height:44px;padding:0;border:0;background:transparent;color:var(--muted)}
 .tts-player button:hover{background:transparent;color:var(--accent)}
-.tts-player button svg{width:28px;height:28px;fill:currentColor;flex:none}
-.tts-player .tts-player-close svg{width:18px;height:18px;fill:none}
+.tts-player button svg{width:24px;height:24px;fill:none;stroke:currentColor;flex:none}
+.tts-player .tts-player-close svg{width:18px;height:18px}
 .tts-player .tts-player-follow{width:auto;gap:2px}
 .tts-player-follow span{display:none;font:500 11px/1.1 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;text-align:left}
 .tts-player-follow svg{opacity:.4}
@@ -55,3 +55,7 @@ header .settings{flex-direction:column;align-items:flex-end;gap:10px}
 header .settings label{width:min(250px,100%);justify-content:space-between}
 header .settings #theme{min-width:44px}
 @media(max-width:780px){header .controls .icon-button{width:36px;height:36px}header .settings{align-items:stretch}header .settings label{width:100%}}
+
+.tts-at svg{width:1.2em;height:1.2em;display:block;pointer-events:none}
+.tts-at[aria-pressed] svg,.tts-at svg{fill:none}
+#menu svg,#theme svg,.searchpanel svg{width:19px;height:19px;display:block;margin:auto}
