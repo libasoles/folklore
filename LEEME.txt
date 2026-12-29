@@ -205,3 +205,26 @@ p. 489 impresa = p. 469 del PDF), así que también se omiten las llamadas de no
 los del PDF. Se omiten fotografías (sus pies de foto sí están), carátula, créditos y «Acerca del autor».
 Regenerar:  python3 scripts/crear-sogyal.py   y luego los audios:
   uv run --no-project --with edge-tts scripts/generar-audios.py $(python3 scripts/crear-sogyal.py --ids)
+SECCIÓN «SÍMBOLOS» · RUDOLF OTTO, LO SANTO · AGREGADO EL 29/12/2026
+
+«Lo santo» (Das Heilige, 1917; trad. Fernando Vela, Alianza Editorial, 1980) sale del
+OCR de archive.org (ítem otto-r.-lo-santo.-lo-racional-y-lo-irracional-en-la-idea-de-dios-ocr-2001,
+descarga libre): libros originales/otto-r-lo-santo.pdf y su texto otto-r-lo-santo.txt (el *_djvu.txt,
+más limpio que la capa de texto del PDF). Edición en textos/otto-lo-santo/: 22 capítulos y el glosario
+del Apéndice. Folios = páginas del PDF. Las 89 notas van plegadas; en ~33 páginas el OCR no distinguió la
+llamada en el texto y la nota queda sin marca. El texto no está cotejado con el impreso.
+Regenerar:  python3 scripts/crear-otto.py   y luego los audios:
+  uv run --no-project --with edge-tts scripts/generar-audios.py $(python3 scripts/crear-otto.py --ids)
+(en zsh, usar un arreglo: IDS=("${(@f)$(python3 scripts/crear-otto.py --ids)}"))
+
+SECCIÓN «SÍMBOLOS» · ANANDA K. COOMARASWAMY, LA DANZA DE ŚIVA · AGREGADO EL 29/12/2026
+
+«La danza de Śiva. Ensayos sobre arte y cultura india» (trad. Eva Fernández del Campo y Pablo Giménez Dasí,
+Siruela, 1996): prólogo y siete ensayos, uno por HTML en textos/coomaraswamy-danza-siva/. Fuente: el escaneo de
+archive.org (coomaraswamy-la-danza-de-siva.pdf, en libros originales/). Su capa de texto no tiene tildes, así que
+se rehízo el OCR con Tesseract en español DENTRO DE DOCKER (python3 scripts/crear-coomaraswamy.py --ocr), con las
+notas reconocidas aparte y ampliadas. Las llamadas de nota se detectan sobre la imagen; en unas pocas páginas su lugar
+es aproximado. La transcripción del sánscrito es parcial. Texto sin cotejar con el impreso. Los números de página
+son los del libro; las láminas no se incluyen.
+Regenerar:  python3 scripts/crear-coomaraswamy.py   y luego los audios:
+  uv run --no-project --with edge-tts scripts/generar-audios.py $(python3 scripts/crear-coomaraswamy.py --ids)

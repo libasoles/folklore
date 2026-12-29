@@ -227,11 +227,12 @@ async function start(index,startPaused=false){
  await playUnit(token);
 }
 async function togglePause(){if(!active)return;paused=!paused;controls();if(paused){audio.pause()}else if(!waiting)try{await audio.play()}catch{message('Tocá ▶ nuevamente para habilitar el audio.');paused=true;controls()}}
+addEventListener('keyup',event=>{if((event.code==='Space'||event.key===' ')&&event.target instanceof Element&&event.target.closest('.tts-at,.tts-player button'))event.preventDefault()});
 addEventListener('keydown',event=>{
  if((event.code!=='Space'&&event.key!==' ')||event.altKey||event.ctrlKey||event.metaKey||event.shiftKey)return;
  const target=event.target;
  if(target instanceof Element&&(target.closest('input,textarea,select,a,[role="textbox"],[role="slider"],dialog[open]')||target.isContentEditable))return;
- if(target instanceof Element&&target.closest('button'))return;
+ if(target instanceof Element&&target.closest('button:not(.tts-at):not(.tts-player button)'))return;
  if(document.querySelector('dialog[open]'))return;
  event.preventDefault();if(event.repeat)return;
  if(active)togglePause();else start(visibleBlock());

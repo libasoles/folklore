@@ -682,6 +682,915 @@
       ]
     },
     {
+      "id": "freud-malestar-cultura",
+      "title": "El malestar en la cultura",
+      "author": "Sigmund Freud",
+      "file": "textos/freud-malestar-cultura/capitulo-1.html",
+      "pdf": "libros originales/freud-el-malestar-en-la-cultura.pdf",
+      "description": "Ensayo de 1930 sobre la felicidad, el sentimiento de culpa y el conflicto entre las exigencias de la cultura y los instintos. Traducción de Luis López-Ballesteros (Biblioteca Nueva). Edición dividida en ocho capítulos, con voz. Texto digital del PDF.",
+      "section": "psicologia",
+      "chapters": [
+        {
+          "id": "freud-malestar-cultura-capitulo-1",
+          "title": "Capítulo I",
+          "file": "textos/freud-malestar-cultura/capitulo-1.html",
+          "pages": [
+            1,
+            9
+          ]
+        },
+        {
+          "id": "freud-malestar-cultura-capitulo-2",
+          "title": "Capítulo II",
+          "file": "textos/freud-malestar-cultura/capitulo-2.html",
+          "pages": [
+            10,
+            20
+          ]
+        },
+        {
+          "id": "freud-malestar-cultura-capitulo-3",
+          "title": "Capítulo III",
+          "file": "textos/freud-malestar-cultura/capitulo-3.html",
+          "pages": [
+            22,
+            32
+          ]
+        },
+        {
+          "id": "freud-malestar-cultura-capitulo-4",
+          "title": "Capítulo IV",
+          "file": "textos/freud-malestar-cultura/capitulo-4.html",
+          "pages": [
+            33,
+            38
+          ]
+        },
+        {
+          "id": "freud-malestar-cultura-capitulo-5",
+          "title": "Capítulo V",
+          "file": "textos/freud-malestar-cultura/capitulo-5.html",
+          "pages": [
+            39,
+            46
+          ]
+        },
+        {
+          "id": "freud-malestar-cultura-capitulo-6",
+          "title": "Capítulo VI",
+          "file": "textos/freud-malestar-cultura/capitulo-6.html",
+          "pages": [
+            47,
+            51
+          ]
+        },
+        {
+          "id": "freud-malestar-cultura-capitulo-7",
+          "title": "Capítulo VII",
+          "file": "textos/freud-malestar-cultura/capitulo-7.html",
+          "pages": [
+            52,
+            62
+          ]
+        },
+        {
+          "id": "freud-malestar-cultura-capitulo-8",
+          "title": "Capítulo VIII",
+          "file": "textos/freud-malestar-cultura/capitulo-8.html",
+          "pages": [
+            63,
+            71
+          ]
+        }
+      ]
+    },
+    {
+      "id": "freud-porvenir-ilusion",
+      "title": "El porvenir de una ilusión",
+      "author": "Sigmund Freud",
+      "file": "textos/freud-porvenir-ilusion/capitulo-1.html",
+      "pdf": "libros originales/freud-el-porvenir-de-una-ilusion.pdf",
+      "description": "Ensayo de 1927 en que Freud examina el origen psicológico de las ideas religiosas, las ve como ilusiones nacidas de deseos infantiles y las confronta con la ciencia, en diálogo con un adversario imaginario. Traducción de Luis López-Ballesteros. Edición dividida en diez capítulos, con voz. Texto digital del PDF.",
+      "section": "psicologia",
+      "chapters": [
+        {
+          "id": "freud-porvenir-ilusion-capitulo-1",
+          "title": "Capítulo I",
+          "file": "textos/freud-porvenir-ilusion/capitulo-1.html",
+          "pages": [
+            1,
+            3
+          ]
+        },
+        {
+          "id": "freud-porvenir-ilusion-capitulo-2",
+          "title": "Capítulo II",
+          "file": "textos/freud-porvenir-ilusion/capitulo-2.html",
+          "pages": [
+            4,
+            7
+          ]
+        },
+        {
+          "id": "freud-porvenir-ilusion-capitulo-3",
+          "title": "Capítulo III",
+          "file": "textos/freud-porvenir-ilusion/capitulo-3.html",
+          "pages": [
+            8,
+            11
+          ]
+        },
+        {
+          "id": "freud-porvenir-ilusion-capitulo-4",
+          "title": "Capítulo IV",
+          "file": "textos/freud-porvenir-ilusion/capitulo-4.html",
+          "pages": [
+            12,
+            14
+          ]
+        },
+        {
+          "id": "freud-porvenir-ilusion-capitulo-5",
+          "title": "Capítulo V",
+          "file": "textos/freud-porvenir-ilusion/capitulo-5.html",
+          "pages": [
+            15,
+            18
+          ]
+        },
+        {
+          "id": "freud-porvenir-ilusion-capitulo-6",
+          "title": "Capítulo VI",
+          "file": "textos/freud-porvenir-ilusion/capitulo-6.html",
+          "pages": [
+            19,
+            21
+          ]
+        },
+        {
+          "id": "freud-porvenir-ilusion-capitulo-7",
+          "title": "Capítulo VII",
+          "file": "textos/freud-porvenir-ilusion/capitulo-7.html",
+          "pages": [
+            22,
+            25
+          ]
+        },
+        {
+          "id": "freud-porvenir-ilusion-capitulo-8",
+          "title": "Capítulo VIII",
+          "file": "textos/freud-porvenir-ilusion/capitulo-8.html",
+          "pages": [
+            26,
+            28
+          ]
+        },
+        {
+          "id": "freud-porvenir-ilusion-capitulo-9",
+          "title": "Capítulo IX",
+          "file": "textos/freud-porvenir-ilusion/capitulo-9.html",
+          "pages": [
+            29,
+            31
+          ]
+        },
+        {
+          "id": "freud-porvenir-ilusion-capitulo-10",
+          "title": "Capítulo X",
+          "file": "textos/freud-porvenir-ilusion/capitulo-10.html",
+          "pages": [
+            32,
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "id": "freud-mas-alla-principio-placer",
+      "title": "Más allá del principio de placer",
+      "author": "Sigmund Freud",
+      "file": "textos/freud-mas-alla-principio-placer/capitulo-1.html",
+      "pdf": "libros originales/freud-mas-alla-del-principio-de-placer.pdf",
+      "description": "Ensayo de 1920 en que Freud introduce la compulsión de repetición y la pulsión de muerte, más allá del principio de placer. Traducción de José L. Etcheverry (Amorrortu). Edición dividida en siete capítulos, con voz. Texto digital del PDF.",
+      "section": "psicologia",
+      "chapters": [
+        {
+          "id": "freud-mas-alla-principio-placer-capitulo-1",
+          "title": "Capítulo I",
+          "file": "textos/freud-mas-alla-principio-placer/capitulo-1.html",
+          "pages": [
+            1,
+            3
+          ]
+        },
+        {
+          "id": "freud-mas-alla-principio-placer-capitulo-2",
+          "title": "Capítulo II",
+          "file": "textos/freud-mas-alla-principio-placer/capitulo-2.html",
+          "pages": [
+            4,
+            8
+          ]
+        },
+        {
+          "id": "freud-mas-alla-principio-placer-capitulo-3",
+          "title": "Capítulo III",
+          "file": "textos/freud-mas-alla-principio-placer/capitulo-3.html",
+          "pages": [
+            9,
+            13
+          ]
+        },
+        {
+          "id": "freud-mas-alla-principio-placer-capitulo-4",
+          "title": "Capítulo IV",
+          "file": "textos/freud-mas-alla-principio-placer/capitulo-4.html",
+          "pages": [
+            14,
+            21
+          ]
+        },
+        {
+          "id": "freud-mas-alla-principio-placer-capitulo-5",
+          "title": "Capítulo V",
+          "file": "textos/freud-mas-alla-principio-placer/capitulo-5.html",
+          "pages": [
+            22,
+            29
+          ]
+        },
+        {
+          "id": "freud-mas-alla-principio-placer-capitulo-6",
+          "title": "Capítulo VI",
+          "file": "textos/freud-mas-alla-principio-placer/capitulo-6.html",
+          "pages": [
+            30,
+            42
+          ]
+        },
+        {
+          "id": "freud-mas-alla-principio-placer-capitulo-7",
+          "title": "Capítulo VII",
+          "file": "textos/freud-mas-alla-principio-placer/capitulo-7.html",
+          "pages": [
+            43,
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "id": "freud-psicologia-masas",
+      "title": "Psicología de las masas y análisis del yo",
+      "author": "Sigmund Freud",
+      "file": "textos/freud-psicologia-masas/capitulo-1.html",
+      "pdf": "libros originales/freud-psicologia-de-las-masas-y-analisis-del-yo.pdf",
+      "description": "Ensayo de 1921 sobre la psicología de las multitudes, la Iglesia y el ejército como masas artificiales, la identificación, el enamoramiento y la hipnosis, y la horda primitiva. Traducción no indicada en la fuente (edición «Libro libre»). Edición dividida en doce capítulos, con voz. Texto digital del PDF.",
+      "section": "psicologia",
+      "chapters": [
+        {
+          "id": "freud-psicologia-masas-capitulo-1",
+          "title": "Capítulo I. Introducción",
+          "file": "textos/freud-psicologia-masas/capitulo-1.html",
+          "pages": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "freud-psicologia-masas-capitulo-2",
+          "title": "Capítulo II. El alma colectiva, según Le Bon",
+          "file": "textos/freud-psicologia-masas/capitulo-2.html",
+          "pages": [
+            3,
+            12
+          ]
+        },
+        {
+          "id": "freud-psicologia-masas-capitulo-3",
+          "title": "Capítulo III. Otras concepciones de la vida anímica colectiva",
+          "file": "textos/freud-psicologia-masas/capitulo-3.html",
+          "pages": [
+            13,
+            18
+          ]
+        },
+        {
+          "id": "freud-psicologia-masas-capitulo-4",
+          "title": "Capítulo IV. Sugestión y libido",
+          "file": "textos/freud-psicologia-masas/capitulo-4.html",
+          "pages": [
+            19,
+            23
+          ]
+        },
+        {
+          "id": "freud-psicologia-masas-capitulo-5",
+          "title": "Capítulo V. Dos masas artificiales: la Iglesia y el ejército",
+          "file": "textos/freud-psicologia-masas/capitulo-5.html",
+          "pages": [
+            24,
+            29
+          ]
+        },
+        {
+          "id": "freud-psicologia-masas-capitulo-6",
+          "title": "Capítulo VI. Otros problemas y orientaciones",
+          "file": "textos/freud-psicologia-masas/capitulo-6.html",
+          "pages": [
+            30,
+            33
+          ]
+        },
+        {
+          "id": "freud-psicologia-masas-capitulo-7",
+          "title": "Capítulo VII. La identificación",
+          "file": "textos/freud-psicologia-masas/capitulo-7.html",
+          "pages": [
+            34,
+            39
+          ]
+        },
+        {
+          "id": "freud-psicologia-masas-capitulo-8",
+          "title": "Capítulo VIII. Enamoramiento e hipnosis",
+          "file": "textos/freud-psicologia-masas/capitulo-8.html",
+          "pages": [
+            40,
+            45
+          ]
+        },
+        {
+          "id": "freud-psicologia-masas-capitulo-9",
+          "title": "Capítulo IX. El instinto gregario",
+          "file": "textos/freud-psicologia-masas/capitulo-9.html",
+          "pages": [
+            46,
+            50
+          ]
+        },
+        {
+          "id": "freud-psicologia-masas-capitulo-10",
+          "title": "Capítulo X. La masa y la horda primitiva",
+          "file": "textos/freud-psicologia-masas/capitulo-10.html",
+          "pages": [
+            51,
+            55
+          ]
+        },
+        {
+          "id": "freud-psicologia-masas-capitulo-11",
+          "title": "Capítulo XI. Una fase del Yo",
+          "file": "textos/freud-psicologia-masas/capitulo-11.html",
+          "pages": [
+            56,
+            61
+          ]
+        },
+        {
+          "id": "freud-psicologia-masas-capitulo-12",
+          "title": "Capítulo XII. Consideraciones suplementarias",
+          "file": "textos/freud-psicologia-masas/capitulo-12.html",
+          "pages": [
+            62,
+            72
+          ]
+        }
+      ]
+    },
+    {
+      "id": "freud-duelo-melancolia",
+      "title": "Duelo y melancolía",
+      "author": "Sigmund Freud",
+      "file": "textos/freud-duelo-melancolia/texto.html",
+      "pdf": "libros originales/freud-duelo-y-melancolia.pdf",
+      "description": "Ensayo de 1917 (escrito en 1915) que compara el duelo normal con la melancolía: la pérdida del objeto, la identificación del yo con el objeto perdido y la ambivalencia. Traducción de Amorrortu, con las notas de James Strachey. Con voz. Texto digital del PDF.",
+      "section": "psicologia"
+    },
+    {
+      "id": "freud-lo-siniestro",
+      "title": "Lo siniestro",
+      "author": "Sigmund Freud",
+      "file": "textos/freud-lo-siniestro/texto.html",
+      "pdf": "libros originales/freud-lo-siniestro.pdf",
+      "description": "Ensayo de 1919 sobre lo «unheimlich»: lo espantoso que remite a lo familiar de antaño, el doble, el complejo de castración y el retorno de lo reprimido, con ejemplos de Hoffmann y de la ficción. Traducción de Luis López-Ballesteros (Biblioteca Nueva). Tres secciones, con voz. Texto digital del PDF.",
+      "section": "psicologia"
+    },
+    {
+      "id": "freud-por-que-la-guerra",
+      "title": "¿Por qué la guerra?",
+      "author": "Sigmund Freud",
+      "file": "textos/freud-por-que-la-guerra/texto.html",
+      "pdf": "libros originales/freud-por-que-la-guerra.pdf",
+      "description": "Carta abierta de Freud a Einstein (1932, publicada en 1933): el derecho y la violencia, la pulsión de destrucción y el proceso cultural como camino contra la guerra. Incluye la carta de Einstein y la nota introductoria de James Strachey. Traducción de Amorrortu. Con voz. Texto OCR del PDF.",
+      "section": "psicologia"
+    },
+    {
+      "id": "freud-el-chiste",
+      "title": "El chiste y su relación con lo inconsciente",
+      "author": "Sigmund Freud",
+      "file": "textos/freud-el-chiste/capitulo-1.html",
+      "pdf": "libros originales/freud-el-chiste-y-su-relacion-con-lo-inconsciente.pdf",
+      "description": "Estudio de 1905 sobre la técnica, las tendencias y el mecanismo del placer del chiste, y su relación con el sueño, lo inconsciente y lo cómico. Traducción de Luis López-Ballesteros (Biblioteca Nueva). Edición en siete capítulos (partes analítica, sintética y teórica), con voz. Texto digital del PDF.",
+      "section": "psicologia",
+      "chapters": [
+        {
+          "id": "freud-el-chiste-capitulo-1",
+          "title": "1. Introducción",
+          "file": "textos/freud-el-chiste/capitulo-1.html",
+          "pages": [
+            1,
+            5
+          ]
+        },
+        {
+          "id": "freud-el-chiste-capitulo-2",
+          "title": "2. La técnica del chiste",
+          "file": "textos/freud-el-chiste/capitulo-2.html",
+          "pages": [
+            6,
+            50
+          ]
+        },
+        {
+          "id": "freud-el-chiste-capitulo-3",
+          "title": "3. Las intenciones del chiste",
+          "file": "textos/freud-el-chiste/capitulo-3.html",
+          "pages": [
+            51,
+            68
+          ]
+        },
+        {
+          "id": "freud-el-chiste-capitulo-4",
+          "title": "4. El mecanismo del placer y la psicogénesis del chiste",
+          "file": "textos/freud-el-chiste/capitulo-4.html",
+          "pages": [
+            69,
+            81
+          ]
+        },
+        {
+          "id": "freud-el-chiste-capitulo-5",
+          "title": "5. Los motivos del chiste. El chiste como fenómeno social",
+          "file": "textos/freud-el-chiste/capitulo-5.html",
+          "pages": [
+            82,
+            92
+          ]
+        },
+        {
+          "id": "freud-el-chiste-capitulo-6",
+          "title": "6. Relación del chiste con los sueños y lo inconsciente",
+          "file": "textos/freud-el-chiste/capitulo-6.html",
+          "pages": [
+            93,
+            105
+          ]
+        },
+        {
+          "id": "freud-el-chiste-capitulo-7",
+          "title": "7. El chiste y las especies de lo cómico",
+          "file": "textos/freud-el-chiste/capitulo-7.html",
+          "pages": [
+            106,
+            140
+          ]
+        }
+      ]
+    },
+    {
+      "id": "freud-psicopatologia-vida-cotidiana",
+      "title": "Psicopatología de la vida cotidiana",
+      "author": "Sigmund Freud",
+      "file": "textos/freud-psicopatologia-vida-cotidiana/capitulo-1.html",
+      "pdf": "libros originales/freud-psicopatologia-de-la-vida-cotidiana.pdf",
+      "description": "Obra de 1901 en que Freud analiza el olvido de nombres, los lapsus orales y de escritura, los actos fallidos y los errores de la vida diaria como manifestaciones de motivos inconscientes. Traducción de Luis López-Ballesteros (Biblioteca Nueva). Edición dividida en doce capítulos, con voz. Texto digital del PDF.",
+      "section": "psicologia",
+      "chapters": [
+        {
+          "id": "freud-psicopatologia-vida-cotidiana-capitulo-1",
+          "title": "I. Olvido de nombres propios",
+          "file": "textos/freud-psicopatologia-vida-cotidiana/capitulo-1.html",
+          "pages": [
+            1,
+            5
+          ]
+        },
+        {
+          "id": "freud-psicopatologia-vida-cotidiana-capitulo-2",
+          "title": "II. Olvido de palabras extranjeras",
+          "file": "textos/freud-psicopatologia-vida-cotidiana/capitulo-2.html",
+          "pages": [
+            6,
+            9
+          ]
+        },
+        {
+          "id": "freud-psicopatologia-vida-cotidiana-capitulo-3",
+          "title": "III. Olvido de nombres y de series de palabras",
+          "file": "textos/freud-psicopatologia-vida-cotidiana/capitulo-3.html",
+          "pages": [
+            10,
+            28
+          ]
+        },
+        {
+          "id": "freud-psicopatologia-vida-cotidiana-capitulo-4",
+          "title": "IV. Recuerdos infantiles y recuerdos encubridores",
+          "file": "textos/freud-psicopatologia-vida-cotidiana/capitulo-4.html",
+          "pages": [
+            29,
+            34
+          ]
+        },
+        {
+          "id": "freud-psicopatologia-vida-cotidiana-capitulo-5",
+          "title": "V. Equivocaciones orales (Lapsus linguae)",
+          "file": "textos/freud-psicopatologia-vida-cotidiana/capitulo-5.html",
+          "pages": [
+            35,
+            68
+          ]
+        },
+        {
+          "id": "freud-psicopatologia-vida-cotidiana-capitulo-6",
+          "title": "VI. Equivocaciones en la lectura y en la escritura",
+          "file": "textos/freud-psicopatologia-vida-cotidiana/capitulo-6.html",
+          "pages": [
+            69,
+            84
+          ]
+        },
+        {
+          "id": "freud-psicopatologia-vida-cotidiana-capitulo-7",
+          "title": "VII. Olvido de impresiones y propósitos",
+          "file": "textos/freud-psicopatologia-vida-cotidiana/capitulo-7.html",
+          "pages": [
+            85,
+            99
+          ]
+        },
+        {
+          "id": "freud-psicopatologia-vida-cotidiana-capitulo-8",
+          "title": "VIII. Torpezas o actos de término erróneo",
+          "file": "textos/freud-psicopatologia-vida-cotidiana/capitulo-8.html",
+          "pages": [
+            100,
+            117
+          ]
+        },
+        {
+          "id": "freud-psicopatologia-vida-cotidiana-capitulo-9",
+          "title": "IX. Actos sintomáticos y casuales",
+          "file": "textos/freud-psicopatologia-vida-cotidiana/capitulo-9.html",
+          "pages": [
+            118,
+            134
+          ]
+        },
+        {
+          "id": "freud-psicopatologia-vida-cotidiana-capitulo-10",
+          "title": "X. Errores",
+          "file": "textos/freud-psicopatologia-vida-cotidiana/capitulo-10.html",
+          "pages": [
+            135,
+            142
+          ]
+        },
+        {
+          "id": "freud-psicopatologia-vida-cotidiana-capitulo-11",
+          "title": "XI. Actos fallidos combinados",
+          "file": "textos/freud-psicopatologia-vida-cotidiana/capitulo-11.html",
+          "pages": [
+            143,
+            149
+          ]
+        },
+        {
+          "id": "freud-psicopatologia-vida-cotidiana-capitulo-12",
+          "title": "XII. Determinismo, creencia en la casualidad y en la superstición. Consideraciones",
+          "file": "textos/freud-psicopatologia-vida-cotidiana/capitulo-12.html",
+          "pages": [
+            150,
+            173
+          ]
+        }
+      ]
+    },
+    {
+      "id": "freud-tres-ensayos-teoria-sexual",
+      "title": "Tres ensayos de teoría sexual",
+      "author": "Sigmund Freud",
+      "file": "textos/freud-tres-ensayos-teoria-sexual/prologo-segunda-edicion.html",
+      "pdf": "libros originales/freud-tres-ensayos-de-teoria-sexual.pdf",
+      "description": "Obra de 1905 en la que Freud expone su teoría de la sexualidad: las aberraciones sexuales, la sexualidad infantil y las metamorfosis de la pubertad, con los prólogos de las ediciones posteriores, los agregados de 1910 a 1924 y el resumen final. Traducción de José L. Etcheverry (Amorrortu). Edición dividida en siete capítulos, con voz. Texto digital del PDF; las notas al pie van plegadas y sin audio.",
+      "section": "psicologia",
+      "chapters": [
+        {
+          "id": "freud-tres-ensayos-teoria-sexual-prologo-segunda-edicion",
+          "title": "Prólogo a la segunda edición",
+          "file": "textos/freud-tres-ensayos-teoria-sexual/prologo-segunda-edicion.html",
+          "pages": [
+            117,
+            117
+          ]
+        },
+        {
+          "id": "freud-tres-ensayos-teoria-sexual-prologo-tercera-edicion",
+          "title": "Prólogo a la tercera edición",
+          "file": "textos/freud-tres-ensayos-teoria-sexual/prologo-tercera-edicion.html",
+          "pages": [
+            118,
+            119
+          ]
+        },
+        {
+          "id": "freud-tres-ensayos-teoria-sexual-prologo-cuarta-edicion",
+          "title": "Prólogo a la cuarta edición",
+          "file": "textos/freud-tres-ensayos-teoria-sexual/prologo-cuarta-edicion.html",
+          "pages": [
+            120,
+            121
+          ]
+        },
+        {
+          "id": "freud-tres-ensayos-teoria-sexual-ensayo-1",
+          "title": "I. Las aberraciones sexuales",
+          "file": "textos/freud-tres-ensayos-teoria-sexual/ensayo-1.html",
+          "pages": [
+            123,
+            156
+          ]
+        },
+        {
+          "id": "freud-tres-ensayos-teoria-sexual-ensayo-2",
+          "title": "II. La sexualidad infantil",
+          "file": "textos/freud-tres-ensayos-teoria-sexual/ensayo-2.html",
+          "pages": [
+            157,
+            187
+          ]
+        },
+        {
+          "id": "freud-tres-ensayos-teoria-sexual-ensayo-3",
+          "title": "III. Las metamorfosis de la pubertad",
+          "file": "textos/freud-tres-ensayos-teoria-sexual/ensayo-3.html",
+          "pages": [
+            189,
+            209
+          ]
+        },
+        {
+          "id": "freud-tres-ensayos-teoria-sexual-resumen",
+          "title": "Resumen",
+          "file": "textos/freud-tres-ensayos-teoria-sexual/resumen.html",
+          "pages": [
+            211,
+            222
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rappaport-ritual-religion",
+      "title": "Ritual y religión en la formación de la humanidad",
+      "author": "Roy A. Rappaport",
+      "file": "textos/rappaport-ritual-religion/presentacion.html",
+      "pdf": "libros originales/rappaport-ritual-religion.pdf",
+      "description": "El ritual como matriz de la religión y de lo humano: su forma, el tiempo y el orden litúrgico, lo sagrado, lo santo y lo numinoso, y el papel de la religión en la adaptación (Rappaport, 1999, obra póstuma). Traducción de Sabino Perea (Cambridge University Press, Madrid, 2001). Presentación de Keith Hart. Edición dividida en 16 partes, con voz y notas plegadas. Texto reconocido (OCR) de un escaneo, con correcciones; sin bibliografía ni índice analítico.",
+      "section": "simbolos",
+      "chapters": [
+        {
+          "id": "rappaport-ritual-religion-presentacion",
+          "title": "Presentación",
+          "file": "textos/rappaport-ritual-religion/presentacion.html",
+          "pages": [
+            9,
+            15
+          ]
+        },
+        {
+          "id": "rappaport-ritual-religion-prologo",
+          "title": "Prólogo",
+          "file": "textos/rappaport-ritual-religion/prologo.html",
+          "pages": [
+            17,
+            20
+          ]
+        },
+        {
+          "id": "rappaport-ritual-religion-capitulo-1",
+          "title": "1. Introducción",
+          "file": "textos/rappaport-ritual-religion/capitulo-1.html",
+          "pages": [
+            21,
+            53
+          ]
+        },
+        {
+          "id": "rappaport-ritual-religion-capitulo-2",
+          "title": "2. El ritual y sus formas",
+          "file": "textos/rappaport-ritual-religion/capitulo-2.html",
+          "pages": [
+            55,
+            116
+          ]
+        },
+        {
+          "id": "rappaport-ritual-religion-capitulo-3",
+          "title": "3. Mensajes autorreferenciales",
+          "file": "textos/rappaport-ritual-religion/capitulo-3.html",
+          "pages": [
+            117,
+            165
+          ]
+        },
+        {
+          "id": "rappaport-ritual-religion-capitulo-4",
+          "title": "4. Representaciones de significado",
+          "file": "textos/rappaport-ritual-religion/capitulo-4.html",
+          "pages": [
+            167,
+            207
+          ]
+        },
+        {
+          "id": "rappaport-ritual-religion-capitulo-5",
+          "title": "5. Palabra y acto; forma y sustancia",
+          "file": "textos/rappaport-ritual-religion/capitulo-5.html",
+          "pages": [
+            209,
+            246
+          ]
+        },
+        {
+          "id": "rappaport-ritual-religion-capitulo-6",
+          "title": "6. Tiempo y orden litúrgico",
+          "file": "textos/rappaport-ritual-religion/capitulo-6.html",
+          "pages": [
+            247,
+            308
+          ]
+        },
+        {
+          "id": "rappaport-ritual-religion-capitulo-7",
+          "title": "7. Intervalos, eternidad y communitas",
+          "file": "textos/rappaport-ritual-religion/capitulo-7.html",
+          "pages": [
+            310,
+            335
+          ]
+        },
+        {
+          "id": "rappaport-ritual-religion-capitulo-8",
+          "title": "8. Simultaneidad y jerarquía",
+          "file": "textos/rappaport-ritual-religion/capitulo-8.html",
+          "pages": [
+            337,
+            389
+          ]
+        },
+        {
+          "id": "rappaport-ritual-religion-capitulo-9",
+          "title": "9. La idea de lo sagrado",
+          "file": "textos/rappaport-ritual-religion/capitulo-9.html",
+          "pages": [
+            390,
+            435
+          ]
+        },
+        {
+          "id": "rappaport-ritual-religion-capitulo-10",
+          "title": "10. La santificación",
+          "file": "textos/rappaport-ritual-religion/capitulo-10.html",
+          "pages": [
+            437,
+            478
+          ]
+        },
+        {
+          "id": "rappaport-ritual-religion-capitulo-11",
+          "title": "11. Verdad y orden",
+          "file": "textos/rappaport-ritual-religion/capitulo-11.html",
+          "pages": [
+            479,
+            512
+          ]
+        },
+        {
+          "id": "rappaport-ritual-religion-capitulo-12",
+          "title": "12. Lo numinoso, lo santo y lo divino",
+          "file": "textos/rappaport-ritual-religion/capitulo-12.html",
+          "pages": [
+            514,
+            557
+          ]
+        },
+        {
+          "id": "rappaport-ritual-religion-capitulo-13",
+          "title": "13. La religión en la adaptación",
+          "file": "textos/rappaport-ritual-religion/capitulo-13.html",
+          "pages": [
+            559,
+            599
+          ]
+        },
+        {
+          "id": "rappaport-ritual-religion-capitulo-14",
+          "title": "14. La ruptura de lo santo y su salvación",
+          "file": "textos/rappaport-ritual-religion/capitulo-14.html",
+          "pages": [
+            601,
+            632
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coomaraswamy-danza-siva",
+      "title": "La danza de Śiva",
+      "author": "Ananda K. Coomaraswamy",
+      "file": "textos/coomaraswamy-danza-siva/prologo.html",
+      "pdf": "libros originales/coomaraswamy-la-danza-de-siva.pdf",
+      "description": "Siete ensayos sobre arte y cultura india: la visión hindú del arte, teoría de la belleza, el arte como estado, los budistas primitivos, la danza de Śiva como símbolo del cosmos, las imágenes de muchos brazos y la música. Traducción de Eva Fernández del Campo y Pablo Giménez Dasí (Siruela, 1996). Edición por capítulos, con voz y notas plegadas. Texto de OCR del escaneo.",
+      "section": "simbolos",
+      "chapters": [
+        {
+          "id": "coomaraswamy-danza-siva-prologo",
+          "title": "Prólogo",
+          "file": "textos/coomaraswamy-danza-siva/prologo.html",
+          "pages": [
+            9,
+            11
+          ]
+        },
+        {
+          "id": "coomaraswamy-danza-siva-capitulo-1",
+          "title": "1. La visión hindú del arte",
+          "file": "textos/coomaraswamy-danza-siva/capitulo-1.html",
+          "pages": [
+            15,
+            29
+          ]
+        },
+        {
+          "id": "coomaraswamy-danza-siva-capitulo-2",
+          "title": "2. Teoría de la belleza",
+          "file": "textos/coomaraswamy-danza-siva/capitulo-2.html",
+          "pages": [
+            31,
+            41
+          ]
+        },
+        {
+          "id": "coomaraswamy-danza-siva-capitulo-3",
+          "title": "3. La belleza es un estado",
+          "file": "textos/coomaraswamy-danza-siva/capitulo-3.html",
+          "pages": [
+            43,
+            53
+          ]
+        },
+        {
+          "id": "coomaraswamy-danza-siva-capitulo-4",
+          "title": "4. Los budistas primitivos",
+          "file": "textos/coomaraswamy-danza-siva/capitulo-4.html",
+          "pages": [
+            55,
+            73
+          ]
+        },
+        {
+          "id": "coomaraswamy-danza-siva-capitulo-5",
+          "title": "5. La danza de Śiva",
+          "file": "textos/coomaraswamy-danza-siva/capitulo-5.html",
+          "pages": [
+            77,
+            98
+          ]
+        },
+        {
+          "id": "coomaraswamy-danza-siva-capitulo-6",
+          "title": "6. Imágenes con muchos brazos",
+          "file": "textos/coomaraswamy-danza-siva/capitulo-6.html",
+          "pages": [
+            99,
+            107
+          ]
+        },
+        {
+          "id": "coomaraswamy-danza-siva-capitulo-7",
+          "title": "7. La música india",
+          "file": "textos/coomaraswamy-danza-siva/capitulo-7.html",
+          "pages": [
+            109,
+            119
+          ]
+        }
+      ]
+    },
+    {
       "id": "sogyal-vida-muerte",
       "title": "El libro tibetano de la vida y de la muerte",
       "author": "Sogyal Rimpoché",
@@ -967,7 +1876,13 @@
     {
       "id": "tradicion",
       "title": "Tradición y simbolismo · René Guénon",
-      "description": "Textos de René Guénon sobre el simbolismo tradicional y la ciencia sagrada, aparte de la bibliografía de folklore."
+      "description": "Textos de René Guénon sobre el simbolismo tradicional y la ciencia sagrada, aparte de la bibliografía de folklore.",
+      "label": "Tradición"
+    },
+    {
+      "id": "psicologia",
+      "title": "Psicología",
+      "label": "Psicología"
     },
     {
       "id": "espiritualidad",
