@@ -332,6 +332,62 @@
           ]
         }
       ]
+    },
+    {
+      "id": "eliade-eterno-retorno",
+      "title": "El mito del eterno retorno",
+      "author": "Mircea Eliade",
+      "file": "textos/eliade-eterno-retorno/prologo.html",
+      "pdf": "libros originales/eliade-m-1949-el-mito-del-eterno-retorno.pdf",
+      "description": "Arquetipos y repetición: cómo el hombre arcaico se rebela contra el tiempo histórico mediante el mito, el rito y la regeneración periódica del tiempo, y qué queda de ello en el hombre moderno ante el «terror a la historia». Eliade (1949), traducción de Ricardo Anaya (Emecé, 2001). Edición dividida en 5 partes, con voz y notas plegadas. Texto digital del PDF.",
+      "section": "simbolos",
+      "chapters": [
+        {
+          "id": "eliade-eterno-retorno-prologo",
+          "title": "Prólogo a la edición francesa",
+          "file": "textos/eliade-eterno-retorno/prologo.html",
+          "pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "id": "eliade-eterno-retorno-capitulo-1",
+          "title": "I. Arquetipos y repetición",
+          "file": "textos/eliade-eterno-retorno/capitulo-1.html",
+          "pages": [
+            7,
+            33
+          ]
+        },
+        {
+          "id": "eliade-eterno-retorno-capitulo-2",
+          "title": "II. La regeneración del tiempo: «año», Año Nuevo, cosmogonía",
+          "file": "textos/eliade-eterno-retorno/capitulo-2.html",
+          "pages": [
+            34,
+            57
+          ]
+        },
+        {
+          "id": "eliade-eterno-retorno-capitulo-3",
+          "title": "III. «Desdicha» e «historia»: «normalidad» del sufrimiento",
+          "file": "textos/eliade-eterno-retorno/capitulo-3.html",
+          "pages": [
+            58,
+            87
+          ]
+        },
+        {
+          "id": "eliade-eterno-retorno-capitulo-4",
+          "title": "IV. El «terror a la historia»: la supervivencia del mito del «eterno retorno»",
+          "file": "textos/eliade-eterno-retorno/capitulo-4.html",
+          "pages": [
+            88,
+            103
+          ]
+        }
+      ]
     }
   ],
   "pending": [],
@@ -339,6 +395,10 @@
     {
       "id": "folklore",
       "title": "Folklore"
+    },
+    {
+      "id": "simbolos",
+      "title": "Símbolos"
     },
     {
       "id": "tradicion",
