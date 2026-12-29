@@ -1351,6 +1351,161 @@
           ]
         }
       ]
+    },
+    {
+      "id": "rappaport-ritual-religion",
+      "title": "Ritual y religión en la formación de la humanidad",
+      "author": "Roy A. Rappaport",
+      "file": "textos/rappaport-ritual-religion/presentacion.html",
+      "pdf": "libros originales/rappaport-ritual-religion.pdf",
+      "description": "El ritual como matriz de la religión y de lo humano: su forma, el tiempo y el orden litúrgico, lo sagrado, lo santo y lo numinoso, y el papel de la religión en la adaptación (Rappaport, 1999, obra póstuma). Traducción de Sabino Perea (Cambridge University Press, Madrid, 2001). Presentación de Keith Hart. Edición dividida en 16 partes, con voz y notas plegadas. Texto reconocido (OCR) de un escaneo, con correcciones; sin bibliografía ni índice analítico.",
+      "section": "simbolos",
+      "chapters": [
+        {
+          "id": "rappaport-ritual-religion-presentacion",
+          "title": "Presentación",
+          "file": "textos/rappaport-ritual-religion/presentacion.html",
+          "pages": [
+            9,
+            15
+          ]
+        },
+        {
+          "id": "rappaport-ritual-religion-prologo",
+          "title": "Prólogo",
+          "file": "textos/rappaport-ritual-religion/prologo.html",
+          "pages": [
+            17,
+            20
+          ]
+        },
+        {
+          "id": "rappaport-ritual-religion-capitulo-1",
+          "title": "1. Introducción",
+          "file": "textos/rappaport-ritual-religion/capitulo-1.html",
+          "pages": [
+            21,
+            53
+          ]
+        },
+        {
+          "id": "rappaport-ritual-religion-capitulo-2",
+          "title": "2. El ritual y sus formas",
+          "file": "textos/rappaport-ritual-religion/capitulo-2.html",
+          "pages": [
+            55,
+            116
+          ]
+        },
+        {
+          "id": "rappaport-ritual-religion-capitulo-3",
+          "title": "3. Mensajes autorreferenciales",
+          "file": "textos/rappaport-ritual-religion/capitulo-3.html",
+          "pages": [
+            117,
+            165
+          ]
+        },
+        {
+          "id": "rappaport-ritual-religion-capitulo-4",
+          "title": "4. Representaciones de significado",
+          "file": "textos/rappaport-ritual-religion/capitulo-4.html",
+          "pages": [
+            167,
+            207
+          ]
+        },
+        {
+          "id": "rappaport-ritual-religion-capitulo-5",
+          "title": "5. Palabra y acto; forma y sustancia",
+          "file": "textos/rappaport-ritual-religion/capitulo-5.html",
+          "pages": [
+            209,
+            246
+          ]
+        },
+        {
+          "id": "rappaport-ritual-religion-capitulo-6",
+          "title": "6. Tiempo y orden litúrgico",
+          "file": "textos/rappaport-ritual-religion/capitulo-6.html",
+          "pages": [
+            247,
+            308
+          ]
+        },
+        {
+          "id": "rappaport-ritual-religion-capitulo-7",
+          "title": "7. Intervalos, eternidad y communitas",
+          "file": "textos/rappaport-ritual-religion/capitulo-7.html",
+          "pages": [
+            310,
+            335
+          ]
+        },
+        {
+          "id": "rappaport-ritual-religion-capitulo-8",
+          "title": "8. Simultaneidad y jerarquía",
+          "file": "textos/rappaport-ritual-religion/capitulo-8.html",
+          "pages": [
+            337,
+            389
+          ]
+        },
+        {
+          "id": "rappaport-ritual-religion-capitulo-9",
+          "title": "9. La idea de lo sagrado",
+          "file": "textos/rappaport-ritual-religion/capitulo-9.html",
+          "pages": [
+            390,
+            435
+          ]
+        },
+        {
+          "id": "rappaport-ritual-religion-capitulo-10",
+          "title": "10. La santificación",
+          "file": "textos/rappaport-ritual-religion/capitulo-10.html",
+          "pages": [
+            437,
+            478
+          ]
+        },
+        {
+          "id": "rappaport-ritual-religion-capitulo-11",
+          "title": "11. Verdad y orden",
+          "file": "textos/rappaport-ritual-religion/capitulo-11.html",
+          "pages": [
+            479,
+            512
+          ]
+        },
+        {
+          "id": "rappaport-ritual-religion-capitulo-12",
+          "title": "12. Lo numinoso, lo santo y lo divino",
+          "file": "textos/rappaport-ritual-religion/capitulo-12.html",
+          "pages": [
+            514,
+            557
+          ]
+        },
+        {
+          "id": "rappaport-ritual-religion-capitulo-13",
+          "title": "13. La religión en la adaptación",
+          "file": "textos/rappaport-ritual-religion/capitulo-13.html",
+          "pages": [
+            559,
+            599
+          ]
+        },
+        {
+          "id": "rappaport-ritual-religion-capitulo-14",
+          "title": "14. La ruptura de lo santo y su salvación",
+          "file": "textos/rappaport-ritual-religion/capitulo-14.html",
+          "pages": [
+            601,
+            632
+          ]
+        }
+      ]
     }
   ],
   "pending": [],
