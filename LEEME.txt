@@ -191,3 +191,16 @@ Regenerar:  python3 scripts/crear-eliade.py   y luego los audios:
 CABECERA DE LECTURA · DICIEMBRE 2026
 Buscar (lupa) y Ajustes (engranaje) son íconos de Lucide. El botón de tema está dentro
 de Ajustes, cuyas opciones se apilan verticalmente. Estilos en lector.css (al final).
+
+
+SECCIÓN «SÍMBOLOS» · RUDOLF OTTO, LO SANTO · AGREGADO EL 29/12/2026
+
+«Lo santo» (Das Heilige, 1917; trad. Fernando Vela, Alianza Editorial, 1980) sale del
+OCR de archive.org (ítem otto-r.-lo-santo.-lo-racional-y-lo-irracional-en-la-idea-de-dios-ocr-2001,
+descarga libre): libros originales/otto-r-lo-santo.pdf y su texto otto-r-lo-santo.txt (el *_djvu.txt,
+más limpio que la capa de texto del PDF). Edición en textos/otto-lo-santo/: 22 capítulos y el glosario
+del Apéndice. Folios = páginas del PDF. Las 89 notas van plegadas; en ~33 páginas el OCR no distinguió la
+llamada en el texto y la nota queda sin marca. El texto no está cotejado con el impreso.
+Regenerar:  python3 scripts/crear-otto.py   y luego los audios:
+  uv run --no-project --with edge-tts scripts/generar-audios.py $(python3 scripts/crear-otto.py --ids)
+(en zsh, usar un arreglo: IDS=("${(@f)$(python3 scripts/crear-otto.py --ids)}"))
