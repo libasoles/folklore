@@ -204,3 +204,15 @@ llamada en el texto y la nota queda sin marca. El texto no está cotejado con el
 Regenerar:  python3 scripts/crear-otto.py   y luego los audios:
   uv run --no-project --with edge-tts scripts/generar-audios.py $(python3 scripts/crear-otto.py --ids)
 (en zsh, usar un arreglo: IDS=("${(@f)$(python3 scripts/crear-otto.py --ids)}"))
+
+SECCIÓN «SÍMBOLOS» · ANANDA K. COOMARASWAMY, LA DANZA DE ŚIVA · AGREGADO EL 29/12/2026
+
+«La danza de Śiva. Ensayos sobre arte y cultura india» (trad. Eva Fernández del Campo y Pablo Giménez Dasí,
+Siruela, 1996): prólogo y siete ensayos, uno por HTML en textos/coomaraswamy-danza-siva/. Fuente: el escaneo de
+archive.org (coomaraswamy-la-danza-de-siva.pdf, en libros originales/). Su capa de texto no tiene tildes, así que
+se rehízo el OCR con Tesseract en español DENTRO DE DOCKER (python3 scripts/crear-coomaraswamy.py --ocr), con las
+notas reconocidas aparte y ampliadas. Las llamadas de nota se detectan sobre la imagen; en unas pocas páginas su lugar
+es aproximado. La transcripción del sánscrito es parcial. Texto sin cotejar con el impreso. Los números de página
+son los del libro; las láminas no se incluyen.
+Regenerar:  python3 scripts/crear-coomaraswamy.py   y luego los audios:
+  uv run --no-project --with edge-tts scripts/generar-audios.py $(python3 scripts/crear-coomaraswamy.py --ids)

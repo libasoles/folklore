@@ -1506,6 +1506,89 @@
           ]
         }
       ]
+    },
+    {
+      "id": "coomaraswamy-danza-siva",
+      "title": "La danza de Śiva",
+      "author": "Ananda K. Coomaraswamy",
+      "file": "textos/coomaraswamy-danza-siva/prologo.html",
+      "pdf": "libros originales/coomaraswamy-la-danza-de-siva.pdf",
+      "description": "Siete ensayos sobre arte y cultura india: la visión hindú del arte, teoría de la belleza, el arte como estado, los budistas primitivos, la danza de Śiva como símbolo del cosmos, las imágenes de muchos brazos y la música. Traducción de Eva Fernández del Campo y Pablo Giménez Dasí (Siruela, 1996). Edición por capítulos, con voz y notas plegadas. Texto de OCR del escaneo.",
+      "section": "simbolos",
+      "chapters": [
+        {
+          "id": "coomaraswamy-danza-siva-prologo",
+          "title": "Prólogo",
+          "file": "textos/coomaraswamy-danza-siva/prologo.html",
+          "pages": [
+            9,
+            11
+          ]
+        },
+        {
+          "id": "coomaraswamy-danza-siva-capitulo-1",
+          "title": "1. La visión hindú del arte",
+          "file": "textos/coomaraswamy-danza-siva/capitulo-1.html",
+          "pages": [
+            15,
+            29
+          ]
+        },
+        {
+          "id": "coomaraswamy-danza-siva-capitulo-2",
+          "title": "2. Teoría de la belleza",
+          "file": "textos/coomaraswamy-danza-siva/capitulo-2.html",
+          "pages": [
+            31,
+            41
+          ]
+        },
+        {
+          "id": "coomaraswamy-danza-siva-capitulo-3",
+          "title": "3. La belleza es un estado",
+          "file": "textos/coomaraswamy-danza-siva/capitulo-3.html",
+          "pages": [
+            43,
+            53
+          ]
+        },
+        {
+          "id": "coomaraswamy-danza-siva-capitulo-4",
+          "title": "4. Los budistas primitivos",
+          "file": "textos/coomaraswamy-danza-siva/capitulo-4.html",
+          "pages": [
+            55,
+            73
+          ]
+        },
+        {
+          "id": "coomaraswamy-danza-siva-capitulo-5",
+          "title": "5. La danza de Śiva",
+          "file": "textos/coomaraswamy-danza-siva/capitulo-5.html",
+          "pages": [
+            77,
+            98
+          ]
+        },
+        {
+          "id": "coomaraswamy-danza-siva-capitulo-6",
+          "title": "6. Imágenes con muchos brazos",
+          "file": "textos/coomaraswamy-danza-siva/capitulo-6.html",
+          "pages": [
+            99,
+            107
+          ]
+        },
+        {
+          "id": "coomaraswamy-danza-siva-capitulo-7",
+          "title": "7. La música india",
+          "file": "textos/coomaraswamy-danza-siva/capitulo-7.html",
+          "pages": [
+            109,
+            119
+          ]
+        }
+      ]
     }
   ],
   "pending": [],
