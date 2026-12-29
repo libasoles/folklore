@@ -388,6 +388,71 @@
           ]
         }
       ]
+    },
+    {
+      "id": "eliade-sagrado-profano",
+      "title": "Lo sagrado y lo profano",
+      "author": "Mircea Eliade",
+      "file": "textos/eliade-sagrado-profano/prologo.html",
+      "pdf": "libros originales/eliade-m-1957-lo-sagrado-y-lo-profano.pdf",
+      "description": "Espacio sagrado, tiempo sagrado y mitos, sacralidad de la naturaleza y vida santificada: la introducción de Eliade (1957) a la experiencia del homo religiosus. Traducción de Luis Gil (Guadarrama, 1981). Edición dividida en 6 partes, con voz y notas plegadas. Texto digital del PDF.",
+      "section": "simbolos",
+      "chapters": [
+        {
+          "id": "eliade-sagrado-profano-prologo",
+          "title": "Prólogo a la edición francesa",
+          "file": "textos/eliade-sagrado-profano/prologo.html",
+          "pages": [
+            6,
+            8
+          ]
+        },
+        {
+          "id": "eliade-sagrado-profano-introduccion",
+          "title": "Introducción",
+          "file": "textos/eliade-sagrado-profano/introduccion.html",
+          "pages": [
+            9,
+            14
+          ]
+        },
+        {
+          "id": "eliade-sagrado-profano-capitulo-1",
+          "title": "I. El espacio sagrado y la sacralización del mundo",
+          "file": "textos/eliade-sagrado-profano/capitulo-1.html",
+          "pages": [
+            15,
+            42
+          ]
+        },
+        {
+          "id": "eliade-sagrado-profano-capitulo-2",
+          "title": "II. El tiempo sagrado y los mitos",
+          "file": "textos/eliade-sagrado-profano/capitulo-2.html",
+          "pages": [
+            43,
+            70
+          ]
+        },
+        {
+          "id": "eliade-sagrado-profano-capitulo-3",
+          "title": "III. La sacralidad de la naturaleza y la religión cósmica",
+          "file": "textos/eliade-sagrado-profano/capitulo-3.html",
+          "pages": [
+            71,
+            98
+          ]
+        },
+        {
+          "id": "eliade-sagrado-profano-capitulo-4",
+          "title": "IV. Existencia humana y vida santificada",
+          "file": "textos/eliade-sagrado-profano/capitulo-4.html",
+          "pages": [
+            99,
+            130
+          ]
+        }
+      ]
     }
   ],
   "pending": [],

@@ -47,3 +47,11 @@ aside nav a[aria-current="location"]::before{opacity:1}
 @media(max-width:1050px){.tts-player-inner{padding-left:38px;padding-right:38px}}
 @media(max-width:780px){.tts-player-inner{padding-left:24px;padding-right:24px}}
 @media print{.tts-player{display:none!important}}
+
+/* Cabecera: Buscar y Ajustes como íconos; el panel de Ajustes apila sus opciones (incluido el tema). */
+header .controls .icon-button{display:inline-grid;place-items:center;width:38px;height:38px;padding:0}
+header .controls .icon-button svg{width:19px;height:19px}
+header .settings{flex-direction:column;align-items:flex-end;gap:10px}
+header .settings label{width:min(250px,100%);justify-content:space-between}
+header .settings #theme{min-width:44px}
+@media(max-width:780px){header .controls .icon-button{width:36px;height:36px}header .settings{align-items:stretch}header .settings label{width:100%}}
