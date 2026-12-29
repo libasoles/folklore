@@ -462,6 +462,224 @@
       "pdf": "libros originales/ricoeur-p-2004-finitud-y-culpabilidad.pdf",
       "description": "Conclusión de «La simbólica del mal» (1960): el símbolo da, pero da que pensar. De la segunda ingenuidad al círculo hermenéutico («hay que comprender para creer y creer para comprender») y a la apuesta por una filosofía a partir de los símbolos. Versión ampliada del ensayo de 1959. Traducción de Cristina de Peretti, Julio Díaz Galán y Carolina Meloni (Trotta, 2004). Texto del PDF con OCR revisado, con voz y la nota plegada.",
       "section": "simbolos"
+    },
+    {
+      "id": "otto-lo-santo",
+      "title": "Lo santo",
+      "author": "Rudolf Otto",
+      "file": "textos/otto-lo-santo/capitulo-1.html",
+      "pdf": "libros originales/otto-r-lo-santo.pdf",
+      "description": "Lo racional y lo irracional en la idea de Dios: el clásico de Otto (Das Heilige, 1917) sobre lo numinoso, el mysterium tremendum et fascinans y la experiencia de lo santo como categoría a priori. Traducción de Fernando Vela (Alianza Editorial, 1980). Edición dividida en 22 capítulos y un glosario, con voz y notas plegadas. Texto OCR sin cotejar.",
+      "section": "simbolos",
+      "chapters": [
+        {
+          "id": "otto-lo-santo-capitulo-1",
+          "title": "1. Racional e irracional",
+          "file": "textos/otto-lo-santo/capitulo-1.html",
+          "pages": [
+            9,
+            12
+          ]
+        },
+        {
+          "id": "otto-lo-santo-capitulo-2",
+          "title": "2. Lo numinoso",
+          "file": "textos/otto-lo-santo/capitulo-2.html",
+          "pages": [
+            13,
+            15
+          ]
+        },
+        {
+          "id": "otto-lo-santo-capitulo-3",
+          "title": "3. Los aspectos de lo numinoso",
+          "file": "textos/otto-lo-santo/capitulo-3.html",
+          "pages": [
+            16,
+            20
+          ]
+        },
+        {
+          "id": "otto-lo-santo-capitulo-4",
+          "title": "4. Mysterium tremendum",
+          "file": "textos/otto-lo-santo/capitulo-4.html",
+          "pages": [
+            21,
+            35
+          ]
+        },
+        {
+          "id": "otto-lo-santo-capitulo-5",
+          "title": "5. El misterio",
+          "file": "textos/otto-lo-santo/capitulo-5.html",
+          "pages": [
+            36,
+            44
+          ]
+        },
+        {
+          "id": "otto-lo-santo-capitulo-6",
+          "title": "6. Himnos numinosos",
+          "file": "textos/otto-lo-santo/capitulo-6.html",
+          "pages": [
+            45,
+            48
+          ]
+        },
+        {
+          "id": "otto-lo-santo-capitulo-7",
+          "title": "7. El aspecto fascinante",
+          "file": "textos/otto-lo-santo/capitulo-7.html",
+          "pages": [
+            49,
+            63
+          ]
+        },
+        {
+          "id": "otto-lo-santo-capitulo-8",
+          "title": "8. Correspondencias",
+          "file": "textos/otto-lo-santo/capitulo-8.html",
+          "pages": [
+            64,
+            73
+          ]
+        },
+        {
+          "id": "otto-lo-santo-capitulo-9",
+          "title": "9. Lo santo como valor numinoso",
+          "file": "textos/otto-lo-santo/capitulo-9.html",
+          "pages": [
+            74,
+            85
+          ]
+        },
+        {
+          "id": "otto-lo-santo-capitulo-10",
+          "title": "10. Medios de expresión de lo numinoso",
+          "file": "textos/otto-lo-santo/capitulo-10.html",
+          "pages": [
+            86,
+            99
+          ]
+        },
+        {
+          "id": "otto-lo-santo-capitulo-11",
+          "title": "11. Lo numinoso en el Antiguo Testamento",
+          "file": "textos/otto-lo-santo/capitulo-11.html",
+          "pages": [
+            100,
+            111
+          ]
+        },
+        {
+          "id": "otto-lo-santo-capitulo-12",
+          "title": "12. Lo numinoso en el Nuevo Testamento",
+          "file": "textos/otto-lo-santo/capitulo-12.html",
+          "pages": [
+            112,
+            125
+          ]
+        },
+        {
+          "id": "otto-lo-santo-capitulo-13",
+          "title": "13. Lo numinoso en Lutero",
+          "file": "textos/otto-lo-santo/capitulo-13.html",
+          "pages": [
+            126,
+            144
+          ]
+        },
+        {
+          "id": "otto-lo-santo-capitulo-14",
+          "title": "14. Evoluciones",
+          "file": "textos/otto-lo-santo/capitulo-14.html",
+          "pages": [
+            145,
+            147
+          ]
+        },
+        {
+          "id": "otto-lo-santo-capitulo-15",
+          "title": "15. Lo santo como categoría a priori (primera parte)",
+          "file": "textos/otto-lo-santo/capitulo-15.html",
+          "pages": [
+            148,
+            153
+          ]
+        },
+        {
+          "id": "otto-lo-santo-capitulo-16",
+          "title": "16. Su aparición histórica",
+          "file": "textos/otto-lo-santo/capitulo-16.html",
+          "pages": [
+            154,
+            169
+          ]
+        },
+        {
+          "id": "otto-lo-santo-capitulo-17",
+          "title": "17. El aspecto de la rudeza",
+          "file": "textos/otto-lo-santo/capitulo-17.html",
+          "pages": [
+            170,
+            173
+          ]
+        },
+        {
+          "id": "otto-lo-santo-capitulo-18",
+          "title": "18. Lo santo como categoría a priori (segunda parte)",
+          "file": "textos/otto-lo-santo/capitulo-18.html",
+          "pages": [
+            174,
+            181
+          ]
+        },
+        {
+          "id": "otto-lo-santo-capitulo-19",
+          "title": "19. La manifestación de lo santo",
+          "file": "textos/otto-lo-santo/capitulo-19.html",
+          "pages": [
+            182,
+            194
+          ]
+        },
+        {
+          "id": "otto-lo-santo-capitulo-20",
+          "title": "20. La intuición divinatoria en el cristianismo primitivo",
+          "file": "textos/otto-lo-santo/capitulo-20.html",
+          "pages": [
+            195,
+            201
+          ]
+        },
+        {
+          "id": "otto-lo-santo-capitulo-21",
+          "title": "21. La intuición divinatoria en el cristianismo actual",
+          "file": "textos/otto-lo-santo/capitulo-21.html",
+          "pages": [
+            202,
+            214
+          ]
+        },
+        {
+          "id": "otto-lo-santo-capitulo-22",
+          "title": "22. El apriorismo religioso y la historia",
+          "file": "textos/otto-lo-santo/capitulo-22.html",
+          "pages": [
+            215,
+            218
+          ]
+        },
+        {
+          "id": "otto-lo-santo-apendice",
+          "title": "Apéndice",
+          "file": "textos/otto-lo-santo/apendice.html",
+          "pages": [
+            219,
+            223
+          ]
+        }
+      ]
     }
   ],
   "pending": [],
