@@ -695,7 +695,8 @@
     {
       "id": "tradicion",
       "title": "Tradición y simbolismo · René Guénon",
-      "description": "Textos de René Guénon sobre el simbolismo tradicional y la ciencia sagrada, aparte de la bibliografía de folklore."
+      "description": "Textos de René Guénon sobre el simbolismo tradicional y la ciencia sagrada, aparte de la bibliografía de folklore.",
+      "label": "Tradición"
     }
   ]
 }
