@@ -1158,6 +1158,125 @@
           ]
         }
       ]
+    },
+    {
+      "id": "freud-psicopatologia-vida-cotidiana",
+      "title": "Psicopatología de la vida cotidiana",
+      "author": "Sigmund Freud",
+      "file": "textos/freud-psicopatologia-vida-cotidiana/capitulo-1.html",
+      "pdf": "libros originales/freud-psicopatologia-de-la-vida-cotidiana.pdf",
+      "description": "Obra de 1901 en que Freud analiza el olvido de nombres, los lapsus orales y de escritura, los actos fallidos y los errores de la vida diaria como manifestaciones de motivos inconscientes. Traducción de Luis López-Ballesteros (Biblioteca Nueva). Edición dividida en doce capítulos, con voz. Texto digital del PDF.",
+      "section": "psicologia",
+      "chapters": [
+        {
+          "id": "freud-psicopatologia-vida-cotidiana-capitulo-1",
+          "title": "I. Olvido de nombres propios",
+          "file": "textos/freud-psicopatologia-vida-cotidiana/capitulo-1.html",
+          "pages": [
+            1,
+            5
+          ]
+        },
+        {
+          "id": "freud-psicopatologia-vida-cotidiana-capitulo-2",
+          "title": "II. Olvido de palabras extranjeras",
+          "file": "textos/freud-psicopatologia-vida-cotidiana/capitulo-2.html",
+          "pages": [
+            6,
+            9
+          ]
+        },
+        {
+          "id": "freud-psicopatologia-vida-cotidiana-capitulo-3",
+          "title": "III. Olvido de nombres y de series de palabras",
+          "file": "textos/freud-psicopatologia-vida-cotidiana/capitulo-3.html",
+          "pages": [
+            10,
+            28
+          ]
+        },
+        {
+          "id": "freud-psicopatologia-vida-cotidiana-capitulo-4",
+          "title": "IV. Recuerdos infantiles y recuerdos encubridores",
+          "file": "textos/freud-psicopatologia-vida-cotidiana/capitulo-4.html",
+          "pages": [
+            29,
+            34
+          ]
+        },
+        {
+          "id": "freud-psicopatologia-vida-cotidiana-capitulo-5",
+          "title": "V. Equivocaciones orales (Lapsus linguae)",
+          "file": "textos/freud-psicopatologia-vida-cotidiana/capitulo-5.html",
+          "pages": [
+            35,
+            68
+          ]
+        },
+        {
+          "id": "freud-psicopatologia-vida-cotidiana-capitulo-6",
+          "title": "VI. Equivocaciones en la lectura y en la escritura",
+          "file": "textos/freud-psicopatologia-vida-cotidiana/capitulo-6.html",
+          "pages": [
+            69,
+            84
+          ]
+        },
+        {
+          "id": "freud-psicopatologia-vida-cotidiana-capitulo-7",
+          "title": "VII. Olvido de impresiones y propósitos",
+          "file": "textos/freud-psicopatologia-vida-cotidiana/capitulo-7.html",
+          "pages": [
+            85,
+            99
+          ]
+        },
+        {
+          "id": "freud-psicopatologia-vida-cotidiana-capitulo-8",
+          "title": "VIII. Torpezas o actos de término erróneo",
+          "file": "textos/freud-psicopatologia-vida-cotidiana/capitulo-8.html",
+          "pages": [
+            100,
+            117
+          ]
+        },
+        {
+          "id": "freud-psicopatologia-vida-cotidiana-capitulo-9",
+          "title": "IX. Actos sintomáticos y casuales",
+          "file": "textos/freud-psicopatologia-vida-cotidiana/capitulo-9.html",
+          "pages": [
+            118,
+            134
+          ]
+        },
+        {
+          "id": "freud-psicopatologia-vida-cotidiana-capitulo-10",
+          "title": "X. Errores",
+          "file": "textos/freud-psicopatologia-vida-cotidiana/capitulo-10.html",
+          "pages": [
+            135,
+            142
+          ]
+        },
+        {
+          "id": "freud-psicopatologia-vida-cotidiana-capitulo-11",
+          "title": "XI. Actos fallidos combinados",
+          "file": "textos/freud-psicopatologia-vida-cotidiana/capitulo-11.html",
+          "pages": [
+            143,
+            149
+          ]
+        },
+        {
+          "id": "freud-psicopatologia-vida-cotidiana-capitulo-12",
+          "title": "XII. Determinismo, creencia en la casualidad y en la superstición. Consideraciones",
+          "file": "textos/freud-psicopatologia-vida-cotidiana/capitulo-12.html",
+          "pages": [
+            150,
+            173
+          ]
+        }
+      ]
     }
   ],
   "pending": [],
