@@ -1277,6 +1277,80 @@
           ]
         }
       ]
+    },
+    {
+      "id": "freud-tres-ensayos-teoria-sexual",
+      "title": "Tres ensayos de teoría sexual",
+      "author": "Sigmund Freud",
+      "file": "textos/freud-tres-ensayos-teoria-sexual/prologo-segunda-edicion.html",
+      "pdf": "libros originales/freud-tres-ensayos-de-teoria-sexual.pdf",
+      "description": "Obra de 1905 en la que Freud expone su teoría de la sexualidad: las aberraciones sexuales, la sexualidad infantil y las metamorfosis de la pubertad, con los prólogos de las ediciones posteriores, los agregados de 1910 a 1924 y el resumen final. Traducción de José L. Etcheverry (Amorrortu). Edición dividida en siete capítulos, con voz. Texto digital del PDF; las notas al pie van plegadas y sin audio.",
+      "section": "psicologia",
+      "chapters": [
+        {
+          "id": "freud-tres-ensayos-teoria-sexual-prologo-segunda-edicion",
+          "title": "Prólogo a la segunda edición",
+          "file": "textos/freud-tres-ensayos-teoria-sexual/prologo-segunda-edicion.html",
+          "pages": [
+            117,
+            117
+          ]
+        },
+        {
+          "id": "freud-tres-ensayos-teoria-sexual-prologo-tercera-edicion",
+          "title": "Prólogo a la tercera edición",
+          "file": "textos/freud-tres-ensayos-teoria-sexual/prologo-tercera-edicion.html",
+          "pages": [
+            118,
+            119
+          ]
+        },
+        {
+          "id": "freud-tres-ensayos-teoria-sexual-prologo-cuarta-edicion",
+          "title": "Prólogo a la cuarta edición",
+          "file": "textos/freud-tres-ensayos-teoria-sexual/prologo-cuarta-edicion.html",
+          "pages": [
+            120,
+            121
+          ]
+        },
+        {
+          "id": "freud-tres-ensayos-teoria-sexual-ensayo-1",
+          "title": "I. Las aberraciones sexuales",
+          "file": "textos/freud-tres-ensayos-teoria-sexual/ensayo-1.html",
+          "pages": [
+            123,
+            156
+          ]
+        },
+        {
+          "id": "freud-tres-ensayos-teoria-sexual-ensayo-2",
+          "title": "II. La sexualidad infantil",
+          "file": "textos/freud-tres-ensayos-teoria-sexual/ensayo-2.html",
+          "pages": [
+            157,
+            187
+          ]
+        },
+        {
+          "id": "freud-tres-ensayos-teoria-sexual-ensayo-3",
+          "title": "III. Las metamorfosis de la pubertad",
+          "file": "textos/freud-tres-ensayos-teoria-sexual/ensayo-3.html",
+          "pages": [
+            189,
+            209
+          ]
+        },
+        {
+          "id": "freud-tres-ensayos-teoria-sexual-resumen",
+          "title": "Resumen",
+          "file": "textos/freud-tres-ensayos-teoria-sexual/resumen.html",
+          "pages": [
+            211,
+            222
+          ]
+        }
+      ]
     }
   ],
   "pending": [],
