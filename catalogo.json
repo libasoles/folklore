@@ -1589,6 +1589,251 @@
           ]
         }
       ]
+    },
+    {
+      "id": "freud-interpretacion-suenos",
+      "title": "La interpretación de los sueños",
+      "author": "Sigmund Freud",
+      "file": "textos/freud-interpretacion-suenos/prologos.html",
+      "pdf": "libros originales/freud-la-interpretacion-de-los-suenos.pdf",
+      "description": "La obra fundadora del psicoanálisis (1900): el método de interpretación de los sueños, el sueño como realización de deseos, la elaboración onírica y la psicología de los procesos oníricos. Traducción de Luis López-Ballesteros (Biblioteca Nueva). Ocho prólogos y siete capítulos, divididos en partes de cerca de una hora, con voz. Texto digital del PDF, sin notas al pie.",
+      "section": "psicologia",
+      "chapters": [
+        {
+          "id": "freud-interpretacion-suenos-prologos",
+          "title": "Prólogos",
+          "file": "textos/freud-interpretacion-suenos/prologos.html",
+          "pages": [
+            1,
+            6
+          ]
+        },
+        {
+          "id": "freud-interpretacion-suenos-capitulo-1-parte-1",
+          "title": "Capítulo I, parte 1 · La literatura científica sobre los problemas oníricos",
+          "file": "textos/freud-interpretacion-suenos/capitulo-1-parte-1.html",
+          "pages": [
+            7,
+            19
+          ]
+        },
+        {
+          "id": "freud-interpretacion-suenos-capitulo-1-parte-2",
+          "title": "Capítulo I, parte 2 · ¿Por qué olvidamos al despertar nuestros sueños?",
+          "file": "textos/freud-interpretacion-suenos/capitulo-1-parte-2.html",
+          "pages": [
+            20,
+            35
+          ]
+        },
+        {
+          "id": "freud-interpretacion-suenos-capitulo-1-parte-3",
+          "title": "Capítulo I, parte 3 · Los sentimientos éticos en el sueño",
+          "file": "textos/freud-interpretacion-suenos/capitulo-1-parte-3.html",
+          "pages": [
+            36,
+            50
+          ]
+        },
+        {
+          "id": "freud-interpretacion-suenos-capitulo-1-parte-4",
+          "title": "Capítulo I, parte 4 · Apéndice de 1914",
+          "file": "textos/freud-interpretacion-suenos/capitulo-1-parte-4.html",
+          "pages": [
+            51,
+            63
+          ]
+        },
+        {
+          "id": "freud-interpretacion-suenos-capitulo-2",
+          "title": "Capítulo II · El método de la interpretación onírica — Ejemplo del análisis de un sueño",
+          "file": "textos/freud-interpretacion-suenos/capitulo-2.html",
+          "pages": [
+            64,
+            78
+          ]
+        },
+        {
+          "id": "freud-interpretacion-suenos-capitulo-3",
+          "title": "Capítulo III · El sueño es una realización de deseos",
+          "file": "textos/freud-interpretacion-suenos/capitulo-3.html",
+          "pages": [
+            79,
+            84
+          ]
+        },
+        {
+          "id": "freud-interpretacion-suenos-capitulo-4",
+          "title": "Capítulo IV · La deformación onírica",
+          "file": "textos/freud-interpretacion-suenos/capitulo-4.html",
+          "pages": [
+            85,
+            100
+          ]
+        },
+        {
+          "id": "freud-interpretacion-suenos-capitulo-5-parte-1",
+          "title": "Capítulo V, parte 1 · Material y fuentes de los sueños",
+          "file": "textos/freud-interpretacion-suenos/capitulo-5-parte-1.html",
+          "pages": [
+            101,
+            114
+          ]
+        },
+        {
+          "id": "freud-interpretacion-suenos-capitulo-5-parte-2",
+          "title": "Capítulo V, parte 2 · Lo infantil como fuente onírica",
+          "file": "textos/freud-interpretacion-suenos/capitulo-5-parte-2.html",
+          "pages": [
+            115,
+            127
+          ]
+        },
+        {
+          "id": "freud-interpretacion-suenos-capitulo-5-parte-3",
+          "title": "Capítulo V, parte 3 · Las fuentes oníricas somáticas (cont.)",
+          "file": "textos/freud-interpretacion-suenos/capitulo-5-parte-3.html",
+          "pages": [
+            128,
+            141
+          ]
+        },
+        {
+          "id": "freud-interpretacion-suenos-capitulo-5-parte-4",
+          "title": "Capítulo V, parte 4 · El sueño de avergonzamiento ante la propia desnudez (cont.)",
+          "file": "textos/freud-interpretacion-suenos/capitulo-5-parte-4.html",
+          "pages": [
+            142,
+            152
+          ]
+        },
+        {
+          "id": "freud-interpretacion-suenos-capitulo-5-parte-5",
+          "title": "Capítulo V, parte 5 · El sueño de examen",
+          "file": "textos/freud-interpretacion-suenos/capitulo-5-parte-5.html",
+          "pages": [
+            153,
+            169
+          ]
+        },
+        {
+          "id": "freud-interpretacion-suenos-capitulo-6-parte-1",
+          "title": "Capítulo VI, parte 1 · La elaboración onírica",
+          "file": "textos/freud-interpretacion-suenos/capitulo-6-parte-1.html",
+          "pages": [
+            170,
+            185
+          ]
+        },
+        {
+          "id": "freud-interpretacion-suenos-capitulo-6-parte-2",
+          "title": "Capítulo VI, parte 2 · Los medios de representación del sueño",
+          "file": "textos/freud-interpretacion-suenos/capitulo-6-parte-2.html",
+          "pages": [
+            186,
+            200
+          ]
+        },
+        {
+          "id": "freud-interpretacion-suenos-capitulo-6-parte-3",
+          "title": "Capítulo VI, parte 3 · El cuidado de la representabilidad (cont.)",
+          "file": "textos/freud-interpretacion-suenos/capitulo-6-parte-3.html",
+          "pages": [
+            201,
+            212
+          ]
+        },
+        {
+          "id": "freud-interpretacion-suenos-capitulo-6-parte-4",
+          "title": "Capítulo VI, parte 4 · La representación simbólica en el sueño. Nuevos sueños típicos",
+          "file": "textos/freud-interpretacion-suenos/capitulo-6-parte-4.html",
+          "pages": [
+            213,
+            230
+          ]
+        },
+        {
+          "id": "freud-interpretacion-suenos-capitulo-6-parte-5",
+          "title": "Capítulo VI, parte 5 · La representación simbólica en el sueño. Nuevos sueños típicos (cont.)",
+          "file": "textos/freud-interpretacion-suenos/capitulo-6-parte-5.html",
+          "pages": [
+            231,
+            242
+          ]
+        },
+        {
+          "id": "freud-interpretacion-suenos-capitulo-6-parte-6",
+          "title": "Capítulo VI, parte 6 · Sueños absurdos. Los rendimientos intelectuales en el sueño",
+          "file": "textos/freud-interpretacion-suenos/capitulo-6-parte-6.html",
+          "pages": [
+            243,
+            260
+          ]
+        },
+        {
+          "id": "freud-interpretacion-suenos-capitulo-6-parte-7",
+          "title": "Capítulo VI, parte 7 · Sueños absurdos. Los rendimientos intelectuales en el sueño (cont.)",
+          "file": "textos/freud-interpretacion-suenos/capitulo-6-parte-7.html",
+          "pages": [
+            261,
+            275
+          ]
+        },
+        {
+          "id": "freud-interpretacion-suenos-capitulo-6-parte-8",
+          "title": "Capítulo VI, parte 8 · Los afectos en el sueño",
+          "file": "textos/freud-interpretacion-suenos/capitulo-6-parte-8.html",
+          "pages": [
+            276,
+            293
+          ]
+        },
+        {
+          "id": "freud-interpretacion-suenos-capitulo-6-parte-9",
+          "title": "Capítulo VI, parte 9 · La elaboración secundaria",
+          "file": "textos/freud-interpretacion-suenos/capitulo-6-parte-9.html",
+          "pages": [
+            294,
+            304
+          ]
+        },
+        {
+          "id": "freud-interpretacion-suenos-capitulo-7-parte-1",
+          "title": "Capítulo VII, parte 1 · Psicología de los procesos oníricos",
+          "file": "textos/freud-interpretacion-suenos/capitulo-7-parte-1.html",
+          "pages": [
+            305,
+            317
+          ]
+        },
+        {
+          "id": "freud-interpretacion-suenos-capitulo-7-parte-2",
+          "title": "Capítulo VII, parte 2 · La realización de deseos",
+          "file": "textos/freud-interpretacion-suenos/capitulo-7-parte-2.html",
+          "pages": [
+            318,
+            335
+          ]
+        },
+        {
+          "id": "freud-interpretacion-suenos-capitulo-7-parte-3",
+          "title": "Capítulo VII, parte 3 · La interrupción del reposo por el sueño. La función del sueño. El sueño de angustia (cont.)",
+          "file": "textos/freud-interpretacion-suenos/capitulo-7-parte-3.html",
+          "pages": [
+            336,
+            348
+          ]
+        },
+        {
+          "id": "freud-interpretacion-suenos-capitulo-7-parte-4",
+          "title": "Capítulo VII, parte 4 · Lo inconsciente y la conciencia. La realidad",
+          "file": "textos/freud-interpretacion-suenos/capitulo-7-parte-4.html",
+          "pages": [
+            349,
+            366
+          ]
+        }
+      ]
     }
   ],
   "pending": [],
