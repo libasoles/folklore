@@ -415,6 +415,327 @@
           ]
         }
       ]
+    },
+    {
+      "id": "freud-porvenir-ilusion",
+      "title": "El porvenir de una ilusión",
+      "author": "Sigmund Freud",
+      "file": "textos/freud-porvenir-ilusion/capitulo-1.html",
+      "pdf": "libros originales/freud-el-porvenir-de-una-ilusion.pdf",
+      "description": "Ensayo de 1927 en que Freud examina el origen psicológico de las ideas religiosas, las ve como ilusiones nacidas de deseos infantiles y las confronta con la ciencia, en diálogo con un adversario imaginario. Traducción de Luis López-Ballesteros. Edición dividida en diez capítulos, con voz. Texto digital del PDF.",
+      "section": "psicologia",
+      "chapters": [
+        {
+          "id": "freud-porvenir-ilusion-capitulo-1",
+          "title": "Capítulo I",
+          "file": "textos/freud-porvenir-ilusion/capitulo-1.html",
+          "pages": [
+            1,
+            3
+          ]
+        },
+        {
+          "id": "freud-porvenir-ilusion-capitulo-2",
+          "title": "Capítulo II",
+          "file": "textos/freud-porvenir-ilusion/capitulo-2.html",
+          "pages": [
+            4,
+            7
+          ]
+        },
+        {
+          "id": "freud-porvenir-ilusion-capitulo-3",
+          "title": "Capítulo III",
+          "file": "textos/freud-porvenir-ilusion/capitulo-3.html",
+          "pages": [
+            8,
+            11
+          ]
+        },
+        {
+          "id": "freud-porvenir-ilusion-capitulo-4",
+          "title": "Capítulo IV",
+          "file": "textos/freud-porvenir-ilusion/capitulo-4.html",
+          "pages": [
+            12,
+            14
+          ]
+        },
+        {
+          "id": "freud-porvenir-ilusion-capitulo-5",
+          "title": "Capítulo V",
+          "file": "textos/freud-porvenir-ilusion/capitulo-5.html",
+          "pages": [
+            15,
+            18
+          ]
+        },
+        {
+          "id": "freud-porvenir-ilusion-capitulo-6",
+          "title": "Capítulo VI",
+          "file": "textos/freud-porvenir-ilusion/capitulo-6.html",
+          "pages": [
+            19,
+            21
+          ]
+        },
+        {
+          "id": "freud-porvenir-ilusion-capitulo-7",
+          "title": "Capítulo VII",
+          "file": "textos/freud-porvenir-ilusion/capitulo-7.html",
+          "pages": [
+            22,
+            25
+          ]
+        },
+        {
+          "id": "freud-porvenir-ilusion-capitulo-8",
+          "title": "Capítulo VIII",
+          "file": "textos/freud-porvenir-ilusion/capitulo-8.html",
+          "pages": [
+            26,
+            28
+          ]
+        },
+        {
+          "id": "freud-porvenir-ilusion-capitulo-9",
+          "title": "Capítulo IX",
+          "file": "textos/freud-porvenir-ilusion/capitulo-9.html",
+          "pages": [
+            29,
+            31
+          ]
+        },
+        {
+          "id": "freud-porvenir-ilusion-capitulo-10",
+          "title": "Capítulo X",
+          "file": "textos/freud-porvenir-ilusion/capitulo-10.html",
+          "pages": [
+            32,
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "id": "freud-mas-alla-principio-placer",
+      "title": "Más allá del principio de placer",
+      "author": "Sigmund Freud",
+      "file": "textos/freud-mas-alla-principio-placer/capitulo-1.html",
+      "pdf": "libros originales/freud-mas-alla-del-principio-de-placer.pdf",
+      "description": "Ensayo de 1920 en que Freud introduce la compulsión de repetición y la pulsión de muerte, más allá del principio de placer. Traducción de José L. Etcheverry (Amorrortu). Edición dividida en siete capítulos, con voz. Texto digital del PDF.",
+      "section": "psicologia",
+      "chapters": [
+        {
+          "id": "freud-mas-alla-principio-placer-capitulo-1",
+          "title": "Capítulo I",
+          "file": "textos/freud-mas-alla-principio-placer/capitulo-1.html",
+          "pages": [
+            1,
+            3
+          ]
+        },
+        {
+          "id": "freud-mas-alla-principio-placer-capitulo-2",
+          "title": "Capítulo II",
+          "file": "textos/freud-mas-alla-principio-placer/capitulo-2.html",
+          "pages": [
+            4,
+            8
+          ]
+        },
+        {
+          "id": "freud-mas-alla-principio-placer-capitulo-3",
+          "title": "Capítulo III",
+          "file": "textos/freud-mas-alla-principio-placer/capitulo-3.html",
+          "pages": [
+            9,
+            13
+          ]
+        },
+        {
+          "id": "freud-mas-alla-principio-placer-capitulo-4",
+          "title": "Capítulo IV",
+          "file": "textos/freud-mas-alla-principio-placer/capitulo-4.html",
+          "pages": [
+            14,
+            21
+          ]
+        },
+        {
+          "id": "freud-mas-alla-principio-placer-capitulo-5",
+          "title": "Capítulo V",
+          "file": "textos/freud-mas-alla-principio-placer/capitulo-5.html",
+          "pages": [
+            22,
+            29
+          ]
+        },
+        {
+          "id": "freud-mas-alla-principio-placer-capitulo-6",
+          "title": "Capítulo VI",
+          "file": "textos/freud-mas-alla-principio-placer/capitulo-6.html",
+          "pages": [
+            30,
+            42
+          ]
+        },
+        {
+          "id": "freud-mas-alla-principio-placer-capitulo-7",
+          "title": "Capítulo VII",
+          "file": "textos/freud-mas-alla-principio-placer/capitulo-7.html",
+          "pages": [
+            43,
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "id": "freud-psicologia-masas",
+      "title": "Psicología de las masas y análisis del yo",
+      "author": "Sigmund Freud",
+      "file": "textos/freud-psicologia-masas/capitulo-1.html",
+      "pdf": "libros originales/freud-psicologia-de-las-masas-y-analisis-del-yo.pdf",
+      "description": "Ensayo de 1921 sobre la psicología de las multitudes, la Iglesia y el ejército como masas artificiales, la identificación, el enamoramiento y la hipnosis, y la horda primitiva. Traducción no indicada en la fuente (edición «Libro libre»). Edición dividida en doce capítulos, con voz. Texto digital del PDF.",
+      "section": "psicologia",
+      "chapters": [
+        {
+          "id": "freud-psicologia-masas-capitulo-1",
+          "title": "Capítulo I. Introducción",
+          "file": "textos/freud-psicologia-masas/capitulo-1.html",
+          "pages": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "freud-psicologia-masas-capitulo-2",
+          "title": "Capítulo II. El alma colectiva, según Le Bon",
+          "file": "textos/freud-psicologia-masas/capitulo-2.html",
+          "pages": [
+            3,
+            12
+          ]
+        },
+        {
+          "id": "freud-psicologia-masas-capitulo-3",
+          "title": "Capítulo III. Otras concepciones de la vida anímica colectiva",
+          "file": "textos/freud-psicologia-masas/capitulo-3.html",
+          "pages": [
+            13,
+            18
+          ]
+        },
+        {
+          "id": "freud-psicologia-masas-capitulo-4",
+          "title": "Capítulo IV. Sugestión y libido",
+          "file": "textos/freud-psicologia-masas/capitulo-4.html",
+          "pages": [
+            19,
+            23
+          ]
+        },
+        {
+          "id": "freud-psicologia-masas-capitulo-5",
+          "title": "Capítulo V. Dos masas artificiales: la Iglesia y el ejército",
+          "file": "textos/freud-psicologia-masas/capitulo-5.html",
+          "pages": [
+            24,
+            29
+          ]
+        },
+        {
+          "id": "freud-psicologia-masas-capitulo-6",
+          "title": "Capítulo VI. Otros problemas y orientaciones",
+          "file": "textos/freud-psicologia-masas/capitulo-6.html",
+          "pages": [
+            30,
+            33
+          ]
+        },
+        {
+          "id": "freud-psicologia-masas-capitulo-7",
+          "title": "Capítulo VII. La identificación",
+          "file": "textos/freud-psicologia-masas/capitulo-7.html",
+          "pages": [
+            34,
+            39
+          ]
+        },
+        {
+          "id": "freud-psicologia-masas-capitulo-8",
+          "title": "Capítulo VIII. Enamoramiento e hipnosis",
+          "file": "textos/freud-psicologia-masas/capitulo-8.html",
+          "pages": [
+            40,
+            45
+          ]
+        },
+        {
+          "id": "freud-psicologia-masas-capitulo-9",
+          "title": "Capítulo IX. El instinto gregario",
+          "file": "textos/freud-psicologia-masas/capitulo-9.html",
+          "pages": [
+            46,
+            50
+          ]
+        },
+        {
+          "id": "freud-psicologia-masas-capitulo-10",
+          "title": "Capítulo X. La masa y la horda primitiva",
+          "file": "textos/freud-psicologia-masas/capitulo-10.html",
+          "pages": [
+            51,
+            55
+          ]
+        },
+        {
+          "id": "freud-psicologia-masas-capitulo-11",
+          "title": "Capítulo XI. Una fase del Yo",
+          "file": "textos/freud-psicologia-masas/capitulo-11.html",
+          "pages": [
+            56,
+            61
+          ]
+        },
+        {
+          "id": "freud-psicologia-masas-capitulo-12",
+          "title": "Capítulo XII. Consideraciones suplementarias",
+          "file": "textos/freud-psicologia-masas/capitulo-12.html",
+          "pages": [
+            62,
+            72
+          ]
+        }
+      ]
+    },
+    {
+      "id": "freud-duelo-melancolia",
+      "title": "Duelo y melancolía",
+      "author": "Sigmund Freud",
+      "file": "textos/freud-duelo-melancolia/texto.html",
+      "pdf": "libros originales/freud-duelo-y-melancolia.pdf",
+      "description": "Ensayo de 1917 (escrito en 1915) que compara el duelo normal con la melancolía: la pérdida del objeto, la identificación del yo con el objeto perdido y la ambivalencia. Traducción de Amorrortu, con las notas de James Strachey. Con voz. Texto digital del PDF.",
+      "section": "psicologia"
+    },
+    {
+      "id": "freud-lo-siniestro",
+      "title": "Lo siniestro",
+      "author": "Sigmund Freud",
+      "file": "textos/freud-lo-siniestro/texto.html",
+      "pdf": "libros originales/freud-lo-siniestro.pdf",
+      "description": "Ensayo de 1919 sobre lo «unheimlich»: lo espantoso que remite a lo familiar de antaño, el doble, el complejo de castración y el retorno de lo reprimido, con ejemplos de Hoffmann y de la ficción. Traducción de Luis López-Ballesteros (Biblioteca Nueva). Tres secciones, con voz. Texto digital del PDF.",
+      "section": "psicologia"
+    },
+    {
+      "id": "freud-por-que-la-guerra",
+      "title": "¿Por qué la guerra?",
+      "author": "Sigmund Freud",
+      "file": "textos/freud-por-que-la-guerra/texto.html",
+      "pdf": "libros originales/freud-por-que-la-guerra.pdf",
+      "description": "Carta abierta de Freud a Einstein (1932, publicada en 1933): el derecho y la violencia, la pulsión de destrucción y el proceso cultural como camino contra la guerra. Incluye la carta de Einstein y la nota introductoria de James Strachey. Traducción de Amorrortu. Con voz. Texto OCR del PDF.",
+      "section": "psicologia"
     }
   ],
   "pending": [],
