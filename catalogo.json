@@ -332,6 +332,89 @@
           ]
         }
       ]
+    },
+    {
+      "id": "freud-malestar-cultura",
+      "title": "El malestar en la cultura",
+      "author": "Sigmund Freud",
+      "file": "textos/freud-malestar-cultura/capitulo-1.html",
+      "pdf": "libros originales/freud-el-malestar-en-la-cultura.pdf",
+      "description": "Ensayo de 1930 sobre la felicidad, el sentimiento de culpa y el conflicto entre las exigencias de la cultura y los instintos. Traducción de Luis López-Ballesteros (Biblioteca Nueva). Edición dividida en ocho capítulos, con voz. Texto digital del PDF.",
+      "section": "psicologia",
+      "chapters": [
+        {
+          "id": "freud-malestar-cultura-capitulo-1",
+          "title": "Capítulo I",
+          "file": "textos/freud-malestar-cultura/capitulo-1.html",
+          "pages": [
+            1,
+            9
+          ]
+        },
+        {
+          "id": "freud-malestar-cultura-capitulo-2",
+          "title": "Capítulo II",
+          "file": "textos/freud-malestar-cultura/capitulo-2.html",
+          "pages": [
+            10,
+            20
+          ]
+        },
+        {
+          "id": "freud-malestar-cultura-capitulo-3",
+          "title": "Capítulo III",
+          "file": "textos/freud-malestar-cultura/capitulo-3.html",
+          "pages": [
+            22,
+            32
+          ]
+        },
+        {
+          "id": "freud-malestar-cultura-capitulo-4",
+          "title": "Capítulo IV",
+          "file": "textos/freud-malestar-cultura/capitulo-4.html",
+          "pages": [
+            33,
+            38
+          ]
+        },
+        {
+          "id": "freud-malestar-cultura-capitulo-5",
+          "title": "Capítulo V",
+          "file": "textos/freud-malestar-cultura/capitulo-5.html",
+          "pages": [
+            39,
+            46
+          ]
+        },
+        {
+          "id": "freud-malestar-cultura-capitulo-6",
+          "title": "Capítulo VI",
+          "file": "textos/freud-malestar-cultura/capitulo-6.html",
+          "pages": [
+            47,
+            51
+          ]
+        },
+        {
+          "id": "freud-malestar-cultura-capitulo-7",
+          "title": "Capítulo VII",
+          "file": "textos/freud-malestar-cultura/capitulo-7.html",
+          "pages": [
+            52,
+            62
+          ]
+        },
+        {
+          "id": "freud-malestar-cultura-capitulo-8",
+          "title": "Capítulo VIII",
+          "file": "textos/freud-malestar-cultura/capitulo-8.html",
+          "pages": [
+            63,
+            71
+          ]
+        }
+      ]
     }
   ],
   "pending": [],
@@ -344,6 +427,10 @@
       "id": "tradicion",
       "title": "Tradición y simbolismo · René Guénon",
       "description": "Textos de René Guénon sobre el simbolismo tradicional y la ciencia sagrada, aparte de la bibliografía de folklore."
+    },
+    {
+      "id": "psicologia",
+      "title": "Psicología"
     }
   ]
 }
