@@ -191,3 +191,17 @@ Regenerar:  python3 scripts/crear-eliade.py   y luego los audios:
 CABECERA DE LECTURA · DICIEMBRE 2026
 Buscar (lupa) y Ajustes (engranaje) son íconos de Lucide. El botón de tema está dentro
 de Ajustes, cuyas opciones se apilan verticalmente. Estilos en lector.css (al final).
+
+
+SECCIÓN «ESPIRITUALIDAD» · SOGYAL RIMPOCHÉ, EL LIBRO TIBETANO DE LA VIDA Y DE LA MUERTE · AGREGADO EL 29/12/2026
+catalogo.json tiene una sección nueva, "espiritualidad". El libro (ed. Patrick Gaffney y Andrew Harvey;
+trad. Jorge Luis Mustieles, Círculo de Lectores, 1994) sale de Sogyal_Rimpoche_vidamuerte.pdf (474 páginas, con
+capa de texto OCR de ABBYY, sin cotejar: puede tener erratas; se corrigieron a mano las detectadas con el
+corrector ortográfico, lista CORRECCIONES en scripts/crear-sogyal.py).
+Edición dividida en textos/sogyal-vida-muerte/ en 29 partes: Prólogo del Dalai Lama, Prefacio, capítulos 1–22,
+apéndices 1–4 y Agradecimientos. El índice lateral agrupa por las cuatro partes del libro.
+El PDF no trae las notas, la bibliografía ni el índice alfabético (salta de la p. 468 a «Agradecimientos»,
+p. 489 impresa = p. 469 del PDF), así que también se omiten las llamadas de nota. Los números de página son
+los del PDF. Se omiten fotografías (sus pies de foto sí están), carátula, créditos y «Acerca del autor».
+Regenerar:  python3 scripts/crear-sogyal.py   y luego los audios:
+  uv run --no-project --with edge-tts scripts/generar-audios.py $(python3 scripts/crear-sogyal.py --ids)

@@ -680,6 +680,278 @@
           ]
         }
       ]
+    },
+    {
+      "id": "sogyal-vida-muerte",
+      "title": "El libro tibetano de la vida y de la muerte",
+      "author": "Sogyal Rimpoché",
+      "file": "textos/sogyal-vida-muerte/prologo.html",
+      "pdf": "libros originales/Sogyal_Rimpoche_vidamuerte.pdf",
+      "description": "Una exposición completa de la visión budista tibetana de la vida y la muerte: la naturaleza de la mente, la meditación, el karma y los bardos; cómo acompañar a los moribundos y ayudar a los muertos; y qué significa el proceso del morir para el mundo. Edición de Patrick Gaffney y Andrew Harvey, traducción de Jorge Luis Mustieles (Círculo de Lectores, 1994). Dividida en 29 partes, con voz. OCR sin cotejar; la copia no trae notas ni bibliografía.",
+      "section": "espiritualidad",
+      "chapters": [
+        {
+          "id": "sogyal-vida-muerte-prologo",
+          "title": "Prólogo de Su Santidad el Dalai Lama",
+          "file": "textos/sogyal-vida-muerte/prologo.html",
+          "pages": [
+            11,
+            14
+          ]
+        },
+        {
+          "id": "sogyal-vida-muerte-prefacio",
+          "title": "Prefacio",
+          "file": "textos/sogyal-vida-muerte/prefacio.html",
+          "pages": [
+            15,
+            18
+          ]
+        },
+        {
+          "id": "sogyal-vida-muerte-capitulo-1",
+          "title": "1. En el espejo de la muerte",
+          "file": "textos/sogyal-vida-muerte/capitulo-1.html",
+          "pages": [
+            21,
+            34
+          ]
+        },
+        {
+          "id": "sogyal-vida-muerte-capitulo-2",
+          "title": "2. La impermanencia",
+          "file": "textos/sogyal-vida-muerte/capitulo-2.html",
+          "pages": [
+            35,
+            50
+          ]
+        },
+        {
+          "id": "sogyal-vida-muerte-capitulo-3",
+          "title": "3. Reflexión y cambio",
+          "file": "textos/sogyal-vida-muerte/capitulo-3.html",
+          "pages": [
+            51,
+            66
+          ]
+        },
+        {
+          "id": "sogyal-vida-muerte-capitulo-4",
+          "title": "4. La naturaleza de la mente",
+          "file": "textos/sogyal-vida-muerte/capitulo-4.html",
+          "pages": [
+            67,
+            84
+          ]
+        },
+        {
+          "id": "sogyal-vida-muerte-capitulo-5",
+          "title": "5. Llevar la mente a casa",
+          "file": "textos/sogyal-vida-muerte/capitulo-5.html",
+          "pages": [
+            85,
+            114
+          ]
+        },
+        {
+          "id": "sogyal-vida-muerte-capitulo-6",
+          "title": "6. Evolución, karma y renacimiento",
+          "file": "textos/sogyal-vida-muerte/capitulo-6.html",
+          "pages": [
+            115,
+            138
+          ]
+        },
+        {
+          "id": "sogyal-vida-muerte-capitulo-7",
+          "title": "7. Los bardos y las otras realidades",
+          "file": "textos/sogyal-vida-muerte/capitulo-7.html",
+          "pages": [
+            139,
+            148
+          ]
+        },
+        {
+          "id": "sogyal-vida-muerte-capitulo-8",
+          "title": "8. Esta vida: el bardo natural",
+          "file": "textos/sogyal-vida-muerte/capitulo-8.html",
+          "pages": [
+            149,
+            166
+          ]
+        },
+        {
+          "id": "sogyal-vida-muerte-capitulo-9",
+          "title": "9. La senda espiritual",
+          "file": "textos/sogyal-vida-muerte/capitulo-9.html",
+          "pages": [
+            167,
+            192
+          ]
+        },
+        {
+          "id": "sogyal-vida-muerte-capitulo-10",
+          "title": "10. La esencia íntima",
+          "file": "textos/sogyal-vida-muerte/capitulo-10.html",
+          "pages": [
+            193,
+            214
+          ]
+        },
+        {
+          "id": "sogyal-vida-muerte-capitulo-11",
+          "title": "11. Consejo de corazón sobre la asistencia a los moribundos",
+          "file": "textos/sogyal-vida-muerte/capitulo-11.html",
+          "pages": [
+            217,
+            232
+          ]
+        },
+        {
+          "id": "sogyal-vida-muerte-capitulo-12",
+          "title": "12. Compasión: la joya que concede los deseos",
+          "file": "textos/sogyal-vida-muerte/capitulo-12.html",
+          "pages": [
+            233,
+            256
+          ]
+        },
+        {
+          "id": "sogyal-vida-muerte-capitulo-13",
+          "title": "13. Ayuda espiritual para los moribundos",
+          "file": "textos/sogyal-vida-muerte/capitulo-13.html",
+          "pages": [
+            257,
+            272
+          ]
+        },
+        {
+          "id": "sogyal-vida-muerte-capitulo-14",
+          "title": "14. Prácticas para morir",
+          "file": "textos/sogyal-vida-muerte/capitulo-14.html",
+          "pages": [
+            273,
+            296
+          ]
+        },
+        {
+          "id": "sogyal-vida-muerte-capitulo-15",
+          "title": "15. El proceso de morir",
+          "file": "textos/sogyal-vida-muerte/capitulo-15.html",
+          "pages": [
+            297,
+            312
+          ]
+        },
+        {
+          "id": "sogyal-vida-muerte-capitulo-16",
+          "title": "16. La base",
+          "file": "textos/sogyal-vida-muerte/capitulo-16.html",
+          "pages": [
+            315,
+            330
+          ]
+        },
+        {
+          "id": "sogyal-vida-muerte-capitulo-17",
+          "title": "17. El resplandor intrínseco",
+          "file": "textos/sogyal-vida-muerte/capitulo-17.html",
+          "pages": [
+            331,
+            344
+          ]
+        },
+        {
+          "id": "sogyal-vida-muerte-capitulo-18",
+          "title": "18. El bardo del devenir",
+          "file": "textos/sogyal-vida-muerte/capitulo-18.html",
+          "pages": [
+            345,
+            358
+          ]
+        },
+        {
+          "id": "sogyal-vida-muerte-capitulo-19",
+          "title": "19. Ayudar después de la muerte",
+          "file": "textos/sogyal-vida-muerte/capitulo-19.html",
+          "pages": [
+            359,
+            380
+          ]
+        },
+        {
+          "id": "sogyal-vida-muerte-capitulo-20",
+          "title": "20. La experiencia de casi muerte: ¿una escalera hacia el cielo?",
+          "file": "textos/sogyal-vida-muerte/capitulo-20.html",
+          "pages": [
+            381,
+            402
+          ]
+        },
+        {
+          "id": "sogyal-vida-muerte-capitulo-21",
+          "title": "21. El proceso universal",
+          "file": "textos/sogyal-vida-muerte/capitulo-21.html",
+          "pages": [
+            405,
+            424
+          ]
+        },
+        {
+          "id": "sogyal-vida-muerte-capitulo-22",
+          "title": "22. Servidores de la paz",
+          "file": "textos/sogyal-vida-muerte/capitulo-22.html",
+          "pages": [
+            425,
+            436
+          ]
+        },
+        {
+          "id": "sogyal-vida-muerte-apendice-1",
+          "title": "Apéndice 1: Mis maestros",
+          "file": "textos/sogyal-vida-muerte/apendice-1.html",
+          "pages": [
+            437,
+            440
+          ]
+        },
+        {
+          "id": "sogyal-vida-muerte-apendice-2",
+          "title": "Apéndice 2: Preguntas acerca de la muerte",
+          "file": "textos/sogyal-vida-muerte/apendice-2.html",
+          "pages": [
+            441,
+            450
+          ]
+        },
+        {
+          "id": "sogyal-vida-muerte-apendice-3",
+          "title": "Apéndice 3: Dos historias",
+          "file": "textos/sogyal-vida-muerte/apendice-3.html",
+          "pages": [
+            451,
+            460
+          ]
+        },
+        {
+          "id": "sogyal-vida-muerte-apendice-4",
+          "title": "Apéndice 4: Dos mantras",
+          "file": "textos/sogyal-vida-muerte/apendice-4.html",
+          "pages": [
+            461,
+            468
+          ]
+        },
+        {
+          "id": "sogyal-vida-muerte-agradecimientos",
+          "title": "Agradecimientos",
+          "file": "textos/sogyal-vida-muerte/agradecimientos.html",
+          "pages": [
+            469,
+            474
+          ]
+        }
+      ]
     }
   ],
   "pending": [],
@@ -696,6 +968,10 @@
       "id": "tradicion",
       "title": "Tradición y simbolismo · René Guénon",
       "description": "Textos de René Guénon sobre el simbolismo tradicional y la ciencia sagrada, aparte de la bibliografía de folklore."
+    },
+    {
+      "id": "espiritualidad",
+      "title": "Espiritualidad"
     }
   ]
 }
