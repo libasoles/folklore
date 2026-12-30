@@ -59,3 +59,4 @@ header .settings #theme{min-width:44px}
 .tts-at svg{width:1.2em;height:1.2em;display:block;pointer-events:none}
 .tts-at[aria-pressed] svg,.tts-at svg{fill:none}
 #menu svg,#theme svg,.searchpanel svg{width:19px;height:19px;display:block;margin:auto}
+.searchpanel input[type=search]{background:transparent;border:0;border-bottom:1px solid var(--ink);border-radius:0;padding:8px 2px}.searchpanel input[type=search]:focus-visible{outline:0;border-bottom-width:2px}
