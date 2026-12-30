@@ -9,20 +9,17 @@
 .title-tail{white-space:nowrap}.favorite-badge{position:relative;display:inline-block;width:.72em;height:.72em;margin-left:.3em;vertical-align:baseline;transform:translateY(.06em);color:var(--accent);cursor:help}.favorite-badge svg{display:block;width:100%;height:100%;fill:currentColor;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.favorite-badge::after{content:attr(data-tooltip);position:absolute;left:50%;bottom:calc(100% + 8px);transform:translateX(-50%);padding:4px 9px;border-radius:5px;background:var(--ink);color:var(--bg);font:12px/1.4 system-ui;white-space:nowrap;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .12s;z-index:2}.favorite-badge:hover::after,.favorite-badge:focus-visible::after{opacity:1;visibility:visible}
 
 /* Categorías y filtro */
-:root{--c-folklore:#48604c;--c-simbolos:#8a6a1f;--c-tradicion:#4a6585;--c-psicologia:#80506a}body.dark{--c-folklore:#a9c29a;--c-simbolos:#e0bf72;--c-tradicion:#9db9dc;--c-psicologia:#d4a3c0}
 .filterbar{position:sticky;top:72px;z-index:3;background:var(--bg);border-bottom:1px solid var(--line);padding:14px 0;display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
 .chips{display:flex;gap:8px;flex-wrap:wrap}
-.chip{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:7px 14px;font:13px system-ui;--c:var(--accent)}
-.chip[data-cat=folklore]{--c:var(--c-folklore)}.chip[data-cat=simbolos]{--c:var(--c-simbolos)}.chip[data-cat=tradicion]{--c:var(--c-tradicion)}.chip[data-cat=psicologia]{--c:var(--c-psicologia)}
-.chip:not([data-cat=all]):not([data-cat=fav])::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c)}
+.chip{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:7px 14px;font:13px system-ui}
+.chip:not([data-cat=all]):not([data-cat=fav])::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent)}
 .chip small{font-size:11px;color:var(--muted)}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}.chip[aria-pressed=true] small{color:inherit;opacity:.7}.chip[aria-pressed=true]:hover{background:var(--ink)}
 .filterselect,.filtersearch{font:14px system-ui;color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--ink);border-radius:0;padding:8px 2px}.filterselect{width:260px;max-width:100%}.filtersearch{width:260px;max-width:100%}.filterselect:hover{background:transparent}
 .catalog-byline{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0 0 10px}
 .catalog-byline .catalog-author{color:var(--muted);font:14px system-ui}
-.cat-tag{font:600 12px system-ui;color:var(--tag,var(--accent));display:inline-flex;align-items:center;gap:7px}
+.cat-tag{font:600 12px system-ui;color:var(--accent);display:inline-flex;align-items:center;gap:7px}
 .cat-tag::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
-.cat-tag[data-cat=folklore]{--tag:var(--c-folklore)}.cat-tag[data-cat=simbolos]{--tag:var(--c-simbolos)}.cat-tag[data-cat=tradicion]{--tag:var(--c-tradicion)}.cat-tag[data-cat=psicologia]{--tag:var(--c-psicologia)}
 .catalog-entry[hidden],.catalog-section[hidden]{display:none}
 .catalog-empty{font:14px system-ui;color:var(--muted);padding:40px 0}
 @media(max-width:780px){.filterbar{position:static;border:0;padding:0;margin-bottom:20px;flex-direction:column;align-items:stretch;gap:10px}.filterselect,.filtersearch{width:100%}.catalog .cover h1{font-size:34px}}
