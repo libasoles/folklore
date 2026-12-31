@@ -26,7 +26,6 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 PDF = RAIZ / 'libros originales' / 'ricoeur-p-2004-finitud-y-culpabilidad.pdf'
-PDF_URL = '/libros%20originales/ricoeur-p-2004-finitud-y-culpabilidad.pdf'
 LIBRO = 'ricoeur-simbolo-da-que-pensar'
 ARCHIVO = f'textos/{LIBRO}.html'
 TITULO = 'El símbolo da que pensar'
@@ -144,8 +143,8 @@ def construir(bs: list[dict], notas: list[dict]) -> str:
         cabeza = f'<h2>{esc(TITULO)}</h2>' if n == PRIMERA else ''
         pdf_n = n - DESFASE
         secciones.append(
-            f'<section class="page" id="p{n}" data-page="{n}"><div class="page-label">Página {n} · '
-            f'<a href="{PDF_URL}#page={pdf_n}">Ver página original</a></div>{cabeza}{"".join(partes)}</section>')
+            f'<section class="page" id="p{n}" data-page="{n}"><div class="page-label">Página {n}'
+            f'</div>{cabeza}{"".join(partes)}</section>')
     if notas:
         lista = ''.join(f'<div class="nota"><b>{x["num"]}</b> {esc(x["texto"])} <small>(p. {x["pag"]})</small></div>'
                         for x in notas)
@@ -188,7 +187,6 @@ def catalogo():
         'title': TITULO,
         'author': AUTORIA,
         'file': ARCHIVO,
-        'pdf': 'libros originales/ricoeur-p-2004-finitud-y-culpabilidad.pdf',
         'description': 'Conclusión de «La simbólica del mal» (1960): el símbolo da, pero da que pensar. De la '
                        'segunda ingenuidad al círculo hermenéutico («hay que comprender para creer y creer para '
                        'comprender») y a la apuesta por una filosofía a partir de los símbolos. Versión ampliada '

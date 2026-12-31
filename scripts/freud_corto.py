@@ -69,7 +69,6 @@ def paginas_de_lectura(bloques: list[dict]) -> list[int]:
 
 def construir(cfg: dict, bloques: list[dict], notas: list[tuple[int, str]]) -> str:
     libro, titulo = cfg['libro'], cfg['titulo']
-    pdf_url = '/libros%20originales/' + cfg['pdf'].replace(' ', '%20')
     orden = paginas_de_lectura(bloques)
     num = {p: i + 1 for i, p in enumerate(orden)}
     por_pagina: dict[int, list[str]] = {n: [] for n in num.values()}
@@ -88,10 +87,9 @@ def construir(cfg: dict, bloques: list[dict], notas: list[tuple[int, str]]) -> s
     secciones = []
     for n, partes in por_pagina.items():
         cabeza = f'<h2>{esc(titulo)}</h2>' if n == 1 else ''
-        pdf = orden[n - 1]
         secciones.append(
-            f'<section class="page" id="p{n}" data-page="{n}"><div class="page-label">Página {n} · '
-            f'<a href="{pdf_url}#page={pdf}">Ver página original</a></div>{cabeza}{"".join(partes)}</section>')
+            f'<section class="page" id="p{n}" data-page="{n}"><div class="page-label">Página {n}'
+            f'</div>{cabeza}{"".join(partes)}</section>')
     if notas:
         lista = ''.join(f'<div class="nota" id="nota-{k}"><sup>{k}</sup> {esc(t)} <a href="#ref-{k}">↩</a></div>'
                         for k, t in notas)
@@ -126,7 +124,7 @@ def construir(cfg: dict, bloques: list[dict], notas: list[tuple[int, str]]) -> s
 
 def entrada(cfg: dict) -> dict:
     return {'id': cfg['libro'], 'title': cfg['titulo'], 'author': cfg['autoria'],
-            'file': f'textos/{cfg["libro"]}/texto.html', 'pdf': f'libros originales/{cfg["pdf"]}',
+            'file': f'textos/{cfg["libro"]}/texto.html',
             'description': cfg['descripcion'], 'section': 'psicologia'}
 
 

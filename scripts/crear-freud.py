@@ -15,7 +15,7 @@ Después, generar los audios de cada capítulo:
 
 Quedan fuera: carátula (p. 1) y el encabezado corrido de cada página. Esta versión no trae notas al pie.
 Las «páginas» de lectura son propias de la edición: un capítulo que empieza a mitad de una página del PDF abre
-una página nueva; cada una enlaza con su página del PDF.
+una página nueva.
 """
 from __future__ import annotations
 
@@ -30,7 +30,6 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 NOMBRE_PDF = 'freud-el-malestar-en-la-cultura.pdf'
 PDF = RAIZ / 'libros originales' / NOMBRE_PDF
-PDF_URL = f'/libros%20originales/{NOMBRE_PDF}'
 LIBRO = 'freud-malestar-cultura'
 SALIDA = RAIZ / 'textos' / LIBRO
 PLANTILLA = Path(__file__).resolve().parent / 'plantilla'
@@ -171,8 +170,8 @@ def construir(i: int, bloques: list[dict], caps: list[dict]) -> str:
     for n, partes in por_pagina.items():
         cabeza = f'<h2>{esc(titulo)}</h2>' if n == p0 else ''
         secciones.append(
-            f'<section class="page" id="p{n}" data-page="{n}"><div class="page-label">Página {n} · '
-            f'<a href="{PDF_URL}#page={pdf_de[n]}">Ver página original</a></div>{cabeza}{"".join(partes)}</section>')
+            f'<section class="page" id="p{n}" data-page="{n}"><div class="page-label">Página {n}'
+            f'</div>{cabeza}{"".join(partes)}</section>')
     anterior = caps[i - 1] if i else None
     siguiente = caps[i + 1] if i + 1 < len(caps) else None
     enlaces = ''
@@ -182,8 +181,8 @@ def construir(i: int, bloques: list[dict], caps: list[dict]) -> str:
         enlaces += f'<a rel="next" href="{siguiente["slug"]}.html"><span>Siguiente →</span>{esc(siguiente["titulo"])}</a>'
     nota = ('Sigmund Freud, «El malestar en la cultura» (1930), traducción de Luis López-Ballesteros, Biblioteca '
             'Nueva. Texto digital del PDF, sin cotejar con el impreso: puede conservar erratas. Las páginas son '
-            'de esta edición de lectura (un capítulo que empieza a mitad de página abre una nueva); cada una '
-            'enlaza con su página del PDF. Esta versión no trae notas al pie.')
+            'de esta edición de lectura (un capítulo que empieza a mitad de página abre una nueva). '
+            'Esta versión no trae notas al pie.')
     mapa = json.dumps({str(n): f'{k["slug"]}.html' for k in caps for n in range(k['p0'], k['p1'] + 1)},
                       separators=(',', ':'))
     css = (PLANTILLA / 'capitulos.css').read_text(encoding='utf-8') + (
@@ -212,7 +211,6 @@ def catalogo(caps: list[dict]) -> None:
         'title': TITULO_LIBRO,
         'author': AUTORIA,
         'file': f'textos/{LIBRO}/{caps[0]["slug"]}.html',
-        'pdf': f'libros originales/{NOMBRE_PDF}',
         'description': 'Ensayo de 1930 sobre la felicidad, el sentimiento de culpa y el conflicto entre las exigencias '
                        'de la cultura y los instintos. Traducción de Luis López-Ballesteros (Biblioteca Nueva). '
                        'Edición dividida en ocho capítulos, con voz. Texto digital del PDF.',

@@ -27,7 +27,6 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 PDF = RAIZ / 'libros originales' / 'eliade-m-1949-el-mito-del-eterno-retorno.pdf'
-PDF_URL = '/libros%20originales/eliade-m-1949-el-mito-del-eterno-retorno.pdf'
 LIBRO = 'eliade-eterno-retorno'
 SALIDA = RAIZ / 'textos' / LIBRO
 PLANTILLA = Path(__file__).resolve().parent / 'plantilla'
@@ -329,8 +328,8 @@ def construir(i: int, bloques: list[dict], notas: list[dict]) -> str:
     for n, partes in por_pagina.items():
         cabeza = f'<h2>{esc(titulo)}</h2>' if n == p0 else ''
         secciones.append(
-            f'<section class="page" id="p{n}" data-page="{n}"><div class="page-label">Página {n} · '
-            f'<a href="{PDF_URL}#page={n}">Ver página original</a></div>{cabeza}{"".join(partes)}</section>')
+            f'<section class="page" id="p{n}" data-page="{n}"><div class="page-label">Página {n}'
+            f'</div>{cabeza}{"".join(partes)}</section>')
     if mis_notas:
         lista = ''.join(f'<div class="nota"><b>{x["num"]}</b> {esc(x["texto"])}'
                         + (f' <small>(nota al pie, p. {x["pag"]})</small>' if x.get('pag') else '') + '</div>'
@@ -380,7 +379,6 @@ def catalogo():
         'title': TITULO_LIBRO,
         'author': AUTORIA,
         'file': f'textos/{LIBRO}/{CAPITULOS[0][0]}.html',
-        'pdf': 'libros originales/eliade-m-1949-el-mito-del-eterno-retorno.pdf',
         'description': 'Arquetipos y repetición: cómo el hombre arcaico se rebela contra el tiempo histórico mediante '
                        'el mito, el rito y la regeneración periódica del tiempo, y qué queda de ello en el hombre '
                        'moderno ante el «terror a la historia». Eliade (1949), traducción de Ricardo Anaya (Emecé, 2001). '

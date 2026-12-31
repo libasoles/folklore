@@ -1,5 +1,9 @@
 # Instrucciones para agentes
 
+## PDF originales
+
+Los PDF originales no se versionan (`.gitignore` excluye `*.pdf` y `libros originales/`) ni se enlazan: nada de «PDF original» o «Ver página original» en los HTML, en `catalogo.json` (sin campo `pdf`) ni en los scripts `crear-*.py`.
+
 ## Worktrees
 
 Cada worktree completo duplica `audio/` (~1.2 GB) y pesa ~1.5 GB, así que hay que mantenerlos livianos y no acumularlos.

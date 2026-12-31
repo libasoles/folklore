@@ -35,7 +35,6 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 PDF = RAIZ / 'libros originales' / 'coomaraswamy-la-danza-de-siva.pdf'
-PDF_URL = '/libros%20originales/coomaraswamy-la-danza-de-siva.pdf'
 LIBRO = 'coomaraswamy-danza-siva'
 SALIDA = RAIZ / 'textos' / LIBRO
 PLANTILLA = Path(__file__).resolve().parent / 'plantilla'
@@ -513,8 +512,8 @@ def construir(i: int, datos) -> str:
     secciones = []
     for f, partes in por_pagina.items():
         secciones.append(
-            f'<section class="page" id="p{f}" data-page="{f}"><div class="page-label">Página {f} · '
-            f'<a href="{PDF_URL}#page={pdf_de_folio(f)}">Ver página original</a></div>{"".join(partes)}</section>')
+            f'<section class="page" id="p{f}" data-page="{f}"><div class="page-label">Página {f}'
+            f'</div>{"".join(partes)}</section>')
     if mis_notas:
         lista = ''.join(f'<div class="nota"><b>{x["num"]}</b> {esc(x["texto"])} <small>(p. {x["pag"]})</small></div>'
                         for x in mis_notas)
@@ -560,7 +559,6 @@ def catalogo(datos):
         'title': 'La danza de Śiva',
         'author': 'Ananda K. Coomaraswamy',
         'file': f'textos/{LIBRO}/{CAPITULOS[0][0]}.html',
-        'pdf': 'libros originales/coomaraswamy-la-danza-de-siva.pdf',
         'description': 'Siete ensayos sobre arte y cultura india: la visión hindú del arte, teoría de la belleza, el '
                        'arte como estado, los budistas primitivos, la danza de Śiva como símbolo del cosmos, las '
                        'imágenes de muchos brazos y la música. Traducción de Eva Fernández del Campo y Pablo Giménez '

@@ -183,7 +183,6 @@
       "title": "América Profunda · Coloquio, Simposio y Foro (México, 2003)",
       "author": "PRATEC · CEDI · Gustavo Esteva, Grimaldo Rengifo y participantes",
       "file": "textos/america-profunda/presentacion-introduccion.html",
-      "pdf": "libros originales/America_profunda-Rodolfo_Kusch.pdf",
       "description": "Actas de 342 páginas del encuentro de pueblos y pensadores de América (Lima, 2007): inauguración, cuatro sesiones del Coloquio, Simposio, Foro y Acuerdos. Edición dividida en 16 partes, con voz. Texto digital del PDF; no es el libro de Kusch.",
       "section": "folklore",
       "chapters": [
@@ -338,7 +337,6 @@
       "title": "El mito del eterno retorno",
       "author": "Mircea Eliade",
       "file": "textos/eliade-eterno-retorno/prologo.html",
-      "pdf": "libros originales/eliade-m-1949-el-mito-del-eterno-retorno.pdf",
       "description": "Arquetipos y repetición: cómo el hombre arcaico se rebela contra el tiempo histórico mediante el mito, el rito y la regeneración periódica del tiempo, y qué queda de ello en el hombre moderno ante el «terror a la historia». Eliade (1949), traducción de Ricardo Anaya (Emecé, 2001). Edición dividida en 5 partes, con voz y notas plegadas. Texto digital del PDF.",
       "section": "simbolos",
       "chapters": [
@@ -394,7 +392,6 @@
       "title": "Lo sagrado y lo profano",
       "author": "Mircea Eliade",
       "file": "textos/eliade-sagrado-profano/prologo.html",
-      "pdf": "libros originales/eliade-m-1957-lo-sagrado-y-lo-profano.pdf",
       "description": "Espacio sagrado, tiempo sagrado y mitos, sacralidad de la naturaleza y vida santificada: la introducción de Eliade (1957) a la experiencia del homo religiosus. Traducción de Luis Gil (Guadarrama, 1981). Edición dividida en 6 partes, con voz y notas plegadas. Texto digital del PDF.",
       "section": "simbolos",
       "chapters": [
@@ -459,7 +456,6 @@
       "title": "El símbolo da que pensar",
       "author": "Paul Ricoeur",
       "file": "textos/ricoeur-simbolo-da-que-pensar.html",
-      "pdf": "libros originales/ricoeur-p-2004-finitud-y-culpabilidad.pdf",
       "description": "Conclusión de «La simbólica del mal» (1960): el símbolo da, pero da que pensar. De la segunda ingenuidad al círculo hermenéutico («hay que comprender para creer y creer para comprender») y a la apuesta por una filosofía a partir de los símbolos. Versión ampliada del ensayo de 1959. Traducción de Cristina de Peretti, Julio Díaz Galán y Carolina Meloni (Trotta, 2004). Texto del PDF con OCR revisado, con voz y la nota plegada.",
       "section": "simbolos"
     },
@@ -468,7 +464,6 @@
       "title": "Lo santo",
       "author": "Rudolf Otto",
       "file": "textos/otto-lo-santo/capitulo-1.html",
-      "pdf": "libros originales/otto-r-lo-santo.pdf",
       "description": "Lo racional y lo irracional en la idea de Dios: el clásico de Otto (Das Heilige, 1917) sobre lo numinoso, el mysterium tremendum et fascinans y la experiencia de lo santo como categoría a priori. Traducción de Fernando Vela (Alianza Editorial, 1980). Edición dividida en 22 capítulos y un glosario, con voz y notas plegadas. Texto OCR sin cotejar.",
       "section": "simbolos",
       "chapters": [
@@ -686,7 +681,6 @@
       "title": "El malestar en la cultura",
       "author": "Sigmund Freud",
       "file": "textos/freud-malestar-cultura/capitulo-1.html",
-      "pdf": "libros originales/freud-el-malestar-en-la-cultura.pdf",
       "description": "Ensayo de 1930 sobre la felicidad, el sentimiento de culpa y el conflicto entre las exigencias de la cultura y los instintos. Traducción de Luis López-Ballesteros (Biblioteca Nueva). Edición dividida en ocho capítulos, con voz. Texto digital del PDF.",
       "section": "psicologia",
       "chapters": [
@@ -769,7 +763,6 @@
       "title": "El porvenir de una ilusión",
       "author": "Sigmund Freud",
       "file": "textos/freud-porvenir-ilusion/capitulo-1.html",
-      "pdf": "libros originales/freud-el-porvenir-de-una-ilusion.pdf",
       "description": "Ensayo de 1927 en que Freud examina el origen psicológico de las ideas religiosas, las ve como ilusiones nacidas de deseos infantiles y las confronta con la ciencia, en diálogo con un adversario imaginario. Traducción de Luis López-Ballesteros. Edición dividida en diez capítulos, con voz. Texto digital del PDF.",
       "section": "psicologia",
       "chapters": [
@@ -870,7 +863,6 @@
       "title": "Más allá del principio de placer",
       "author": "Sigmund Freud",
       "file": "textos/freud-mas-alla-principio-placer/capitulo-1.html",
-      "pdf": "libros originales/freud-mas-alla-del-principio-de-placer.pdf",
       "description": "Ensayo de 1920 en que Freud introduce la compulsión de repetición y la pulsión de muerte, más allá del principio de placer. Traducción de José L. Etcheverry (Amorrortu). Edición dividida en siete capítulos, con voz. Texto digital del PDF.",
       "section": "psicologia",
       "chapters": [
@@ -944,7 +936,6 @@
       "title": "Psicología de las masas y análisis del yo",
       "author": "Sigmund Freud",
       "file": "textos/freud-psicologia-masas/capitulo-1.html",
-      "pdf": "libros originales/freud-psicologia-de-las-masas-y-analisis-del-yo.pdf",
       "description": "Ensayo de 1921 sobre la psicología de las multitudes, la Iglesia y el ejército como masas artificiales, la identificación, el enamoramiento y la hipnosis, y la horda primitiva. Traducción no indicada en la fuente (edición «Libro libre»). Edición dividida en doce capítulos, con voz. Texto digital del PDF.",
       "section": "psicologia",
       "chapters": [
@@ -1063,7 +1054,6 @@
       "title": "Duelo y melancolía",
       "author": "Sigmund Freud",
       "file": "textos/freud-duelo-melancolia/texto.html",
-      "pdf": "libros originales/freud-duelo-y-melancolia.pdf",
       "description": "Ensayo de 1917 (escrito en 1915) que compara el duelo normal con la melancolía: la pérdida del objeto, la identificación del yo con el objeto perdido y la ambivalencia. Traducción de Amorrortu, con las notas de James Strachey. Con voz. Texto digital del PDF.",
       "section": "psicologia"
     },
@@ -1072,7 +1062,6 @@
       "title": "Lo siniestro",
       "author": "Sigmund Freud",
       "file": "textos/freud-lo-siniestro/texto.html",
-      "pdf": "libros originales/freud-lo-siniestro.pdf",
       "description": "Ensayo de 1919 sobre lo «unheimlich»: lo espantoso que remite a lo familiar de antaño, el doble, el complejo de castración y el retorno de lo reprimido, con ejemplos de Hoffmann y de la ficción. Traducción de Luis López-Ballesteros (Biblioteca Nueva). Tres secciones, con voz. Texto digital del PDF.",
       "section": "psicologia"
     },
@@ -1081,7 +1070,6 @@
       "title": "¿Por qué la guerra?",
       "author": "Sigmund Freud",
       "file": "textos/freud-por-que-la-guerra/texto.html",
-      "pdf": "libros originales/freud-por-que-la-guerra.pdf",
       "description": "Carta abierta de Freud a Einstein (1932, publicada en 1933): el derecho y la violencia, la pulsión de destrucción y el proceso cultural como camino contra la guerra. Incluye la carta de Einstein y la nota introductoria de James Strachey. Traducción de Amorrortu. Con voz. Texto OCR del PDF.",
       "section": "psicologia"
     },
@@ -1090,7 +1078,6 @@
       "title": "El chiste y su relación con lo inconsciente",
       "author": "Sigmund Freud",
       "file": "textos/freud-el-chiste/capitulo-1.html",
-      "pdf": "libros originales/freud-el-chiste-y-su-relacion-con-lo-inconsciente.pdf",
       "description": "Estudio de 1905 sobre la técnica, las tendencias y el mecanismo del placer del chiste, y su relación con el sueño, lo inconsciente y lo cómico. Traducción de Luis López-Ballesteros (Biblioteca Nueva). Edición en siete capítulos (partes analítica, sintética y teórica), con voz. Texto digital del PDF.",
       "section": "psicologia",
       "chapters": [
@@ -1164,7 +1151,6 @@
       "title": "Psicopatología de la vida cotidiana",
       "author": "Sigmund Freud",
       "file": "textos/freud-psicopatologia-vida-cotidiana/capitulo-1.html",
-      "pdf": "libros originales/freud-psicopatologia-de-la-vida-cotidiana.pdf",
       "description": "Obra de 1901 en que Freud analiza el olvido de nombres, los lapsus orales y de escritura, los actos fallidos y los errores de la vida diaria como manifestaciones de motivos inconscientes. Traducción de Luis López-Ballesteros (Biblioteca Nueva). Edición dividida en doce capítulos, con voz. Texto digital del PDF.",
       "section": "psicologia",
       "chapters": [
@@ -1283,7 +1269,6 @@
       "title": "Tres ensayos de teoría sexual",
       "author": "Sigmund Freud",
       "file": "textos/freud-tres-ensayos-teoria-sexual/prologo-segunda-edicion.html",
-      "pdf": "libros originales/freud-tres-ensayos-de-teoria-sexual.pdf",
       "description": "Obra de 1905 en la que Freud expone su teoría de la sexualidad: las aberraciones sexuales, la sexualidad infantil y las metamorfosis de la pubertad, con los prólogos de las ediciones posteriores, los agregados de 1910 a 1924 y el resumen final. Traducción de José L. Etcheverry (Amorrortu). Edición dividida en siete capítulos, con voz. Texto digital del PDF; las notas al pie van plegadas y sin audio.",
       "section": "psicologia",
       "chapters": [
@@ -1357,7 +1342,6 @@
       "title": "Ritual y religión en la formación de la humanidad",
       "author": "Roy A. Rappaport",
       "file": "textos/rappaport-ritual-religion/presentacion.html",
-      "pdf": "libros originales/rappaport-ritual-religion.pdf",
       "description": "El ritual como matriz de la religión y de lo humano: su forma, el tiempo y el orden litúrgico, lo sagrado, lo santo y lo numinoso, y el papel de la religión en la adaptación (Rappaport, 1999, obra póstuma). Traducción de Sabino Perea (Cambridge University Press, Madrid, 2001). Presentación de Keith Hart. Edición dividida en 16 partes, con voz y notas plegadas. Texto reconocido (OCR) de un escaneo, con correcciones; sin bibliografía ni índice analítico.",
       "section": "simbolos",
       "chapters": [
@@ -1512,7 +1496,6 @@
       "title": "La danza de Śiva",
       "author": "Ananda K. Coomaraswamy",
       "file": "textos/coomaraswamy-danza-siva/prologo.html",
-      "pdf": "libros originales/coomaraswamy-la-danza-de-siva.pdf",
       "description": "Siete ensayos sobre arte y cultura india: la visión hindú del arte, teoría de la belleza, el arte como estado, los budistas primitivos, la danza de Śiva como símbolo del cosmos, las imágenes de muchos brazos y la música. Traducción de Eva Fernández del Campo y Pablo Giménez Dasí (Siruela, 1996). Edición por capítulos, con voz y notas plegadas. Texto de OCR del escaneo.",
       "section": "simbolos",
       "chapters": [
@@ -1595,7 +1578,6 @@
       "title": "La interpretación de los sueños",
       "author": "Sigmund Freud",
       "file": "textos/freud-interpretacion-suenos/prologos.html",
-      "pdf": "libros originales/freud-la-interpretacion-de-los-suenos.pdf",
       "description": "La obra fundadora del psicoanálisis (1900): el método de interpretación de los sueños, el sueño como realización de deseos, la elaboración onírica y la psicología de los procesos oníricos. Traducción de Luis López-Ballesteros (Biblioteca Nueva). Ocho prólogos y siete capítulos, divididos en partes de cerca de una hora, con voz. Texto digital del PDF, sin notas al pie.",
       "section": "psicologia",
       "chapters": [
@@ -1840,7 +1822,6 @@
       "title": "El libro tibetano de la vida y de la muerte",
       "author": "Sogyal Rimpoché",
       "file": "textos/sogyal-vida-muerte/prologo.html",
-      "pdf": "libros originales/Sogyal_Rimpoche_vidamuerte.pdf",
       "description": "Una exposición completa de la visión budista tibetana de la vida y la muerte: la naturaleza de la mente, la meditación, el karma y los bardos; cómo acompañar a los moribundos y ayudar a los muertos; y qué significa el proceso del morir para el mundo. Edición de Patrick Gaffney y Andrew Harvey, traducción de Jorge Luis Mustieles (Círculo de Lectores, 1994). Dividida en 29 partes, con voz. OCR sin cotejar; la copia no trae notas ni bibliografía.",
       "section": "espiritualidad",
       "chapters": [

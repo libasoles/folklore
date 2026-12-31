@@ -36,7 +36,6 @@ RAIZ = Path(__file__).resolve().parent.parent
 FUENTE = Path.home() / 'Documents' / 'libros' / 'Espiritualidad' / 'Sogyal_Rimpoche_vidamuerte.pdf'
 NOMBRE_PDF = 'Sogyal_Rimpoche_vidamuerte.pdf'
 PDF = RAIZ / 'libros originales' / NOMBRE_PDF
-PDF_URL = '/libros%20originales/' + NOMBRE_PDF
 LIBRO = 'sogyal-vida-muerte'
 SALIDA = RAIZ / 'textos' / LIBRO
 PLANTILLA = Path(__file__).resolve().parent / 'plantilla'
@@ -543,8 +542,8 @@ def construir(i: int, bloques: list[dict]) -> str:
             continue
         cabeza = f'<h2>{esc(titulo)}</h2>' if n == p0 else ''
         secciones.append(
-            f'<section class="page" id="p{n}" data-page="{n}"><div class="page-label">Página {n} · '
-            f'<a href="{PDF_URL}#page={n}">Ver página original</a></div>{cabeza}{"".join(partes)}</section>')
+            f'<section class="page" id="p{n}" data-page="{n}"><div class="page-label">Página {n}'
+            f'</div>{cabeza}{"".join(partes)}</section>')
     anterior = CAPITULOS[i - 1] if i else None
     siguiente = CAPITULOS[i + 1] if i + 1 < len(CAPITULOS) else None
     enlaces = ''
@@ -586,7 +585,6 @@ def catalogo():
         'title': TITULO_LIBRO,
         'author': AUTORIA,
         'file': f'textos/{LIBRO}/{CAPITULOS[0][0]}.html',
-        'pdf': f'libros originales/{NOMBRE_PDF}',
         'description': 'Una exposición completa de la visión budista tibetana de la vida y la muerte: la naturaleza de '
                        'la mente, la meditación, el karma y los bardos; cómo acompañar a los moribundos y ayudar a los '
                        'muertos; y qué significa el proceso del morir para el mundo. Edición de Patrick Gaffney y '

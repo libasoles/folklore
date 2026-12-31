@@ -19,7 +19,7 @@ y la mezcla el coordinador.
 Quedan fuera: cabecera «Librodot…» y número de cada página, la línea «Sigmund Freud: Obras Completas…» que cierra
 cada capítulo, la portada con su epígrafe en alemán (Goethe) y el texto repetido de la apertura del capítulo VI
 (la fuente lo trae dos veces). Las «páginas» de lectura son propias de la edición: un capítulo que empieza a mitad
-de una página del PDF abre una página nueva; cada una enlaza con su página del PDF.
+de una página del PDF abre una página nueva.
 
 Correcciones sobre el texto digital (erratas evidentes): «SERlES», «ENCUBRlDORES», «LlBER» (ele por i mayúscula);
 comillas simples `…' → ‘…’; rayas de inciso y de diálogo (-) → —; guiones de fin de renglón.
@@ -39,7 +39,6 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 NOMBRE_PDF = 'freud-psicopatologia-de-la-vida-cotidiana.pdf'
 PDF = RAIZ / 'libros originales' / NOMBRE_PDF
-PDF_URL = f'/libros%20originales/{NOMBRE_PDF}'
 LIBRO = 'freud-psicopatologia-vida-cotidiana'
 SALIDA = RAIZ / 'textos' / LIBRO
 PLANTILLA = Path(__file__).resolve().parent / 'plantilla'
@@ -284,8 +283,8 @@ def construir(i: int, bloques: list[dict], caps: list[dict]) -> str:
     for n, partes in por_pagina.items():
         cabeza = f'<h2>{esc(titulo)}</h2>' if n == p0 else ''
         secciones.append(
-            f'<section class="page" id="p{n}" data-page="{n}"><div class="page-label">Página {n} · '
-            f'<a href="{PDF_URL}#page={pdf_de[n]}">Ver página original</a></div>{cabeza}{"".join(partes)}</section>')
+            f'<section class="page" id="p{n}" data-page="{n}"><div class="page-label">Página {n}'
+            f'</div>{cabeza}{"".join(partes)}</section>')
     if notas:
         secciones[-1] = secciones[-1][:-len('</section>')] + (
             f'<details class="notas-capitulo"><summary>Nota al pie</summary>{"".join(notas)}</details></section>')
@@ -299,7 +298,7 @@ def construir(i: int, bloques: list[dict], caps: list[dict]) -> str:
     nota = ('Sigmund Freud, «Psicopatología de la vida cotidiana» (1901), traducción de Luis López-Ballesteros, '
             'Biblioteca Nueva (edición electrónica «Freud total» 1.0). Texto digital del PDF, sin cotejar con el '
             'impreso: puede conservar erratas. Las páginas son de esta edición de lectura (un capítulo que empieza a '
-            'mitad de página abre una nueva); cada una enlaza con su página del PDF. La única nota al pie de esta '
+            'mitad de página abre una nueva). La única nota al pie de esta '
             'versión va plegada al final del capítulo XII y no se locuta.')
     mapa = json.dumps({str(n): f'{k["slug"]}.html' for k in caps for n in range(k['p0'], k['p1'] + 1)},
                       separators=(',', ':'))
@@ -328,7 +327,6 @@ def entrada(caps: list[dict]) -> None:
         'title': TITULO_LIBRO,
         'author': AUTORIA,
         'file': f'textos/{LIBRO}/{caps[0]["slug"]}.html',
-        'pdf': f'libros originales/{NOMBRE_PDF}',
         'description': 'Obra de 1901 en que Freud analiza el olvido de nombres, los lapsus orales y de escritura, los '
                        'actos fallidos y los errores de la vida diaria como manifestaciones de motivos inconscientes. '
                        'Traducción de Luis López-Ballesteros (Biblioteca Nueva). Edición dividida en doce capítulos, '

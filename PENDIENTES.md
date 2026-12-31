@@ -1,6 +1,6 @@
 # Textos de dominio público por procesar
 
-Lista de espera, fuera de `catalogo.json` (su campo `pending` exige un PDF ya descargado).
+Lista de espera, fuera de `catalogo.json`.
 Cuando un texto se procesa, se mueve de aquí a `catalogo.json` y se marca `[x]`.
 
 Procesar = conseguir una edición en dominio público (autor y traductor), OCR/revisión,

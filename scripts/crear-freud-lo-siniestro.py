@@ -38,7 +38,7 @@ CFG = {
                    'Traducción de Luis López-Ballesteros (Biblioteca Nueva). Tres secciones, con voz. Texto digital del PDF.',
     'nota': 'Sigmund Freud, «Lo siniestro» (1919), traducción de Luis López-Ballesteros, Biblioteca Nueva (edición '
             'Librodot de las Obras completas). Texto digital del PDF, sin cotejar con el impreso: puede conservar '
-            'erratas. Las páginas son las del PDF (14); cada una enlaza con su página original. Esta versión no trae '
+            'erratas. Las páginas son las del PDF (14). Esta versión no trae '
             'las notas al pie: se omiten las llamadas «(*)».',
 }
 ROMANOS = ['I', 'II', 'III']

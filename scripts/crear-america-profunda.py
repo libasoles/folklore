@@ -26,7 +26,6 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 PDF = RAIZ / 'libros originales' / 'America_profunda-Rodolfo_Kusch.pdf'
-PDF_URL = '/libros%20originales/America_profunda-Rodolfo_Kusch.pdf'
 SALIDA = RAIZ / 'textos' / 'america-profunda'
 PLANTILLA = Path(__file__).resolve().parent / 'plantilla'
 CACHE = RAIZ / '.revision' / 'america-profunda'
@@ -450,8 +449,8 @@ def construir(i: int, bloques: list[dict]) -> str:
     for n, partes in por_pagina.items():
         cabeza = f'<h2>{esc(titulo)}</h2>' if n == p0 else ''
         secciones.append(
-            f'<section class="page" id="p{n}" data-page="{n}"><div class="page-label">Página {n} · '
-            f'<a href="{PDF_URL}#page={n}">Ver página original</a></div>{cabeza}{"".join(partes)}</section>')
+            f'<section class="page" id="p{n}" data-page="{n}"><div class="page-label">Página {n}'
+            f'</div>{cabeza}{"".join(partes)}</section>')
     if notas:
         lista = ''.join(f'<div class="nota">{esc(b["texto"])}</div>' for b in notas)
         secciones[-1] = secciones[-1][:-len('</section>')] + (
@@ -494,7 +493,6 @@ def catalogo():
         'title': 'América Profunda · Coloquio, Simposio y Foro (México, 2003)',
         'author': 'PRATEC · CEDI · Gustavo Esteva, Grimaldo Rengifo y participantes',
         'file': f'textos/{LIBRO}/{CAPITULOS[0][0]}.html',
-        'pdf': 'libros originales/America_profunda-Rodolfo_Kusch.pdf',
         'description': 'Actas de 342 páginas del encuentro de pueblos y pensadores de América (Lima, 2007): inauguración, '
                        'cuatro sesiones del Coloquio, Simposio, Foro y Acuerdos. Edición dividida en 16 partes, con voz. '
                        'Texto digital del PDF; no es el libro de Kusch.',

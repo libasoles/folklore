@@ -37,7 +37,6 @@ from pathlib import Path
 LETRAS = r'A-Za-zÁÉÍÓÚÑÜáéíóúñü'
 RAIZ = Path(__file__).resolve().parent.parent
 PDF = RAIZ / 'libros originales' / 'rappaport-ritual-religion.pdf'
-PDF_URL = '/libros%20originales/rappaport-ritual-religion.pdf'
 LIBRO = 'rappaport-ritual-religion'
 SALIDA = RAIZ / 'textos' / LIBRO
 PLANTILLA = Path(__file__).resolve().parent / 'plantilla'
@@ -995,8 +994,8 @@ def construir(i: int, caps, fol) -> str:
     for f in sorted(por_pagina):
         cabeza = f'<h2>{esc(titulo)}</h2>' if f == f0 else ''
         secciones.append(
-            f'<section class="page" id="p{f}" data-page="{f}"><div class="page-label">Página {f} · '
-            f'<a href="{PDF_URL}#page={pdf_de[f]}">Ver página original</a></div>{cabeza}{"".join(por_pagina[f])}</section>')
+            f'<section class="page" id="p{f}" data-page="{f}"><div class="page-label">Página {f}'
+            f'</div>{cabeza}{"".join(por_pagina[f])}</section>')
     if mis_notas:
         lista = ''.join(f'<div class="nota"><b>{x["num"]}</b> {esc(x["texto"])} <small>(p. {x["folio"]})</small></div>'
                         for x in mis_notas)
@@ -1012,8 +1011,7 @@ def construir(i: int, caps, fol) -> str:
     nota = ('Roy A. Rappaport, «Ritual y religión en la formación de la humanidad» (1999), traducción de Sabino Perea, '
             'revisión de Cristina Pina y María Condor, Cambridge University Press, Madrid, 2001. Texto reconocido (OCR) de un '
             'escaneo, con correcciones de erratas evidentes; puede conservar errores del reconocimiento (los pasajes dudosos '
-            'se marcan [lectura incierta: …]). Los números de página son los folios impresos; «Ver página original» abre la '
-            'hoja del PDF. Las notas al pie van plegadas al final de cada capítulo y no se leen en voz alta.')
+            'se marcan [lectura incierta: …]). Los números de página son los folios impresos. Las notas al pie van plegadas al final de cada capítulo y no se leen en voz alta.')
     mapa = json.dumps(mapa_de_paginas(caps), separators=(',', ':'))
     css = (PLANTILLA / 'capitulos.css').read_text(encoding='utf-8') + (
         '\n.notas-capitulo{font:13px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--muted);'
@@ -1048,7 +1046,6 @@ def catalogo(caps):
         'title': TITULO_LIBRO,
         'author': AUTORIA,
         'file': f'textos/{LIBRO}/{CAPITULOS[0][0]}.html',
-        'pdf': 'libros originales/rappaport-ritual-religion.pdf',
         'description': 'El ritual como matriz de la religión y de lo humano: su forma, el tiempo y el orden litúrgico, lo '
                        'sagrado, lo santo y lo numinoso, y el papel de la religión en la adaptación (Rappaport, 1999, obra '
                        'póstuma). Traducción de Sabino Perea (Cambridge University Press, Madrid, 2001). Presentación de '

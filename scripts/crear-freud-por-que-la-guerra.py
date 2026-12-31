@@ -39,7 +39,7 @@ CFG = {
     'nota': 'Sigmund Freud, «¿Por qué la guerra? (Einstein y Freud)» (1933 [1932]), traducción de Amorrortu con '
             'ordenamiento de James Strachey (Obras completas, vol. 22, pp. 181-198). Incluye la carta de Einstein. '
             'Texto reconocido por OCR de un escaneo y corregido a mano, sin cotejar con el impreso: puede conservar '
-            'erratas. Las páginas son las del PDF; cada una enlaza con su página original. Las notas al pie van '
+            'erratas. Las páginas son las del PDF. Las notas al pie van '
             'plegadas al final.',
 }
 FIN = re.compile(r'[.?!:»…)\]"]\s*$')

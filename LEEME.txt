@@ -10,15 +10,16 @@ entorno virtual ni dependencias que instalar para leer y escuchar.
 
 Los textos se preparan fuera del lector mediante OCR y revisión por agentes.
 El catálogo se mantiene en catalogo.json. Para agregar un texto preparado:
-1. Guardar su HTML de lectura en textos/ y, opcionalmente, su PDF original en libros originales/.
+1. Guardar su HTML de lectura en textos/. El PDF original queda sólo en libros originales/ (local, fuera
+   de git): no se versiona ni se enlaza desde la app.
 2. Agregar una entrada a texts en catalogo.json con id estable, title, author,
-   file (ruta relativa, p. ej. textos/Libro.html), description y pdf opcional.
+   file (ruta relativa, p. ej. textos/Libro.html), y description.
 3. Usar data-document-id en body con el mismo id, y claves de avance visual
    propias de ese texto. Incluir lector.js y lector.css, un article#reading
    con bloques h2/h3/p dentro de .page[data-page] y etiquetas .page-label.
    Incluir un enlace a / para volver a Biblioteca.
 4. Generar sus audios (ver VOZ DE LECTURA).
-El servidor publica los HTML y PDF registrados en ese catálogo y la carpeta audio/.
+El servidor publica los HTML registrados en ese catálogo y la carpeta audio/.
 
 ESCUCHAR
 Tocá ▶ junto a un párrafo para comenzar; la lectura continúa hacia adelante.
@@ -79,7 +80,7 @@ El texto viene de reconocimiento de un PDF escaneado: puede contener errores.
 Al generar, el texto se envía al servicio de síntesis de Microsoft Edge.
 
 Archivos:
-- HTML de lectura (textos/) y PDF originales (libros originales/).
+- HTML de lectura (textos/). PDF originales en libros originales/ (local, no se versionan).
 - server.py, lector.js, lector.css, biblioteca.js, biblioteca.css, index.html.
 - scripts/generar-audios.py, scripts/extraer.py, scripts/sustituciones.json.
 - audio/<id>/: MP3 y manifest.json de cada texto.

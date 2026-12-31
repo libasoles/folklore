@@ -17,7 +17,7 @@ Estructura: parte analítica (caps. 1-3), sintética (4-5) y teórica (6-7); cad
 línea «Sigmund Freud: Obras Completas… (versión electrónica)» que cierra cada capítulo. Esta versión no trae notas
 al pie. Los esquemas tipográficos de la técnica del chiste (famillionär, anecdotage, etc.) van en <figure><pre>, que
 el audio no locuta. Las «páginas» de lectura son propias de la edición (un capítulo que empieza a mitad de página
-abre una nueva); cada una enlaza con su página del PDF.
+abre una nueva).
 
 Erratas / arreglos del texto digital que se corrigen (en limpiar()):
   - versalitas de apertura («TODO aquel…», «CUANDO al final…») → solo la primera letra en mayúscula;
@@ -38,7 +38,6 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 NOMBRE_PDF = 'freud-el-chiste-y-su-relacion-con-lo-inconsciente.pdf'
 PDF = RAIZ / 'libros originales' / NOMBRE_PDF
-PDF_URL = f'/libros%20originales/{NOMBRE_PDF}'
 LIBRO = 'freud-el-chiste'
 SALIDA = RAIZ / 'textos' / LIBRO
 PLANTILLA = Path(__file__).resolve().parent / 'plantilla'
@@ -230,8 +229,8 @@ def construir(i: int, bloques: list[dict], caps: list[dict]) -> str:
     for n, partes in por_pagina.items():
         cabeza = f'<h2>{esc(titulo)}</h2>' if n == p0 else ''
         secciones.append(
-            f'<section class="page" id="p{n}" data-page="{n}"><div class="page-label">Página {n} · '
-            f'<a href="{PDF_URL}#page={pdf_de[n]}">Ver página original</a></div>{cabeza}{"".join(partes)}</section>')
+            f'<section class="page" id="p{n}" data-page="{n}"><div class="page-label">Página {n}'
+            f'</div>{cabeza}{"".join(partes)}</section>')
     anterior = caps[i - 1] if i else None
     siguiente = caps[i + 1] if i + 1 < len(caps) else None
     enlaces = ''
@@ -242,7 +241,7 @@ def construir(i: int, bloques: list[dict], caps: list[dict]) -> str:
     nota = ('Sigmund Freud, «El chiste y su relación con lo inconsciente» (1905), traducción de Luis López-Ballesteros, '
             'Obras Completas, Biblioteca Nueva. Texto digital del PDF, sin cotejar con el impreso: puede conservar '
             'erratas. Las páginas son de esta edición de lectura (un capítulo que empieza a mitad de página abre una '
-            'nueva); cada una enlaza con su página del PDF. Esta versión no trae notas al pie.')
+            'nueva). Esta versión no trae notas al pie.')
     mapa = json.dumps({str(n): f'{k["slug"]}.html' for k in caps for n in range(k['p0'], k['p1'] + 1)},
                       separators=(',', ':'))
     css = (PLANTILLA / 'capitulos.css').read_text(encoding='utf-8') + (
@@ -269,7 +268,6 @@ def entrada_catalogo(caps: list[dict]) -> None:
         'title': TITULO_LIBRO,
         'author': AUTORIA,
         'file': f'textos/{LIBRO}/{caps[0]["slug"]}.html',
-        'pdf': f'libros originales/{NOMBRE_PDF}',
         'description': 'Estudio de 1905 sobre la técnica, las tendencias y el mecanismo del placer del chiste, y su '
                        'relación con el sueño, lo inconsciente y lo cómico. Traducción de Luis López-Ballesteros '
                        '(Biblioteca Nueva). Edición en siete capítulos (partes analítica, sintética y teórica), con '

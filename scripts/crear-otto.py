@@ -27,8 +27,6 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 TXT = RAIZ / 'libros originales' / 'otto-r-lo-santo.txt'
-PDF_URL = '/libros%20originales/otto-r-lo-santo.pdf'
-PDF_REL = 'libros originales/otto-r-lo-santo.pdf'
 LIBRO = 'otto-lo-santo'
 SALIDA = RAIZ / 'textos' / LIBRO
 PLANTILLA = Path(__file__).resolve().parent / 'plantilla'
@@ -475,8 +473,8 @@ def construir(i: int, caps, bloques: list[dict], notas: list[dict]) -> str:
         cabeza = f'<h2>{esc(titulo)}</h2>' if n == p0 else ''
         etiqueta = f'Páginas {p0}–{p1}' if apendice else f'Página {n}'
         secciones.append(
-            f'<section class="page" id="p{n}" data-page="{n}"><div class="page-label">{etiqueta} · '
-            f'<a href="{PDF_URL}#page={n}">Ver página original</a></div>{cabeza}{"".join(partes)}</section>')
+            f'<section class="page" id="p{n}" data-page="{n}"><div class="page-label">{etiqueta}'
+            f'</div>{cabeza}{"".join(partes)}</section>')
     if mis_notas:
         lista = ''.join(f'<div class="nota"><b>{x["num"]}</b> {esc(x["texto"])} <small>(p. {x["pag"]})</small></div>'
                         for x in mis_notas)
@@ -523,7 +521,6 @@ def catalogo(caps):
         'title': 'Lo santo',
         'author': 'Rudolf Otto',
         'file': f'textos/{LIBRO}/{caps[0][0]}.html',
-        'pdf': PDF_REL,
         'description': 'Lo racional y lo irracional en la idea de Dios: el clásico de Otto (Das Heilige, 1917) sobre lo '
                        'numinoso, el mysterium tremendum et fascinans y la experiencia de lo santo como categoría a priori. '
                        'Traducción de Fernando Vela (Alianza Editorial, 1980). Edición dividida en 22 capítulos y un '

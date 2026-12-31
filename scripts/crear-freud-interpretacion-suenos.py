@@ -35,7 +35,6 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 NOMBRE_PDF = 'freud-la-interpretacion-de-los-suenos.pdf'
 PDF = RAIZ / 'libros originales' / NOMBRE_PDF
-PDF_URL = f'/libros%20originales/{NOMBRE_PDF}'
 LIBRO = 'freud-interpretacion-suenos'
 SALIDA = RAIZ / 'textos' / LIBRO
 PLANTILLA = Path(__file__).resolve().parent / 'plantilla'
@@ -293,8 +292,8 @@ def construir(i: int, caps: list[dict]) -> str:
     for n, partes in por_pagina.items():
         cabeza = f'<h2>{esc(c["h2"])}</h2>' if n == p0 else ''
         secciones.append(
-            f'<section class="page" id="p{n}" data-page="{n}"><div class="page-label">Página {n} · '
-            f'<a href="{PDF_URL}#page={pdf_de[n]}">Ver página original</a></div>{cabeza}{"".join(partes)}</section>')
+            f'<section class="page" id="p{n}" data-page="{n}"><div class="page-label">Página {n}'
+            f'</div>{cabeza}{"".join(partes)}</section>')
     anterior = caps[i - 1] if i else None
     siguiente = caps[i + 1] if i + 1 < len(caps) else None
     enlaces = ''
@@ -305,7 +304,7 @@ def construir(i: int, caps: list[dict]) -> str:
     nota = ('Sigmund Freud, «La interpretación de los sueños» (1900), traducción de Luis López-Ballesteros, Biblioteca '
             'Nueva. Texto digital del PDF, sin cotejar con el impreso: puede conservar erratas. Esta copia no trae las '
             'notas al pie ni el índice bibliográfico. Los capítulos largos se dividen en partes. Las páginas son de '
-            'esta edición de lectura (cada parte abre las suyas); cada una enlaza con su página del PDF.')
+            'esta edición de lectura (cada parte abre las suyas).')
     mapa = json.dumps({str(n): f'{k["slug"]}.html' for k in caps for n in range(k['p0'], k['p1'] + 1)},
                       separators=(',', ':'))
     css = (PLANTILLA / 'capitulos.css').read_text(encoding='utf-8') + (
@@ -332,7 +331,6 @@ def entrada(caps: list[dict]) -> None:
         'title': TITULO_LIBRO,
         'author': AUTORIA,
         'file': f'textos/{LIBRO}/{caps[0]["slug"]}.html',
-        'pdf': f'libros originales/{NOMBRE_PDF}',
         'description': 'La obra fundadora del psicoanálisis (1900): el método de interpretación de los sueños, el sueño '
                        'como realización de deseos, la elaboración onírica y la psicología de los procesos oníricos. '
                        'Traducción de Luis López-Ballesteros (Biblioteca Nueva). Ocho prólogos y siete capítulos, '

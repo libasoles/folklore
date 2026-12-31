@@ -25,7 +25,7 @@ bibliografía general del volumen.
 
 Las notas al pie (de Freud, las agregadas en 1910, 1915, 1920 y 1924, y las de los editores entre corchetes) van plegadas
 al final de la página donde empiezan, con su número, y no se leen en voz alta; sus llamadas en el texto son <sup>.
-Las «páginas» de lectura son las de la edición impresa (117-222); cada una enlaza con su página del PDF.
+Las «páginas» de lectura son las de la edición impresa (117-222).
 
 Correcciones de OCR (todas en CORRECCIONES / limpiar()): ver la lista en el propio código.
 """
@@ -46,7 +46,6 @@ NOMBRE_PDF = 'freud-tres-ensayos-de-teoria-sexual.pdf'
 NOMBRE_PDF_MARCAS = 'freud-tres-ensayos-marcas-de-nota.pdf'
 PDF = RAIZ / 'libros originales' / NOMBRE_PDF
 PDF_MARCAS = RAIZ / 'libros originales' / NOMBRE_PDF_MARCAS
-PDF_URL = f'/libros%20originales/{NOMBRE_PDF}'
 LIBRO = 'freud-tres-ensayos-teoria-sexual'
 SALIDA = RAIZ / 'textos' / LIBRO
 PLANTILLA = Path(__file__).resolve().parent / 'plantilla'
@@ -736,8 +735,8 @@ def construir(i: int, bloques: list[dict], notas: list[dict], caps: list[dict]) 
         else:
             pie = ''
         secciones.append(
-            f'<section class="page" id="p{n}" data-page="{n}"><div class="page-label">Página {n} · '
-            f'<a href="{PDF_URL}#page={n - IMPRESA}">Ver página original</a></div>{cabeza}'
+            f'<section class="page" id="p{n}" data-page="{n}"><div class="page-label">Página {n}'
+            f'</div>{cabeza}'
             f'{"".join(por_pagina[n])}{pie}</section>')
     anterior = caps[i - 1] if i else None
     siguiente = caps[i + 1] if i + 1 < len(caps) else None
@@ -781,7 +780,6 @@ def entrada(caps: list[dict]) -> dict:
         'title': TITULO_LIBRO,
         'author': AUTORIA,
         'file': f'textos/{LIBRO}/{caps[0]["slug"]}.html',
-        'pdf': f'libros originales/{NOMBRE_PDF}',
         'description': 'Obra de 1905 en la que Freud expone su teoría de la sexualidad: las aberraciones sexuales, la '
                        'sexualidad infantil y las metamorfosis de la pubertad, con los prólogos de las ediciones '
                        'posteriores, los agregados de 1910 a 1924 y el resumen final. Traducción de José L. Etcheverry '

@@ -38,7 +38,7 @@ CFG = {
                    'de James Strachey. Con voz. Texto digital del PDF.',
     'nota': 'Sigmund Freud, «Duelo y melancolía» (1917 [1915]), traducción de Amorrortu con ordenamiento de James '
             'Strachey (edición Librodot). Texto digital del PDF, sin cotejar con el impreso: puede conservar erratas. '
-            'Las páginas son las del PDF; cada una enlaza con su página original. Las notas (superíndices) están '
+            'Las páginas son las del PDF. Las notas (superíndices) están '
             'plegadas al final; la «Nota introductoria» de Strachey cierra el texto.',
 }
 FIN = re.compile(r'[.?!:»…)\]"]\s*$')

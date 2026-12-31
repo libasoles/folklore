@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Servidor local del lector. Sólo escucha en 127.0.0.1 y sólo usa la biblioteca estándar.
 
-Publica el catálogo, los HTML y PDF registrados en catalogo.json y los audios
+Publica el catálogo, los HTML registrados en catalogo.json y los audios
 preparados (audio/<id>/*.mp3 y manifest.json) generados con scripts/generar-audios.py.
 """
 from __future__ import annotations
@@ -37,7 +37,7 @@ def catalog_files():
                 target = (ROOT / alias).resolve()
                 if target.is_relative_to(ROOT) and target.suffix.lower() == '.html' and target.is_file():
                     files['/' + alias] = (alias, 'text/html; charset=utf-8')
-            for key, suffix, mime in [('file', '.html', 'text/html; charset=utf-8'), ('pdf', '.pdf', 'application/pdf')]:
+            for key, suffix, mime in [('file', '.html', 'text/html; charset=utf-8')]:
                 name = text.get(key)
                 if not isinstance(name, str):
                     continue

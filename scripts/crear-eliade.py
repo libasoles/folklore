@@ -28,7 +28,6 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 PDF = RAIZ / 'libros originales' / 'eliade-m-1957-lo-sagrado-y-lo-profano.pdf'
-PDF_URL = '/libros%20originales/eliade-m-1957-lo-sagrado-y-lo-profano.pdf'
 LIBRO = 'eliade-sagrado-profano'
 SALIDA = RAIZ / 'textos' / LIBRO
 PLANTILLA = Path(__file__).resolve().parent / 'plantilla'
@@ -332,8 +331,8 @@ def construir(i: int, bloques: list[dict], notas: list[dict]) -> str:
     for n, partes in por_pagina.items():
         cabeza = f'<h2>{esc(titulo)}</h2>' if n == p0 else ''
         secciones.append(
-            f'<section class="page" id="p{n}" data-page="{n}"><div class="page-label">Página {n} · '
-            f'<a href="{PDF_URL}#page={n}">Ver página original</a></div>{cabeza}{"".join(partes)}</section>')
+            f'<section class="page" id="p{n}" data-page="{n}"><div class="page-label">Página {n}'
+            f'</div>{cabeza}{"".join(partes)}</section>')
     if mis_notas:
         lista = ''.join(f'<div class="nota"><b>{x["num"]}</b> {esc(x["texto"])} <small>(p. {x["pag"]})</small></div>'
                         for x in mis_notas)
@@ -382,7 +381,6 @@ def catalogo():
         'title': 'Lo sagrado y lo profano',
         'author': 'Mircea Eliade',
         'file': f'textos/{LIBRO}/{CAPITULOS[0][0]}.html',
-        'pdf': 'libros originales/eliade-m-1957-lo-sagrado-y-lo-profano.pdf',
         'description': 'Espacio sagrado, tiempo sagrado y mitos, sacralidad de la naturaleza y vida santificada: la '
                        'introducción de Eliade (1957) a la experiencia del homo religiosus. Traducción de Luis Gil '
                        '(Guadarrama, 1981). Edición dividida en 6 partes, con voz y notas plegadas. Texto digital del PDF.',
