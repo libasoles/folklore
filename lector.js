@@ -183,7 +183,20 @@ function moveDot(now){
  readingDot.classList.toggle('is-visible',true);readingDot.classList.toggle('is-paused',paused||audio.paused);followDot();
 }
 const dotObserver=new MutationObserver(()=>{if(dotTrack)dotTrack.dirty=true});dotObserver.observe(article,{subtree:true,childList:true,characterData:true});
-function controls(){playerPause.classList.toggle('is-paused',!active||paused);playerPause.setAttribute('aria-label',!active||paused?'Reanudar':'Pausar');playerPause.title=!active||paused?'Reanudar':'Pausar';playerPause.disabled=current<0;document.querySelectorAll('.tts-at').forEach(b=>{b.innerHTML=ICON.play;b.title='Leer desde aquí';b.removeAttribute('aria-pressed')});const b=active?blocks[current]?.parentElement.querySelector('.tts-at'):null;if(b){b.innerHTML=paused?ICON.play:ICON.pause;b.title=paused?'Reanudar lectura':'Pausar lectura';b.setAttribute('aria-pressed',String(!paused))}}
+// Keep the screen on while audio is playing: once it turns off, mobile browsers suspend the page and the sound is lost.
+// The browser drops the lock whenever the page is hidden, so it is requested again on return. Unsupported or denied: no effect.
+let wakeLock=null,wakePending=false;
+function wantsWakeLock(){return active&&!paused&&(waiting||!audio.paused||audio.ended)&&document.visibilityState==='visible'}
+async function syncWakeLock(){
+ if(!('wakeLock' in navigator)||wakePending)return;
+ if(!wantsWakeLock()){const lock=wakeLock;wakeLock=null;lock?.release().catch(()=>{});return}
+ if(wakeLock&&!wakeLock.released)return;
+ wakePending=true;let granted=false;
+ try{wakeLock=await navigator.wakeLock.request('screen');granted=true}catch{wakeLock=null}finally{wakePending=false}
+ if(granted&&!wantsWakeLock())syncWakeLock();
+}
+document.addEventListener('visibilitychange',syncWakeLock);audio.addEventListener('play',syncWakeLock);audio.addEventListener('pause',syncWakeLock);
+function controls(){syncWakeLock();playerPause.classList.toggle('is-paused',!active||paused);playerPause.setAttribute('aria-label',!active||paused?'Reanudar':'Pausar');playerPause.title=!active||paused?'Reanudar':'Pausar';playerPause.disabled=current<0;document.querySelectorAll('.tts-at').forEach(b=>{b.innerHTML=ICON.play;b.title='Leer desde aquí';b.removeAttribute('aria-pressed')});const b=active?blocks[current]?.parentElement.querySelector('.tts-at'):null;if(b){b.innerHTML=paused?ICON.play:ICON.pause;b.title=paused?'Reanudar lectura':'Pausar lectura';b.setAttribute('aria-pressed',String(!paused))}}
 function clearHighlight(){document.querySelectorAll('.tts-current').forEach(e=>e.classList.remove('tts-current'))}
 function highlight(){clearHighlight();blocks[current]?.parentElement.classList.add('tts-current')}
 function visibleBlock(){const min=document.querySelector('header').getBoundingClientRect().bottom+15,max=innerHeight-15;for(let i=0;i<blocks.length;i++){const r=blocks[i].getBoundingClientRect();if(r.bottom>min&&r.top<max)return i}return Math.max(0,current)}
