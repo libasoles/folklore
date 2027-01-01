@@ -225,6 +225,8 @@ def _es_romano(romano: str, antes: str, despues: str) -> bool:
         return True
     if re.match(r"['’]\w|[.,]\w", despues) or re.search(r'\bletras?(?:\s+\w+)?\s+(?:[A-Z]\s+y\s+)?$', antes):
         return False  # I'm, l'esprit mal reconocido, «las letras griegas I y X»
+    if re.search(r'\b(?:señor|señora|señorita|doctor|doctora)\s+$', antes) or re.match(r'\s+en\s+[A-Z](?!\w)', despues):
+        return False  # la señorita I. von K.; «transformar el I en P»
     if len(romano) > 1 and romano not in _ROMANOS_AMBIGUOS:
         # «LO QUE VI AYER»: dentro de un texto en mayúsculas es una palabra.
         return romano != 'VI' or not (re.search(r'[' + _MAY + r']{2,}\s+$', antes)
@@ -240,13 +242,14 @@ def _es_romano(romano: str, antes: str, despues: str) -> bool:
     # X, V y siglas ambiguas también son letras o nombres: hace falta una señal de que son números.
     if _REYES.search(antes):
         return True
-    if not antes.strip() and re.match(r'[.)]\s+[' + _MAY + r'¿¡«“"]', despues):
+    if romano not in 'LCDM' and not antes.strip() and re.match(r'[.)]\s+[' + _MAY + r'¿¡«“"]', despues):
         return True  # encabezado o ítem numerado
     if re.search(r'(?<![\w])[IVXLC]+\s*(?:,|-|–|y|e|o|a|al)\s*$', antes) and re.search(r'[IVXLC]{2,}\W+\w*\W*$|[IV]\s*[-–,]\s*$', antes):
         return True  # serie: siglos IX o X
     # Citas: (X, 149) · Rig Veda, X, 89 · De bapt., V) · LI (1949)
-    return bool(re.search(r'[,(;]\s*$', antes)
-                and re.match(r'\s*,\s*(?:\d|' + _OTRO_ROMANO + r')|\s*\)|\s+\(\d', despues))
+    return bool((re.search(r'[,(;]\s*$', antes)
+                 and re.match(r'\s*,\s*(?:\d|' + _OTRO_ROMANO + r')|\s+\(\d', despues))
+                or (re.search(r',\s*$', antes) and re.match(r'\s*\)', despues)))
 
 
 def _romanos(t: str) -> str:
@@ -265,7 +268,8 @@ def _romanos(t: str) -> str:
         if n <= 10 and _CONGRESOS.match(despues):
             return {1: 'primer', 3: 'tercer'}.get(n) or ordinal(n, False)
         return palabras(n)
-    t = re.sub(r'(?<=\d)\s?[xX×]\s?(?=\d)', ' por ', t)  # compases y medidas: 2 X 4 → dos por cuatro
+    # Compases y medidas: 2 X 4 → dos por cuatro (y «3X4,4X4» son dos, no un decimal).
+    t = re.sub(r'(\d)\s?[xX×]\s?(\d+)(,(?=\d+\s?[xX×]))?', lambda m: f'{m[1]} por {m[2]}' + (', ' if m[3] else ''), t)
     return re.sub(r'(?<![\w])([IVXLCDM]+)(?![\w])', cambio, t)
 
 

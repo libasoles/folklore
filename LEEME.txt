@@ -59,7 +59,8 @@ Texto visible y texto de locución están separados: lo que se ve en pantalla no
 se toca; lo que se le manda a la voz sale de locucion() en el script.
 Reglas automáticas: números, años, rangos, decimales, porcentajes y ordinales
 en palabras (1921 → mil novecientos veintiuno; 3ª → tercera); números romanos
-(siglo XIX → siglo diecinueve); iniciales (J. L. → jota ele); abreviaturas
+(siglo XIX → siglo diecinueve; «I. Título» → uno; Carlos V → Carlos quinto; X y V sueltas
+sólo si el contexto indica número; probar con python3 scripts/probar-romanos.py); 2 X 4 → dos por cuatro; iniciales (J. L. → jota ele); abreviaturas
 (p., pp., op. cit., vol., Ed., Bs. As., etc.); siglas deletreadas o dichas como
 palabra; direcciones web y de correo (sólo el sitio); incisos entre paréntesis
 o rayas con comas (pausas); se omiten viñetas, «a)», «1.», números de nota y las
