@@ -108,8 +108,10 @@ def digitos(token: str) -> str:
 # ───────────────────────────── locución ─────────────────────────────
 
 _ROMANOS_VALIDOS = re.compile(r'^(?=.)M{0,3}(CM|CD|D?C{0,3})(XC|XL|L?X{0,3})(IX|IV|V?I{0,3})$')
-_ROMANOS_AMBIGUOS = {'MI', 'DI', 'LI', 'CI', 'MC', 'DC', 'CD', 'MD', 'DM', 'MM', 'CM', 'MIX', 'DIV', 'CIV', 'LIV', 'VI'}
-_CONTEXTO_ROMANO = re.compile(r'(?<![\w])(?:siglos?|s\.|capítulos?|tomos?|volúmenes?|volumen|parte|libro|canto|año|sección|título|t\.|a\.)\s*$', re.I)
+_ROMANOS_AMBIGUOS = {'MI', 'DI', 'LI', 'CI', 'MC', 'DC', 'CD', 'MD', 'DM', 'MM', 'CM', 'MIX', 'DIV', 'CIV', 'LIV'}
+_CONTEXTO_ROMANO = re.compile(r'(?<![\w])(?:siglos?|s\.|capítulos?|tomos?|volúmenes?|volumen|parte|libro|canto|año|sección|título|t\.|a\.|'
+                              r'partes|libros|secciones|actos?|escenas?|fases?|técnicas?|vers\.|versículos?|apéndices?|láminas?|'
+                              r'figuras?|tablas?|cuadros?)\s*$', re.I)
 _LETRAS = {'A': 'a', 'B': 'be', 'C': 'ce', 'D': 'de', 'E': 'e', 'F': 'efe', 'G': 'ge', 'H': 'hache', 'I': 'i',
            'J': 'jota', 'K': 'ka', 'L': 'ele', 'M': 'eme', 'N': 'ene', 'Ñ': 'eñe', 'O': 'o', 'P': 'pe', 'Q': 'cu',
            'R': 'erre', 'S': 'ese', 'T': 'te', 'U': 'u', 'V': 'uve', 'W': 'doble ve', 'X': 'equis', 'Y': 'ye',
@@ -195,29 +197,75 @@ def _abreviaturas(t: str) -> str:
     return t
 
 
+# Reyes, papas y emperadores: hasta diez se dicen con ordinal (Carlos V → Carlos quinto).
+_REYES = re.compile(r'\b(?:Alejandro|Alfonso|Carlos|Catalina|Enrique|Federico|Felipe|Fernando|Francisco|Guillermo|Isabel|'
+                    r'Jacobo|Jorge|Juan|Pablo|León|Luis|Napoleón|Nicolás|Pedro|Pío|Ramsés)\s+$')
+_REINAS = re.compile(r'\b(?:Catalina|Isabel)\s+$')
+_CONGRESOS = re.compile(r'\s+(?:Congreso|Encuentro|Simposio|Coloquio|Concilio)\b')
+_LIBROS_BIBLICOS = re.compile(r'\.?\s+(?:Samuel|Reyes|Crónicas|Cor[ií]n?t|Tesal|Timoteo|Macabeos)')
+_FIN_DE_FRASE = re.compile(r'(?:^|[.:;!?…—–-])\s*$')
+_OTRO_ROMANO = r'(?:[IVXLC]+|[ivxlc]+)(?![\w])'
+
+
 def _iniciales(t: str) -> str:
     def cambio(m: re.Match) -> str:
+        # «I. El espacio…», «X. Errores»: numeración de un apartado, no la inicial de un nombre.
+        if re.fullmatch(r'[IVX]\.\s*', m.group(0)):
+            antes = t[:m.start()]
+            if (not antes.strip() or (m.group(0)[0] == 'I' and _FIN_DE_FRASE.search(antes))
+                    or _LIBROS_BIBLICOS.match(t[m.start() + 1:])):
+                return m.group(0)
         return re.sub(r'([A-ZÑ])\.\s*', lambda x: _LETRAS[x.group(1)] + ' ', m.group(0))
     return re.sub(r'(?<![\w.])(?:[A-ZÑ]\.\s*)+(?=[' + _MAY + r'][' + _MIN + r'])', cambio, t)
+
+
+def _es_romano(romano: str, antes: str, despues: str) -> bool:
+    """Distingue un número romano de una letra (rayos X, el doctor X.), una sigla o una palabra de otro idioma."""
+    if _CONTEXTO_ROMANO.search(antes):
+        return True
+    if re.match(r"['’]\w|[.,]\w", despues) or re.search(r'\bletras?(?:\s+\w+)?\s+(?:[A-Z]\s+y\s+)?$', antes):
+        return False  # I'm, l'esprit mal reconocido, «las letras griegas I y X»
+    if len(romano) > 1 and romano not in _ROMANOS_AMBIGUOS:
+        # «LO QUE VI AYER»: dentro de un texto en mayúsculas es una palabra.
+        return romano != 'VI' or not (re.search(r'[' + _MAY + r']{2,}\s+$', antes)
+                                      or re.match(r'\s+[' + _MAY + r']{2,}', despues))
+    if romano == 'I':
+        # En español la I suelta es casi siempre un número; las excepciones son el artículo
+        # italiano y el pronombre inglés («I Puritani», «I proverbi», «I have»).
+        if re.search(r'[“«"‘\']\s*$', antes) and re.match(r'\s+\w', despues):
+            return False
+        if re.match(r'\s+[' + _MIN + r'ò]', despues):
+            return bool(_REYES.search(antes) or re.match(r'\s+(?:y|e|o|u|a|al|de|del|en)\b', despues))
+        return True
+    # X, V y siglas ambiguas también son letras o nombres: hace falta una señal de que son números.
+    if _REYES.search(antes):
+        return True
+    if not antes.strip() and re.match(r'[.)]\s+[' + _MAY + r'¿¡«“"]', despues):
+        return True  # encabezado o ítem numerado
+    if re.search(r'(?<![\w])[IVXLC]+\s*(?:,|-|–|y|e|o|a|al)\s*$', antes) and re.search(r'[IVXLC]{2,}\W+\w*\W*$|[IV]\s*[-–,]\s*$', antes):
+        return True  # serie: siglos IX o X
+    # Citas: (X, 149) · Rig Veda, X, 89 · De bapt., V) · LI (1949)
+    return bool(re.search(r'[,(;]\s*$', antes)
+                and re.match(r'\s*,\s*(?:\d|' + _OTRO_ROMANO + r')|\s*\)|\s+\(\d', despues))
 
 
 def _romanos(t: str) -> str:
     def cambio(m: re.Match) -> str:
         romano = m.group(1)
-        antes = t[:m.start()]
-        if len(romano) == 1:
-            if not _CONTEXTO_ROMANO.search(antes):
-                return romano
-        elif romano in _ROMANOS_AMBIGUOS and not _CONTEXTO_ROMANO.search(antes):
-            return romano
-        if not _ROMANOS_VALIDOS.match(romano):
+        antes, despues = t[:m.start()], t[m.end():]
+        if not _ROMANOS_VALIDOS.match(romano) or not _es_romano(romano, antes, despues):
             return romano
         valores = {'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100, 'D': 500, 'M': 1000}
         n = 0
         for j, c in enumerate(romano):
             siguiente = valores.get(romano[j + 1]) if j + 1 < len(romano) else None
             n += -valores[c] if siguiente and valores[c] < siguiente else valores[c]
+        if n <= 10 and _REYES.search(antes):
+            return ordinal(n, bool(_REINAS.search(antes)))
+        if n <= 10 and _CONGRESOS.match(despues):
+            return {1: 'primer', 3: 'tercer'}.get(n) or ordinal(n, False)
         return palabras(n)
+    t = re.sub(r'(?<=\d)\s?[xX×]\s?(?=\d)', ' por ', t)  # compases y medidas: 2 X 4 → dos por cuatro
     return re.sub(r'(?<![\w])([IVXLCDM]+)(?![\w])', cambio, t)
 
 
