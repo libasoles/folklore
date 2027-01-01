@@ -8,3 +8,6 @@ __pycache__/
 .revision/
 libros originales/
 *.log
+
+# Worktrees de agentes
+.claude/worktrees/
